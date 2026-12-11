@@ -1,0 +1,5 @@
+# The plugin's payload is hashed byte for byte in music-skill-plugin.json, and the
+# install checks those hashes against the files it published. A checkout that
+# rewrote line endings would change the bytes and fail that check, so every file
+# in this repository is stored and checked out with LF line endings.
+* text=auto eol=lf

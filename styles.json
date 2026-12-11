@@ -1,0 +1,140 @@
+{
+  "families": [
+    {
+      "id": "drill",
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "Wikipedia contributors, \"UK drill\", section \"Characteristics\", read 12 December 2026",
+          "url": "https://en.wikipedia.org/wiki/UK_drill"
+        },
+        {
+          "cite": "The Sonic Secrets, \"Drill Drum MIDI\" and \"Drill 808 (slides)\", the drill patterns shipped in these packs",
+          "url": "https://thesonicsecrets.com/production/drum-pattern-midi-pack/"
+        }
+      ],
+      "entry": {
+        "map": "guides/drill.md",
+        "checks": {
+          "repetition": {
+            "ask": false,
+            "origin": "source",
+            "source": "Wikipedia contributors, \"UK drill\", section \"Characteristics\", read 12 December 2026: the hi-hats run a steady 3+3+2 polyrhythm and the snares land on the fourth beat instead of the third every 2 bars, so the groove is built to repeat and a part cycling its two- or four-bar pattern is the style's normal state"
+          },
+          "outside_chord": {
+            "ask": false,
+            "origin": "source",
+            "source": "The Sonic Secrets, \"Drill 808 (slides)\", read 12 December 2026: Drill_808_Cm_i-bII_v1_142bpm.mid and Drill_808_Cm_i-bVI-V_v1_142bpm.mid put the bass on C, C# and Ab over a C minor root, so drill's harmony is the borrowed bII and the bVI-V, and a note outside the written triad is the harmony rather than a mistake (the converted patterns are patterns/bass/drill-808-cm-i-bii-v1-142bpm.json and patterns/bass/drill-808-cm-i-bvi-v-v1-142bpm.json)"
+          },
+          "low_intervals": {
+            "ask": false,
+            "origin": "source",
+            "source": "Wikipedia contributors, \"UK drill\", section \"Characteristics\", read 12 December 2026: instrumentals often have a sliding bass, hard hitting kicks and dark melodies, so the 808 and the melody share the low register and close intervals down low are the arrangement rather than a fault (the pack's own bass patterns put the 808 under the melody line)"
+          }
+        }
+      }
+    }
+  ],
+  "entries": [
+    {
+      "id": "drill/classic",
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "Wikipedia contributors, \"UK drill\", section \"Characteristics\", read 12 December 2026",
+          "url": "https://en.wikipedia.org/wiki/UK_drill"
+        }
+      ],
+      "entry": {
+        "family": "drill",
+        "map": "guides/drill.md#classic",
+        "tempo_bpm": {
+          "range": [
+            138,
+            151
+          ],
+          "source": "Wikipedia contributors, \"UK drill\", section \"Characteristics\", read 12 December 2026: \"Both genres typically use a tempo of approximately 138-151 beats per minute\""
+        }
+      }
+    },
+    {
+      "id": "drill/dark",
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "Wikipedia contributors, \"UK drill\", section \"Characteristics\", read 12 December 2026",
+          "url": "https://en.wikipedia.org/wiki/UK_drill"
+        },
+        {
+          "cite": "The Sonic Secrets, \"Drill Drum MIDI\" and \"Drill 808 (slides)\", the drill patterns at 140-142 BPM in this pack",
+          "url": "https://thesonicsecrets.com/production/drum-pattern-midi-pack/"
+        }
+      ],
+      "entry": {
+        "family": "drill",
+        "map": "guides/drill.md#dark",
+        "tempo_bpm": {
+          "range": [
+            138,
+            145
+          ],
+          "source": "the author's choice: the darker end, where the packs' own 140-142 BPM patterns sit"
+        }
+      }
+    },
+    {
+      "id": "drill/aggressive",
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "Wikipedia contributors, \"UK drill\", section \"Characteristics\", read 12 December 2026",
+          "url": "https://en.wikipedia.org/wiki/UK_drill"
+        },
+        {
+          "cite": "The Sonic Secrets, \"Drill Drum MIDI\", Drill_10_Busy_hats_142bpm.mid, read 12 December 2026",
+          "url": "https://thesonicsecrets.com/production/drum-pattern-midi-pack/"
+        },
+        {
+          "cite": "BVKER, \"Drill Essentials (Demo)\", 18_Aggressive_Drill_Strings_Melody_140BPM_E_Phrygian.mid, read 12 December 2026",
+          "url": "https://bvker.com/"
+        }
+      ],
+      "entry": {
+        "family": "drill",
+        "map": "guides/drill.md#aggressive",
+        "tempo_bpm": {
+          "range": [
+            140,
+            151
+          ],
+          "source": "the author's choice: the busy end, where The Sonic Secrets' Drill_10_Busy_hats_142bpm.mid and BVKER's 18_Aggressive_Drill_Strings_Melody_140BPM_E_Phrygian.mid sit"
+        }
+      }
+    },
+    {
+      "id": "drill/chill",
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "Wikipedia contributors, \"UK drill\", section \"Characteristics\", read 12 December 2026",
+          "url": "https://en.wikipedia.org/wiki/UK_drill"
+        },
+        {
+          "cite": "BVKER, \"Drill Essentials (Demo)\", 30_Chill_Drill_Piano_Melody_140BPM_Amin.mid, read 12 December 2026",
+          "url": "https://bvker.com/"
+        }
+      ],
+      "entry": {
+        "family": "drill",
+        "map": "guides/drill.md#chill",
+        "tempo_bpm": {
+          "range": [
+            135,
+            145
+          ],
+          "source": "the author's choice: the slower end, where BVKER's 30_Chill_Drill_Piano_Melody_140BPM_Amin.mid sits"
+        }
+      }
+    }
+  ]
+}
