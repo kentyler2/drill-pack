@@ -1,0 +1,573 @@
+{
+  "entries": [
+    {
+      "id": "drill.rhythm.three-three-two-hats",
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "Wikipedia contributors, \"UK drill\", section \"Characteristics\", read 12 December 2026",
+          "url": "https://en.wikipedia.org/wiki/UK_drill"
+        }
+      ],
+      "entry": {
+        "id": "drill.rhythm.three-three-two-hats",
+        "kind": "rhythm",
+        "function": "drive",
+        "name": "Hats in a 3+3+2 pattern",
+        "what": "Closed hats run a steady 3+3+2 polyrhythm over the sixteenths: three sixteenths, three sixteenths, two. It is the drill clock, and it is what makes the tempo feel like half-time without the tempo dropping.",
+        "when": "Every section that has drums, from the first groove bar to the last.",
+        "turn": [
+          "thin the hats to eighths for a bar and let the kick carry the pulse",
+          "add a second hat layer a sixteenth behind the first",
+          "hold the 3+3+2 for two bars and break it for one"
+        ],
+        "styles": [
+          "drill/classic",
+          "drill/dark",
+          "drill/aggressive"
+        ],
+        "status": "documented",
+        "source": {
+          "author": "Wikipedia contributors",
+          "year": 2026,
+          "title": "\"UK drill\"",
+          "pages": "section \"Characteristics\"",
+          "url": "https://en.wikipedia.org/wiki/UK_drill"
+        }
+      }
+    },
+    {
+      "id": "drill.rhythm.snare-on-four",
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "Wikipedia contributors, \"UK drill\", section \"Characteristics\", read 12 December 2026",
+          "url": "https://en.wikipedia.org/wiki/UK_drill"
+        }
+      ],
+      "entry": {
+        "id": "drill.rhythm.snare-on-four",
+        "kind": "rhythm",
+        "function": "contrast",
+        "name": "Snare on beat four",
+        "what": "The snare lands on the fourth beat instead of the third, and only every second bar. The bar it leaves empty is the bar the hats carry alone.",
+        "when": "The main groove, as the half-time anchor: what the two-bar cycle is measured against.",
+        "turn": [
+          "move the snare to beat three for one bar at the end of a section",
+          "double the snare on beat four every fourth bar",
+          "leave the snare out for the second half of a two-bar cycle"
+        ],
+        "styles": [
+          "drill/classic",
+          "drill/dark"
+        ],
+        "status": "documented",
+        "source": {
+          "author": "Wikipedia contributors",
+          "year": 2026,
+          "title": "\"UK drill\"",
+          "pages": "section \"Characteristics\"",
+          "url": "https://en.wikipedia.org/wiki/UK_drill"
+        }
+      }
+    },
+    {
+      "id": "drill.rhythm.half-time-drums",
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "The Sonic Secrets, \"Drill Drum MIDI\", read 12 December 2026",
+          "url": "https://thesonicsecrets.com/production/drum-pattern-midi-pack/"
+        }
+      ],
+      "entry": {
+        "id": "drill.rhythm.half-time-drums",
+        "kind": "rhythm",
+        "function": "drive",
+        "name": "Half-time drum kit",
+        "what": "Kick on one, snare on four, hats on the 3+3+2, and room between: the drum kit reads as one long bar of four even though it is written as two bars of four.",
+        "when": "The groove from the first drum bar; the pack's own main pattern is the model.",
+        "turn": [
+          "drop the kick to one per two bars and let the snare carry the half-time",
+          "put a rim or clap on the empty beat",
+          "strip the kit to hats for four bars"
+        ],
+        "styles": [
+          "drill/classic"
+        ],
+        "status": "documented",
+        "source": {
+          "author": "The Sonic Secrets",
+          "year": 2026,
+          "title": "\"Drill Drum MIDI\"",
+          "pages": "the drill drum patterns of the pack",
+          "url": "https://thesonicsecrets.com/production/drum-pattern-midi-pack/"
+        }
+      }
+    },
+    {
+      "id": "drill.rhythm.busy-hats-pattern",
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "The Sonic Secrets, \"Drill Drum MIDI\", read 12 December 2026",
+          "url": "https://thesonicsecrets.com/production/drum-pattern-midi-pack/"
+        }
+      ],
+      "entry": {
+        "id": "drill.rhythm.busy-hats-pattern",
+        "kind": "rhythm",
+        "function": "drive",
+        "name": "Busy hats",
+        "what": "The same half-time kit with the hats doubled up: more sixteenths, a busier top line, the groove made faster without the tempo moving.",
+        "when": "The aggressive sections, where the hats are the event rather than the clock.",
+        "turn": [
+          "use it for two bars and return to the plain pattern",
+          "let the busy hats run under the hook only",
+          "strip the kick under it so the hats carry the weight"
+        ],
+        "styles": [
+          "drill/aggressive"
+        ],
+        "status": "documented",
+        "source": {
+          "author": "The Sonic Secrets",
+          "year": 2026,
+          "title": "\"Drill Drum MIDI\"",
+          "pages": "the drill drum patterns of the pack",
+          "url": "https://thesonicsecrets.com/production/drum-pattern-midi-pack/"
+        }
+      }
+    },
+    {
+      "id": "drill.texture.sliding-808",
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "Wikipedia contributors, \"UK drill\", section \"Characteristics\", read 12 December 2026",
+          "url": "https://en.wikipedia.org/wiki/UK_drill"
+        },
+        {
+          "cite": "Wikipedia contributors, \"Drill music\", section \"Characteristics\", read 12 December 2026",
+          "url": "https://en.wikipedia.org/wiki/Drill_music"
+        }
+      ],
+      "entry": {
+        "id": "drill.texture.sliding-808",
+        "kind": "texture",
+        "function": "drive",
+        "name": "Sliding 808",
+        "what": "A bass that slides: each note overlaps the one before it, so the line bends from note to note instead of landing. It is the low end and the first thing heard in a drill beat.",
+        "when": "Under everything, from the first bass bar to the end of the section.",
+        "turn": [
+          "let the slide land on the borrowed note and fall back to the root",
+          "write the bass as one long note and let the slides be the rhythm",
+          "drop the 808 out for four bars and bring it back on the downbeat"
+        ],
+        "styles": [
+          "drill/classic",
+          "drill/dark",
+          "drill/aggressive",
+          "drill/chill"
+        ],
+        "status": "documented",
+        "source": {
+          "author": "Wikipedia contributors",
+          "year": 2026,
+          "title": "\"UK drill\"",
+          "pages": "section \"Characteristics\"",
+          "url": "https://en.wikipedia.org/wiki/UK_drill"
+        }
+      }
+    },
+    {
+      "id": "drill.texture.hard-kick",
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "Wikipedia contributors, \"UK drill\", section \"Characteristics\", read 12 December 2026",
+          "url": "https://en.wikipedia.org/wiki/UK_drill"
+        }
+      ],
+      "entry": {
+        "id": "drill.texture.hard-kick",
+        "kind": "texture",
+        "function": "drive",
+        "name": "Hard-hitting kick",
+        "what": "A kick that lands hard and often enough to be felt: short, dry, and placed against the hats rather than under them.",
+        "when": "The whole groove, and louder in the sections where the 808 steps back.",
+        "turn": [
+          "take the kick away for two bars so the hats alone carry the bar",
+          "double the kick on the last beat of every other bar",
+          "let the kick and the 808 share the low end, one of them softer"
+        ],
+        "styles": [
+          "drill/classic",
+          "drill/aggressive"
+        ],
+        "status": "documented",
+        "source": {
+          "author": "Wikipedia contributors",
+          "year": 2026,
+          "title": "\"UK drill\"",
+          "pages": "section \"Characteristics\"",
+          "url": "https://en.wikipedia.org/wiki/UK_drill"
+        }
+      }
+    },
+    {
+      "id": "drill.texture.dark-melody",
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "Wikipedia contributors, \"UK drill\", section \"Characteristics\", read 12 December 2026",
+          "url": "https://en.wikipedia.org/wiki/UK_drill"
+        }
+      ],
+      "entry": {
+        "id": "drill.texture.dark-melody",
+        "kind": "texture",
+        "function": "darken",
+        "name": "Dark melody",
+        "what": "A melody in the lower register, mostly minor, often a repeating figure of two or four bars rather than a tune with a beginning and an end.",
+        "when": "Over the groove, once the 808 has been established; and at the hook, doubled.",
+        "turn": [
+          "double it an octave up in the hook",
+          "strip it to two notes and let the 808 answer",
+          "let it fall a third below the top of the pads"
+        ],
+        "styles": [
+          "drill/classic",
+          "drill/dark",
+          "drill/aggressive"
+        ],
+        "status": "documented",
+        "source": {
+          "author": "Wikipedia contributors",
+          "year": 2026,
+          "title": "\"UK drill\"",
+          "pages": "section \"Characteristics\"",
+          "url": "https://en.wikipedia.org/wiki/UK_drill"
+        }
+      }
+    },
+    {
+      "id": "drill.texture.busy-snare",
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "Wikipedia contributors, \"Drill music\", section \"Characteristics\", read 12 December 2026",
+          "url": "https://en.wikipedia.org/wiki/Drill_music"
+        }
+      ],
+      "entry": {
+        "id": "drill.texture.busy-snare",
+        "kind": "texture",
+        "function": "contrast",
+        "name": "Busy snare",
+        "what": "A snare layer with more notes than a backbeat: rolls, extra hits and ghost notes against the beat four snare, the way Chicago drill was built.",
+        "when": "The aggressive sections, and the last bar of a section as a fill.",
+        "turn": [
+          "thin it back to one hit for two bars",
+          "use it as a fill only, at the end of each four-bar cycle",
+          "move the extra hits onto the hats' offbeats"
+        ],
+        "styles": [
+          "drill/aggressive"
+        ],
+        "status": "documented",
+        "source": {
+          "author": "Wikipedia contributors",
+          "year": 2026,
+          "title": "\"Drill music\"",
+          "pages": "section \"Characteristics\"",
+          "url": "https://en.wikipedia.org/wiki/Drill_music"
+        }
+      }
+    },
+    {
+      "id": "drill.texture.synth-brass-and-bells",
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "Wikipedia contributors, \"Drill music\", section \"Characteristics\", read 12 December 2026",
+          "url": "https://en.wikipedia.org/wiki/Drill_music"
+        }
+      ],
+      "entry": {
+        "id": "drill.texture.synth-brass-and-bells",
+        "kind": "texture",
+        "function": "colour",
+        "name": "Synth brass and bells",
+        "what": "The melodic colour of the older drill sound: a brass-like synth or a bell above the 808, short and bright, the sound that makes a drill beat recognisable.",
+        "when": "Above the melody, or instead of it in a section where the drums carry the piece.",
+        "turn": [
+          "let it answer the melody a bar later",
+          "hold one bell note over the whole section",
+          "take it away and let the cold melody stand alone"
+        ],
+        "styles": [
+          "drill/classic",
+          "drill/aggressive"
+        ],
+        "status": "documented",
+        "source": {
+          "author": "Wikipedia contributors",
+          "year": 2026,
+          "title": "\"Drill music\"",
+          "pages": "section \"Characteristics\"",
+          "url": "https://en.wikipedia.org/wiki/Drill_music"
+        }
+      }
+    },
+    {
+      "id": "drill.texture.drum-layers",
+      "basis": "taste",
+      "sources": [],
+      "entry": {
+        "id": "drill.texture.drum-layers",
+        "kind": "texture",
+        "function": "colour",
+        "name": "Drums as stacked layers",
+        "what": "The kit is not one part but several: a kick layer, a snare layer, a hat layer and a shaker layer, each on its own, stacked into one groove.",
+        "when": "Any drum section, and the reason a break is made by removing a layer rather than by changing the pattern.",
+        "turn": [
+          "remove the shaker for two bars",
+          "bring the counter-snare in under the snare for one bar",
+          "drop the kick layer and keep the hats and snare"
+        ],
+        "styles": [
+          "drill/classic",
+          "drill/aggressive"
+        ],
+        "status": "choice",
+        "source": null,
+        "why": "the author's habit, from the packs themselves: they ship one file per voice, so a layered loop is assembled by stacking its voices rather than found ready-made"
+      }
+    },
+    {
+      "id": "drill.progression.i-bii",
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "The Sonic Secrets, \"Drill 808 (slides)\", read 12 December 2026",
+          "url": "https://thesonicsecrets.com/production/drum-pattern-midi-pack/"
+        }
+      ],
+      "entry": {
+        "id": "drill.progression.i-bii",
+        "kind": "progression",
+        "function": "darken",
+        "name": "The borrowed bII",
+        "what": "A minor chord with the major second in the bass: C minor with a C# underneath. The half-step in the low end is what makes the progression sound like drill and not like pop minor.",
+        "when": "Two bars at a time, usually against the first section of the piece and again at the hook.",
+        "turn": [
+          "let the bass fall back to the root over the second bar",
+          "put the bII under the melody and a minor chord under the pads",
+          "use it once, for four bars, at the turn of the piece"
+        ],
+        "styles": [
+          "drill/classic",
+          "drill/dark"
+        ],
+        "status": "documented",
+        "source": {
+          "author": "The Sonic Secrets",
+          "year": 2026,
+          "title": "\"Drill 808 (slides)\"",
+          "pages": "the drill 808 patterns of the pack",
+          "url": "https://thesonicsecrets.com/production/drum-pattern-midi-pack/"
+        }
+      }
+    },
+    {
+      "id": "drill.progression.i-bvi-v",
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "The Sonic Secrets, \"Drill 808 (slides)\", read 12 December 2026",
+          "url": "https://thesonicsecrets.com/production/drum-pattern-midi-pack/"
+        }
+      ],
+      "entry": {
+        "id": "drill.progression.i-bvi-v",
+        "kind": "progression",
+        "function": "suspend",
+        "name": "The i-bVI-V cycle",
+        "what": "Three chords, four bars: the minor tonic, the major flat six, the dominant. The cycle does not resolve at its end, which is what keeps a drill hook hanging.",
+        "when": "The main harmonic cycle, held for four or eight bars under the whole groove.",
+        "turn": [
+          "hold the dominant for two bars before the return",
+          "drop the bVI and keep i-V",
+          "resolve onto the tonic for the last two bars of the piece"
+        ],
+        "styles": [
+          "drill/classic",
+          "drill/dark"
+        ],
+        "status": "documented",
+        "source": {
+          "author": "The Sonic Secrets",
+          "year": 2026,
+          "title": "\"Drill 808 (slides)\"",
+          "pages": "the drill 808 patterns of the pack",
+          "url": "https://thesonicsecrets.com/production/drum-pattern-midi-pack/"
+        }
+      }
+    },
+    {
+      "id": "drill.cadence.minor-plagal",
+      "basis": "taste",
+      "sources": [],
+      "entry": {
+        "id": "drill.cadence.minor-plagal",
+        "kind": "cadence",
+        "function": "arrive",
+        "name": "The plagal settle",
+        "what": "The piece ends by falling from the flat six back to the minor tonic: the same motion as \"And the glory of the Lord\", but flat and fast.",
+        "when": "The last four bars, once the tension has been held.",
+        "turn": [
+          "land on the tonic alone, with the 808 under it",
+          "take the melody off and leave the pad and the 808",
+          "let the last two bars be one long root"
+        ],
+        "styles": [
+          "drill/classic",
+          "drill/dark",
+          "drill/aggressive"
+        ],
+        "status": "choice",
+        "source": null,
+        "why": "the author's habit, from the packs' own cycle: the i-bVI-V line ends on the dominant, so the piece is given a plagal fall to settle on the tonic instead"
+      }
+    },
+    {
+      "id": "drill.voicing.chordal-pads",
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "BVKER, \"Drill Essentials (Demo)\", read 12 December 2026",
+          "url": "https://bvker.com/"
+        }
+      ],
+      "entry": {
+        "id": "drill.voicing.chordal-pads",
+        "kind": "voicing",
+        "function": "colour",
+        "name": "Chordal pads behind",
+        "what": "Chords held in the middle register, behind the melody and above the 808: the borrowed chord spelled out so the ear hears the harmony the bass only implies.",
+        "when": "Under the hook and under the breaks, not under the whole piece.",
+        "turn": [
+          "let the pad hold one chord for four bars",
+          "move the pad up an octave for the hook",
+          "write the pad as short stabs on the snare instead of a pad"
+        ],
+        "styles": [
+          "drill/classic",
+          "drill/chill"
+        ],
+        "status": "documented",
+        "source": {
+          "author": "BVKER",
+          "year": 2026,
+          "title": "\"Drill Essentials (Demo)\"",
+          "pages": "the demo patterns of the pack",
+          "url": "https://bvker.com/"
+        }
+      }
+    },
+    {
+      "id": "drill.device.crash-on-the-hook",
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "Wikipedia contributors, \"Drill music\", section \"Characteristics\", read 12 December 2026",
+          "url": "https://en.wikipedia.org/wiki/Drill_music"
+        }
+      ],
+      "entry": {
+        "id": "drill.device.crash-on-the-hook",
+        "kind": "device",
+        "function": "contrast",
+        "name": "Crash on the hook",
+        "what": "One crash, on the first bar of the hook, and nothing else for the rest of the phrase: the mark that the piece has arrived.",
+        "when": "The hook only, once per section that repeats.",
+        "turn": [
+          "let the crash ring over the first two bars of the hook",
+          "use a reverse crash into the hook instead",
+          "save the crash for the last eight bars and give the hook none"
+        ],
+        "styles": [
+          "drill/aggressive",
+          "drill/dark"
+        ],
+        "status": "documented",
+        "source": {
+          "author": "Wikipedia contributors",
+          "year": 2026,
+          "title": "\"Drill music\"",
+          "pages": "section \"Characteristics\"",
+          "url": "https://en.wikipedia.org/wiki/Drill_music"
+        }
+      }
+    },
+    {
+      "id": "drill.device.bass-drop-break",
+      "basis": "taste",
+      "sources": [],
+      "entry": {
+        "id": "drill.device.bass-drop-break",
+        "kind": "device",
+        "function": "release",
+        "name": "Drop the bass for four bars",
+        "what": "The 808 leaves for four bars while the drums keep going: the tension is in the low end, so taking it away is the break.",
+        "when": "Before the hook, or after it, where the groove needs air.",
+        "turn": [
+          "bring the 808 back on the snare, not the downbeat",
+          "leave the drums in and the pads out as well",
+          "make the first bar back a single root note"
+        ],
+        "styles": [
+          "drill/classic",
+          "drill/dark"
+        ],
+        "status": "choice",
+        "source": null,
+        "why": "the author's habit: drill's tension lives in the 808, so a break is made by taking the 808 out and letting the hats carry alone"
+      }
+    },
+    {
+      "id": "drill.device.hats-only-break",
+      "basis": "taste",
+      "sources": [],
+      "entry": {
+        "id": "drill.device.hats-only-break",
+        "kind": "device",
+        "function": "lift",
+        "name": "Hats alone for four bars",
+        "what": "Four bars with the hats and nothing else under them: the groove heard without its low end, which makes the 808 land harder when it returns.",
+        "when": "At the end of an intro, or as the last four bars of a piece.",
+        "turn": [
+          "keep the kick in and take everything else out",
+          "leave the counter-hat as the only other layer",
+          "let the hats get quieter before they return with the kit"
+        ],
+        "styles": [
+          "drill/classic",
+          "drill/dark",
+          "drill/aggressive"
+        ],
+        "status": "choice",
+        "source": null,
+        "why": "the author's habit: four bars of hats alone is the cheapest way to show the groove's shape and to make the low end return mean something"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "family": "drill",
+      "looked_for": "a sourced account of drill's chord voicings and how its cadences move",
+      "where": "not found in the sources read; the plugin's own choices cover it"
+    }
+  ]
+}
