@@ -1,0 +1,273 @@
+{
+  "id": "drill.melody.imper-e-minor-midi-spat-xpand-2-1",
+  "name": "IMPER - E MINOR ( MIDI ) @SPAT - Xpand!2 1",
+  "kind": "chords",
+  "pack": "spat-drill-melodies",
+  "publisher": "@spat",
+  "pack_title": "Drill Melodies (MIDI)",
+  "source": "melodies/MELODIES ( MIDI )/IMPER - E MINOR ( MIDI ) @SPAT.mid",
+  "source_sha256": "6b1a0bf7d5d0945c718fdbc58e11a060fab7d94ee65a9137d6e760de3c0341f7",
+  "tempo_bpm": 150.0,
+  "basis": "sourced",
+  "sources": [
+    {
+      "cite": "@spat, \"Drill Melodies (MIDI)\", IMPER - E MINOR ( MIDI ) @SPAT.mid, read 12 December 2026",
+      "url": "https://spat.audio/"
+    }
+  ],
+  "bars": 8,
+  "root_pc": 4,
+  "root_name": "E",
+  "quality": "minor",
+  "root_inferred": false,
+  "instrument": "Xpand!2 1",
+  "voices": 5,
+  "notes": [
+    {
+      "bar": 1,
+      "on": 0.0,
+      "duration": 8.0,
+      "semitones": 7,
+      "octave": 2,
+      "degree": "b6",
+      "velocity": 81
+    },
+    {
+      "bar": 1,
+      "on": 0.0,
+      "duration": 12.0,
+      "semitones": 3,
+      "octave": 2,
+      "degree": "b3",
+      "velocity": 72
+    },
+    {
+      "bar": 1,
+      "on": 0.0,
+      "duration": 16.0,
+      "semitones": 0,
+      "octave": 1,
+      "degree": "1",
+      "velocity": 15
+    },
+    {
+      "bar": 1,
+      "on": 0.0,
+      "duration": 16.0,
+      "semitones": 7,
+      "octave": 1,
+      "degree": "b6",
+      "velocity": 51
+    },
+    {
+      "bar": 1,
+      "on": 0.0,
+      "duration": 16.0,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 45
+    },
+    {
+      "bar": 2,
+      "on": 0.0,
+      "duration": 12.0,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 87
+    },
+    {
+      "bar": 3,
+      "on": 0.0,
+      "duration": 8.0,
+      "semitones": 2,
+      "octave": 2,
+      "degree": "2",
+      "velocity": 93
+    },
+    {
+      "bar": 4,
+      "on": 0.0,
+      "duration": 4.0,
+      "semitones": 3,
+      "octave": 2,
+      "degree": "b3",
+      "velocity": 84
+    },
+    {
+      "bar": 5,
+      "on": 0.0,
+      "duration": 4.0,
+      "semitones": 7,
+      "octave": 2,
+      "degree": "b6",
+      "velocity": 89
+    },
+    {
+      "bar": 5,
+      "on": 0.0,
+      "duration": 8.0,
+      "semitones": 3,
+      "octave": 2,
+      "degree": "b3",
+      "velocity": 87
+    },
+    {
+      "bar": 5,
+      "on": 0.0,
+      "duration": 10.0,
+      "semitones": 7,
+      "octave": 1,
+      "degree": "b6",
+      "velocity": 86
+    },
+    {
+      "bar": 5,
+      "on": 0.0,
+      "duration": 11.0,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 73
+    },
+    {
+      "bar": 5,
+      "on": 0.0,
+      "duration": 16.0,
+      "semitones": 0,
+      "octave": 1,
+      "degree": "1",
+      "velocity": 67
+    },
+    {
+      "bar": 6,
+      "on": 0.0,
+      "duration": 12.0,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 79
+    },
+    {
+      "bar": 6,
+      "on": 0.0,
+      "duration": 12.0,
+      "semitones": 3,
+      "octave": 2,
+      "degree": "b3",
+      "velocity": 29
+    },
+    {
+      "bar": 7,
+      "on": 0.0,
+      "duration": 8.0,
+      "semitones": 3,
+      "octave": 2,
+      "degree": "b3",
+      "velocity": 89
+    },
+    {
+      "bar": 7,
+      "on": 2.0,
+      "duration": 6.0,
+      "semitones": 2,
+      "octave": 2,
+      "degree": "2",
+      "velocity": 88
+    },
+    {
+      "bar": 8,
+      "on": 0.0,
+      "duration": 4.0,
+      "semitones": 2,
+      "octave": 2,
+      "degree": "2",
+      "velocity": 127
+    }
+  ],
+  "top_line": [
+    {
+      "bar": 1,
+      "on": 0.0,
+      "duration": 8.0,
+      "semitones": 7,
+      "octave": 2,
+      "degree": "b6",
+      "velocity": 81
+    },
+    {
+      "bar": 2,
+      "on": 0.0,
+      "duration": 12.0,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 87
+    },
+    {
+      "bar": 3,
+      "on": 0.0,
+      "duration": 8.0,
+      "semitones": 2,
+      "octave": 2,
+      "degree": "2",
+      "velocity": 93
+    },
+    {
+      "bar": 4,
+      "on": 0.0,
+      "duration": 4.0,
+      "semitones": 3,
+      "octave": 2,
+      "degree": "b3",
+      "velocity": 84
+    },
+    {
+      "bar": 5,
+      "on": 0.0,
+      "duration": 4.0,
+      "semitones": 7,
+      "octave": 2,
+      "degree": "b6",
+      "velocity": 89
+    },
+    {
+      "bar": 6,
+      "on": 0.0,
+      "duration": 12.0,
+      "semitones": 3,
+      "octave": 2,
+      "degree": "b3",
+      "velocity": 29
+    },
+    {
+      "bar": 7,
+      "on": 0.0,
+      "duration": 8.0,
+      "semitones": 3,
+      "octave": 2,
+      "degree": "b3",
+      "velocity": 89
+    },
+    {
+      "bar": 7,
+      "on": 2.0,
+      "duration": 6.0,
+      "semitones": 2,
+      "octave": 2,
+      "degree": "2",
+      "velocity": 88
+    },
+    {
+      "bar": 8,
+      "on": 0.0,
+      "duration": 4.0,
+      "semitones": 2,
+      "octave": 2,
+      "degree": "2",
+      "velocity": 127
+    }
+  ],
+  "style": "drill/classic"
+}

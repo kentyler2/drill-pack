@@ -1,0 +1,233 @@
+{
+  "id": "drill.hihat.clark-audio-drill-hihat-midi-04",
+  "name": "Drill hi-hat 04",
+  "kind": "drum_layer",
+  "pack": "clark-audio-drill-hihat",
+  "publisher": "Clark Audio",
+  "pack_title": "Drill HiHat MIDI",
+  "source": "drums/Clark Audio - Drill Hi Hat MIDI/Clark Audio - Drill HiHat MIDI 04.mid",
+  "source_sha256": "7097eef4bff4e890e87bfc4b9598514995fbafefd1c433434497949bfadc2509",
+  "tempo_bpm": 140.0,
+  "basis": "sourced",
+  "sources": [
+    {
+      "cite": "Clark Audio, \"Drill HiHat MIDI\", Clark Audio - Drill HiHat MIDI 04.mid, read 12 December 2026",
+      "url": "https://clarkaudio.com/"
+    }
+  ],
+  "bars": 4,
+  "voice": "closed_hat",
+  "notes": [
+    {
+      "bar": 1,
+      "on": 0.0,
+      "duration": 0.5,
+      "voice": "closed_hat",
+      "velocity": 102
+    },
+    {
+      "bar": 1,
+      "on": 0.75,
+      "duration": 0.5,
+      "voice": "closed_hat",
+      "velocity": 85
+    },
+    {
+      "bar": 1,
+      "on": 1.5,
+      "duration": 0.25,
+      "voice": "closed_hat",
+      "velocity": 60
+    },
+    {
+      "bar": 1,
+      "on": 1.75,
+      "duration": 0.25,
+      "voice": "closed_hat",
+      "velocity": 77
+    },
+    {
+      "bar": 1,
+      "on": 2.0,
+      "duration": 0.5,
+      "voice": "closed_hat",
+      "velocity": 102
+    },
+    {
+      "bar": 1,
+      "on": 2.75,
+      "duration": 0.5,
+      "voice": "closed_hat",
+      "velocity": 102
+    },
+    {
+      "bar": 2,
+      "on": 0.5,
+      "duration": 0.25,
+      "voice": "closed_hat",
+      "velocity": 77
+    },
+    {
+      "bar": 2,
+      "on": 0.75,
+      "duration": 0.5,
+      "voice": "closed_hat",
+      "velocity": 102
+    },
+    {
+      "bar": 2,
+      "on": 1.5,
+      "duration": 0.5,
+      "voice": "closed_hat",
+      "velocity": 102
+    },
+    {
+      "bar": 2,
+      "on": 2.0,
+      "duration": 0.25,
+      "voice": "closed_hat",
+      "velocity": 102
+    },
+    {
+      "bar": 2,
+      "on": 2.25,
+      "duration": 0.25,
+      "voice": "closed_hat",
+      "velocity": 88
+    },
+    {
+      "bar": 2,
+      "on": 2.5,
+      "duration": 0.5,
+      "voice": "closed_hat",
+      "velocity": 76
+    },
+    {
+      "bar": 2,
+      "on": 3.0,
+      "duration": 0.5,
+      "voice": "closed_hat",
+      "velocity": 59
+    },
+    {
+      "bar": 2,
+      "on": 3.5,
+      "duration": 0.5,
+      "voice": "closed_hat",
+      "velocity": 102
+    },
+    {
+      "bar": 3,
+      "on": 0.0,
+      "duration": 0.5,
+      "voice": "closed_hat",
+      "velocity": 102
+    },
+    {
+      "bar": 3,
+      "on": 0.75,
+      "duration": 0.25,
+      "voice": "closed_hat",
+      "velocity": 97
+    },
+    {
+      "bar": 3,
+      "on": 1.0,
+      "duration": 0.25,
+      "voice": "closed_hat",
+      "velocity": 76
+    },
+    {
+      "bar": 3,
+      "on": 1.25,
+      "duration": 0.25,
+      "voice": "closed_hat",
+      "velocity": 49
+    },
+    {
+      "bar": 3,
+      "on": 1.5,
+      "duration": 0.5,
+      "voice": "closed_hat",
+      "velocity": 39
+    },
+    {
+      "bar": 3,
+      "on": 2.0,
+      "duration": 0.5,
+      "voice": "closed_hat",
+      "velocity": 72
+    },
+    {
+      "bar": 3,
+      "on": 2.75,
+      "duration": 0.5,
+      "voice": "closed_hat",
+      "velocity": 102
+    },
+    {
+      "bar": 4,
+      "on": 0.5,
+      "duration": 0.25,
+      "voice": "closed_hat",
+      "velocity": 62
+    },
+    {
+      "bar": 4,
+      "on": 0.75,
+      "duration": 0.25,
+      "voice": "closed_hat",
+      "velocity": 81
+    },
+    {
+      "bar": 4,
+      "on": 1.0,
+      "duration": 0.5,
+      "voice": "closed_hat",
+      "velocity": 102
+    },
+    {
+      "bar": 4,
+      "on": 1.5,
+      "duration": 0.5,
+      "voice": "closed_hat",
+      "velocity": 102
+    },
+    {
+      "bar": 4,
+      "on": 3.0,
+      "duration": 0.25,
+      "voice": "closed_hat",
+      "velocity": 102
+    },
+    {
+      "bar": 4,
+      "on": 3.25,
+      "duration": 0.25,
+      "voice": "closed_hat",
+      "velocity": 72
+    },
+    {
+      "bar": 4,
+      "on": 3.5,
+      "duration": 0.5,
+      "voice": "closed_hat",
+      "velocity": 43
+    }
+  ],
+  "grid": [
+    {
+      "closed_hat": "x..x..xxx..x...."
+    },
+    {
+      "closed_hat": "..xx..x.xxx.x.x."
+    },
+    {
+      "closed_hat": "x..xxxx.x..x...."
+    },
+    {
+      "closed_hat": "..xxx.x.....xxx."
+    }
+  ],
+  "style": "drill/classic"
+}

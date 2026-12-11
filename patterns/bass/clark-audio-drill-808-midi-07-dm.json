@@ -1,0 +1,71 @@
+{
+  "id": "drill.bass.clark-audio-drill-808-midi-07-dm",
+  "name": "07 Dm",
+  "kind": "bass",
+  "pack": "clark-audio-drill-808",
+  "publisher": "Clark Audio",
+  "pack_title": "Drill 808 MIDIs",
+  "source": "808 bass/Clark Audio - Drill 808 MIDIs/Clark Audio - Drill 808 MIDI 07 Dm.mid",
+  "source_sha256": "7b9775c7425c97336a477470367c2ee07616551603399dc41f958b2fb3e3941c",
+  "tempo_bpm": 130.0,
+  "basis": "sourced",
+  "sources": [
+    {
+      "cite": "Clark Audio, \"Drill 808 MIDIs\", Clark Audio - Drill 808 MIDI 07 Dm.mid, read 12 December 2026",
+      "url": "https://clarkaudio.com/"
+    }
+  ],
+  "bars": 2,
+  "root_pc": 2,
+  "root_name": "D",
+  "quality": "minor",
+  "root_inferred": false,
+  "notes": [
+    {
+      "bar": 1,
+      "on": 0.0,
+      "duration": 4.0,
+      "semitones": 6,
+      "octave": 1,
+      "degree": "5",
+      "velocity": 106
+    },
+    {
+      "bar": 2,
+      "on": 2.0,
+      "duration": 1.0,
+      "semitones": 2,
+      "octave": 2,
+      "degree": "2",
+      "velocity": 106
+    },
+    {
+      "bar": 2,
+      "on": 2.5,
+      "duration": 0.5,
+      "semitones": 1,
+      "octave": 2,
+      "degree": "b2",
+      "velocity": 105
+    },
+    {
+      "bar": 2,
+      "on": 3.0,
+      "duration": 0.5,
+      "semitones": 11,
+      "octave": 1,
+      "degree": "7#",
+      "velocity": 105
+    },
+    {
+      "bar": 2,
+      "on": 3.5,
+      "duration": 0.5,
+      "semitones": 9,
+      "octave": 1,
+      "degree": "b7",
+      "velocity": 105
+    }
+  ],
+  "style": "drill/classic"
+}

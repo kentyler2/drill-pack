@@ -1,0 +1,215 @@
+{
+  "id": "drill.bass.spat-808-midi-24",
+  "name": "spat 808 24",
+  "kind": "bass",
+  "pack": "spat-808",
+  "publisher": "@spat",
+  "pack_title": "808 MIDI pack",
+  "source": "808 bass/808s/@spat - 808 midi 24.mid",
+  "source_sha256": "ba9cfbdc89069514fa8dd6b08d6f074d8081878cc02f1818b172369a73bf987b",
+  "tempo_bpm": 150.0,
+  "basis": "sourced",
+  "sources": [
+    {
+      "cite": "@spat, \"808 MIDI pack\", @spat - 808 midi 24.mid, read 12 December 2026",
+      "url": "https://spat.audio/"
+    }
+  ],
+  "bars": 8,
+  "root_pc": 0,
+  "root_name": "C",
+  "quality": "minor",
+  "root_inferred": true,
+  "notes": [
+    {
+      "bar": 1,
+      "on": 0.0,
+      "duration": 2.0,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 102
+    },
+    {
+      "bar": 3,
+      "on": 0.0,
+      "duration": 2.0,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 102
+    },
+    {
+      "bar": 4,
+      "on": 1.5,
+      "duration": 0.5,
+      "semitones": 1,
+      "octave": 2,
+      "degree": "b2",
+      "velocity": 102
+    },
+    {
+      "bar": 4,
+      "on": 2.0,
+      "duration": 0.166667,
+      "semitones": 1,
+      "octave": 2,
+      "degree": "b2",
+      "velocity": 102
+    },
+    {
+      "bar": 4,
+      "on": 2.0,
+      "duration": 0.5,
+      "semitones": 8,
+      "octave": 3,
+      "degree": "6",
+      "velocity": 85
+    },
+    {
+      "bar": 4,
+      "on": 2.5,
+      "duration": 0.166667,
+      "semitones": 1,
+      "octave": 2,
+      "degree": "b2",
+      "velocity": 102
+    },
+    {
+      "bar": 4,
+      "on": 2.5,
+      "duration": 0.5,
+      "semitones": 7,
+      "octave": 3,
+      "degree": "b6",
+      "velocity": 85
+    },
+    {
+      "bar": 4,
+      "on": 3.0,
+      "duration": 0.5,
+      "semitones": 1,
+      "octave": 2,
+      "degree": "b2",
+      "velocity": 102
+    },
+    {
+      "bar": 4,
+      "on": 3.5,
+      "duration": 0.166667,
+      "semitones": 1,
+      "octave": 2,
+      "degree": "b2",
+      "velocity": 102
+    },
+    {
+      "bar": 4,
+      "on": 3.5,
+      "duration": 0.5,
+      "semitones": 0,
+      "octave": 3,
+      "degree": "1",
+      "velocity": 85
+    },
+    {
+      "bar": 5,
+      "on": 0.0,
+      "duration": 2.0,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 102
+    },
+    {
+      "bar": 7,
+      "on": 0.0,
+      "duration": 2.0,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 102
+    },
+    {
+      "bar": 8,
+      "on": 1.5,
+      "duration": 0.5,
+      "semitones": 0,
+      "octave": 3,
+      "degree": "1",
+      "velocity": 102
+    },
+    {
+      "bar": 8,
+      "on": 2.0,
+      "duration": 0.166667,
+      "semitones": 0,
+      "octave": 3,
+      "degree": "1",
+      "velocity": 102
+    },
+    {
+      "bar": 8,
+      "on": 2.0,
+      "duration": 0.5,
+      "semitones": 3,
+      "octave": 4,
+      "degree": "b3",
+      "velocity": 84
+    },
+    {
+      "bar": 8,
+      "on": 2.5,
+      "duration": 0.166667,
+      "semitones": 0,
+      "octave": 3,
+      "degree": "1",
+      "velocity": 102
+    },
+    {
+      "bar": 8,
+      "on": 2.5,
+      "duration": 0.5,
+      "semitones": 2,
+      "octave": 4,
+      "degree": "2",
+      "velocity": 84
+    },
+    {
+      "bar": 8,
+      "on": 3.0,
+      "duration": 0.166667,
+      "semitones": 0,
+      "octave": 3,
+      "degree": "1",
+      "velocity": 102
+    },
+    {
+      "bar": 8,
+      "on": 3.0,
+      "duration": 0.5,
+      "semitones": 8,
+      "octave": 3,
+      "degree": "6",
+      "velocity": 84
+    },
+    {
+      "bar": 8,
+      "on": 3.5,
+      "duration": 0.166667,
+      "semitones": 0,
+      "octave": 3,
+      "degree": "1",
+      "velocity": 102
+    },
+    {
+      "bar": 8,
+      "on": 3.5,
+      "duration": 0.5,
+      "semitones": 7,
+      "octave": 3,
+      "degree": "b6",
+      "velocity": 84
+    }
+  ],
+  "style": "drill/classic"
+}

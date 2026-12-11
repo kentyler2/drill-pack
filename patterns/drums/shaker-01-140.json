@@ -1,0 +1,149 @@
+{
+  "id": "drill.digit.shaker-01-140",
+  "name": "shaker - loop 01 at 140 BPM",
+  "kind": "drum_layer",
+  "pack": "digit-sounds-drill-drums",
+  "publisher": "Digit Sounds",
+  "pack_title": "Free Drill Drums MIDI Pack 01",
+  "source": "drums/Digit_Sounds_Free_Drill_Drums_MIDI_Pack_01/140BPM/loop_01/DS_DM_140_loop_01_shaker.mid",
+  "source_sha256": "558e3ae8c2e815e1e08a5277db8cfd8d7ef956a19b6f3a52691a9e297f995fc0",
+  "tempo_bpm": 140.0,
+  "basis": "sourced",
+  "sources": [
+    {
+      "cite": "Digit Sounds, \"Free Drill Drums MIDI Pack 01\", DS_DM_140_loop_01_shaker.mid, read 12 December 2026",
+      "url": "https://digitalsounds.com/"
+    }
+  ],
+  "bars": 7,
+  "voice": "shaker",
+  "notes": [
+    {
+      "bar": 1,
+      "on": 0.75,
+      "duration": 0.229167,
+      "voice": "shaker",
+      "velocity": 127
+    },
+    {
+      "bar": 1,
+      "on": 1.25,
+      "duration": 0.177083,
+      "voice": "shaker",
+      "velocity": 116
+    },
+    {
+      "bar": 1,
+      "on": 1.5,
+      "duration": 0.177083,
+      "voice": "shaker",
+      "velocity": 71
+    },
+    {
+      "bar": 2,
+      "on": 0.75,
+      "duration": 0.21875,
+      "voice": "shaker",
+      "velocity": 127
+    },
+    {
+      "bar": 2,
+      "on": 1.5,
+      "duration": 0.1875,
+      "voice": "shaker",
+      "velocity": 96
+    },
+    {
+      "bar": 3,
+      "on": 0.5,
+      "duration": 0.177083,
+      "voice": "shaker",
+      "velocity": 71
+    },
+    {
+      "bar": 3,
+      "on": 0.75,
+      "duration": 0.239583,
+      "voice": "shaker",
+      "velocity": 127
+    },
+    {
+      "bar": 3,
+      "on": 1.25,
+      "duration": 0.177083,
+      "voice": "shaker",
+      "velocity": 71
+    },
+    {
+      "bar": 3,
+      "on": 1.5,
+      "duration": 0.177083,
+      "voice": "shaker",
+      "velocity": 96
+    },
+    {
+      "bar": 5,
+      "on": 0.75,
+      "duration": 0.229167,
+      "voice": "shaker",
+      "velocity": 127
+    },
+    {
+      "bar": 5,
+      "on": 1.25,
+      "duration": 0.177083,
+      "voice": "shaker",
+      "velocity": 116
+    },
+    {
+      "bar": 5,
+      "on": 1.5,
+      "duration": 0.177083,
+      "voice": "shaker",
+      "velocity": 71
+    },
+    {
+      "bar": 6,
+      "on": 1.5,
+      "duration": 0.1875,
+      "voice": "shaker",
+      "velocity": 127
+    },
+    {
+      "bar": 7,
+      "on": 0.75,
+      "duration": 0.239583,
+      "voice": "shaker",
+      "velocity": 127
+    },
+    {
+      "bar": 7,
+      "on": 1.5,
+      "duration": 0.177083,
+      "voice": "shaker",
+      "velocity": 96
+    }
+  ],
+  "grid": [
+    {
+      "shaker": "...x.xx........."
+    },
+    {
+      "shaker": "...x..x........."
+    },
+    {
+      "shaker": "..xx.xx........."
+    },
+    {},
+    {
+      "shaker": "...x.xx........."
+    },
+    {
+      "shaker": "......x........."
+    },
+    {
+      "shaker": "...x..x........."
+    }
+  ],
+  "style": "drill/classic"
+}

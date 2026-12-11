@@ -1,0 +1,204 @@
+{
+  "id": "drill.pattern.drill-01-main-142bpm",
+  "name": "01 Main",
+  "kind": "drums",
+  "pack": "sonic-secrets-drill-drum",
+  "publisher": "The Sonic Secrets",
+  "pack_title": "Drill Drum MIDI",
+  "source": "drums/The Sonic Secrets - Drill Drum MIDI/Drill_01_Main_142bpm.mid",
+  "source_sha256": "12d81d77f8552e141710f4d298a5bbb9315247a5f832245a6122414da550467d",
+  "tempo_bpm": 142.0,
+  "basis": "sourced",
+  "sources": [
+    {
+      "cite": "The Sonic Secrets, \"Drill Drum MIDI\", Drill_01_Main_142bpm.mid, read 12 December 2026",
+      "url": "https://thesonicsecrets.com/production/drum-pattern-midi-pack/"
+    }
+  ],
+  "bars": 2,
+  "notes": [
+    {
+      "bar": 1,
+      "on": 0.0,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 1,
+      "on": 0.0,
+      "duration": 0.229167,
+      "voice": "kick",
+      "velocity": 100
+    },
+    {
+      "bar": 1,
+      "on": 0.75,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 1,
+      "on": 1.5,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 1,
+      "on": 1.75,
+      "duration": 0.229167,
+      "voice": "snare",
+      "velocity": 45
+    },
+    {
+      "bar": 1,
+      "on": 2.0,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 1,
+      "on": 2.0,
+      "duration": 0.229167,
+      "voice": "snare",
+      "velocity": 100
+    },
+    {
+      "bar": 1,
+      "on": 2.5,
+      "duration": 0.229167,
+      "voice": "kick",
+      "velocity": 100
+    },
+    {
+      "bar": 1,
+      "on": 2.75,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 1,
+      "on": 3.25,
+      "duration": 0.229167,
+      "voice": "rim",
+      "velocity": 100
+    },
+    {
+      "bar": 1,
+      "on": 3.5,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 2,
+      "on": 0.0,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 2,
+      "on": 0.5,
+      "duration": 0.229167,
+      "voice": "kick",
+      "velocity": 100
+    },
+    {
+      "bar": 2,
+      "on": 0.75,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 2,
+      "on": 1.5,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 2,
+      "on": 1.5,
+      "duration": 0.229167,
+      "voice": "rim",
+      "velocity": 100
+    },
+    {
+      "bar": 2,
+      "on": 2.0,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 2,
+      "on": 2.75,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 2,
+      "on": 3.0,
+      "duration": 0.229167,
+      "voice": "snare",
+      "velocity": 100
+    },
+    {
+      "bar": 2,
+      "on": 3.25,
+      "duration": 0.0625,
+      "voice": "closed_hat",
+      "velocity": 68
+    },
+    {
+      "bar": 2,
+      "on": 3.333333,
+      "duration": 0.0625,
+      "voice": "closed_hat",
+      "velocity": 76
+    },
+    {
+      "bar": 2,
+      "on": 3.416667,
+      "duration": 0.0625,
+      "voice": "closed_hat",
+      "velocity": 84
+    },
+    {
+      "bar": 2,
+      "on": 3.5,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 2,
+      "on": 3.75,
+      "duration": 0.229167,
+      "voice": "snare",
+      "velocity": 45
+    }
+  ],
+  "grid": [
+    {
+      "closed_hat": "x..x..x.x..x..x.",
+      "kick": "x.........x.....",
+      "snare": ".......xx.......",
+      "rim": ".............x.."
+    },
+    {
+      "closed_hat": "x..x..x.x..x.xx.",
+      "kick": "..x.............",
+      "rim": "......x.........",
+      "snare": "............x..x"
+    }
+  ],
+  "style": "drill/classic"
+}

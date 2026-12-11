@@ -1,0 +1,215 @@
+{
+  "id": "drill.bass.clark-audio-drill-808-midi-12-bm",
+  "name": "12 Bm",
+  "kind": "bass",
+  "pack": "clark-audio-drill-808",
+  "publisher": "Clark Audio",
+  "pack_title": "Drill 808 MIDIs",
+  "source": "808 bass/Clark Audio - Drill 808 MIDIs/Clark Audio - Drill 808 MIDI 12 Bm.mid",
+  "source_sha256": "92ebf2bf776d984857e4fb8073fd99d757d8d8b7d8974764424ba3749b11558e",
+  "tempo_bpm": 130.0,
+  "basis": "sourced",
+  "sources": [
+    {
+      "cite": "Clark Audio, \"Drill 808 MIDIs\", Clark Audio - Drill 808 MIDI 12 Bm.mid, read 12 December 2026",
+      "url": "https://clarkaudio.com/"
+    }
+  ],
+  "bars": 8,
+  "root_pc": 11,
+  "root_name": "B",
+  "quality": "minor",
+  "root_inferred": false,
+  "notes": [
+    {
+      "bar": 1,
+      "on": 0.0,
+      "duration": 2.25,
+      "semitones": 9,
+      "octave": 0,
+      "degree": "b7",
+      "velocity": 116
+    },
+    {
+      "bar": 3,
+      "on": 0.0,
+      "duration": 2.0,
+      "semitones": 2,
+      "octave": 1,
+      "degree": "2",
+      "velocity": 116
+    },
+    {
+      "bar": 4,
+      "on": 1.0,
+      "duration": 0.989583,
+      "semitones": 2,
+      "octave": 1,
+      "degree": "2",
+      "velocity": 116
+    },
+    {
+      "bar": 4,
+      "on": 1.5,
+      "duration": 0.5,
+      "semitones": 1,
+      "octave": 1,
+      "degree": "b2",
+      "velocity": 91
+    },
+    {
+      "bar": 4,
+      "on": 2.0,
+      "duration": 1.0,
+      "semitones": 2,
+      "octave": 1,
+      "degree": "2",
+      "velocity": 116
+    },
+    {
+      "bar": 4,
+      "on": 3.0,
+      "duration": 1.0,
+      "semitones": 3,
+      "octave": 1,
+      "degree": "b3",
+      "velocity": 116
+    },
+    {
+      "bar": 4,
+      "on": 3.5,
+      "duration": 0.5,
+      "semitones": 2,
+      "octave": 1,
+      "degree": "2",
+      "velocity": 102
+    },
+    {
+      "bar": 5,
+      "on": 0.0,
+      "duration": 2.25,
+      "semitones": 9,
+      "octave": 0,
+      "degree": "b7",
+      "velocity": 116
+    },
+    {
+      "bar": 6,
+      "on": 2.0,
+      "duration": 0.375,
+      "semitones": 2,
+      "octave": 1,
+      "degree": "2",
+      "velocity": 112
+    },
+    {
+      "bar": 6,
+      "on": 2.114583,
+      "duration": 0.71875,
+      "semitones": 9,
+      "octave": 2,
+      "degree": "b7",
+      "velocity": 104
+    },
+    {
+      "bar": 6,
+      "on": 2.572917,
+      "duration": 0.40625,
+      "semitones": 9,
+      "octave": 2,
+      "degree": "b7",
+      "velocity": 105
+    },
+    {
+      "bar": 6,
+      "on": 3.020833,
+      "duration": 0.34375,
+      "semitones": 0,
+      "octave": 1,
+      "degree": "1",
+      "velocity": 115
+    },
+    {
+      "bar": 6,
+      "on": 3.104167,
+      "duration": 0.708333,
+      "semitones": 5,
+      "octave": 2,
+      "degree": "4",
+      "velocity": 106
+    },
+    {
+      "bar": 6,
+      "on": 3.552083,
+      "duration": 0.447917,
+      "semitones": 4,
+      "octave": 2,
+      "degree": "3",
+      "velocity": 107
+    },
+    {
+      "bar": 7,
+      "on": 0.0,
+      "duration": 2.0,
+      "semitones": 2,
+      "octave": 1,
+      "degree": "2",
+      "velocity": 116
+    },
+    {
+      "bar": 8,
+      "on": 0.010417,
+      "duration": 0.979167,
+      "semitones": 0,
+      "octave": 1,
+      "degree": "1",
+      "velocity": 116
+    },
+    {
+      "bar": 8,
+      "on": 1.010417,
+      "duration": 1.0,
+      "semitones": 0,
+      "octave": 1,
+      "degree": "1",
+      "velocity": 116
+    },
+    {
+      "bar": 8,
+      "on": 2.0,
+      "duration": 0.979167,
+      "semitones": 2,
+      "octave": 1,
+      "degree": "2",
+      "velocity": 116
+    },
+    {
+      "bar": 8,
+      "on": 2.479167,
+      "duration": 0.510417,
+      "semitones": 4,
+      "octave": 2,
+      "degree": "3",
+      "velocity": 116
+    },
+    {
+      "bar": 8,
+      "on": 3.0,
+      "duration": 0.479167,
+      "semitones": 0,
+      "octave": 1,
+      "degree": "1",
+      "velocity": 116
+    },
+    {
+      "bar": 8,
+      "on": 3.5,
+      "duration": 0.479167,
+      "semitones": 11,
+      "octave": 0,
+      "degree": "7#",
+      "velocity": 116
+    }
+  ],
+  "style": "drill/classic"
+}

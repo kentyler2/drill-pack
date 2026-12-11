@@ -1,0 +1,101 @@
+{
+  "id": "drill.digit.counter_snare-03-140",
+  "name": "counter_snare - loop 03 at 140 BPM",
+  "kind": "drum_layer",
+  "pack": "digit-sounds-drill-drums",
+  "publisher": "Digit Sounds",
+  "pack_title": "Free Drill Drums MIDI Pack 01",
+  "source": "drums/Digit_Sounds_Free_Drill_Drums_MIDI_Pack_01/140BPM/loop_03/DS_DM_140_loop_03_counter_snare.mid",
+  "source_sha256": "3c1c641009dc58e7df3daedddc8e049dac0cf876db8e48a7feff266ebf4ebf70",
+  "tempo_bpm": 140.0,
+  "basis": "sourced",
+  "sources": [
+    {
+      "cite": "Digit Sounds, \"Free Drill Drums MIDI Pack 01\", DS_DM_140_loop_03_counter_snare.mid, read 12 December 2026",
+      "url": "https://digitalsounds.com/"
+    }
+  ],
+  "bars": 7,
+  "voice": "counter_snare",
+  "notes": [
+    {
+      "bar": 1,
+      "on": 0.75,
+      "duration": 0.5625,
+      "voice": "counter_snare",
+      "velocity": 127
+    },
+    {
+      "bar": 1,
+      "on": 1.5,
+      "duration": 0.21875,
+      "voice": "counter_snare",
+      "velocity": 127
+    },
+    {
+      "bar": 5,
+      "on": 0.75,
+      "duration": 0.322917,
+      "voice": "counter_snare",
+      "velocity": 127
+    },
+    {
+      "bar": 5,
+      "on": 1.5,
+      "duration": 0.229167,
+      "voice": "counter_snare",
+      "velocity": 122
+    },
+    {
+      "bar": 7,
+      "on": 0.25,
+      "duration": 0.145833,
+      "voice": "counter_snare",
+      "velocity": 127
+    },
+    {
+      "bar": 7,
+      "on": 0.75,
+      "duration": 0.145833,
+      "voice": "counter_snare",
+      "velocity": 127
+    },
+    {
+      "bar": 7,
+      "on": 1.5,
+      "duration": 0.145833,
+      "voice": "counter_snare",
+      "velocity": 127
+    },
+    {
+      "bar": 7,
+      "on": 2.5,
+      "duration": 0.177083,
+      "voice": "counter_snare",
+      "velocity": 91
+    },
+    {
+      "bar": 7,
+      "on": 2.75,
+      "duration": 0.177083,
+      "voice": "counter_snare",
+      "velocity": 121
+    }
+  ],
+  "grid": [
+    {
+      "counter_snare": "...x..x........."
+    },
+    {},
+    {},
+    {},
+    {
+      "counter_snare": "...x..x........."
+    },
+    {},
+    {
+      "counter_snare": ".x.x..x...xx...."
+    }
+  ],
+  "style": "drill/classic"
+}

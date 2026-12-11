@@ -1,0 +1,206 @@
+{
+  "id": "drill.bass.spat-808-midi-18",
+  "name": "spat 808 18",
+  "kind": "bass",
+  "pack": "spat-808",
+  "publisher": "@spat",
+  "pack_title": "808 MIDI pack",
+  "source": "808 bass/808s/@spat - 808 midi 18.mid",
+  "source_sha256": "c45346db3c4d889f5e5fb9a0afd3c882b5568ae8509cb5ae09ef5a0f2825d81d",
+  "tempo_bpm": 144.0,
+  "basis": "sourced",
+  "sources": [
+    {
+      "cite": "@spat, \"808 MIDI pack\", @spat - 808 midi 18.mid, read 12 December 2026",
+      "url": "https://spat.audio/"
+    }
+  ],
+  "bars": 8,
+  "root_pc": 0,
+  "root_name": "C",
+  "quality": "minor",
+  "root_inferred": true,
+  "notes": [
+    {
+      "bar": 1,
+      "on": 0.0,
+      "duration": 2.0,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 100
+    },
+    {
+      "bar": 2,
+      "on": 2.0,
+      "duration": 2.0,
+      "semitones": 2,
+      "octave": 2,
+      "degree": "2",
+      "velocity": 100
+    },
+    {
+      "bar": 3,
+      "on": 0.0,
+      "duration": 2.0,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 100
+    },
+    {
+      "bar": 4,
+      "on": 2.0,
+      "duration": 1.5,
+      "semitones": 7,
+      "octave": 2,
+      "degree": "b6",
+      "velocity": 100
+    },
+    {
+      "bar": 4,
+      "on": 3.5,
+      "duration": 0.166667,
+      "semitones": 7,
+      "octave": 2,
+      "degree": "b6",
+      "velocity": 100
+    },
+    {
+      "bar": 4,
+      "on": 3.5,
+      "duration": 0.5,
+      "semitones": 0,
+      "octave": 3,
+      "degree": "1",
+      "velocity": 100
+    },
+    {
+      "bar": 5,
+      "on": 0.0,
+      "duration": 2.0,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 100
+    },
+    {
+      "bar": 6,
+      "on": 2.0,
+      "duration": 0.166667,
+      "semitones": 3,
+      "octave": 3,
+      "degree": "b3",
+      "velocity": 100
+    },
+    {
+      "bar": 6,
+      "on": 2.0,
+      "duration": 0.5,
+      "semitones": 2,
+      "octave": 2,
+      "degree": "2",
+      "velocity": 100
+    },
+    {
+      "bar": 6,
+      "on": 2.416667,
+      "duration": 0.166667,
+      "semitones": 2,
+      "octave": 3,
+      "degree": "2",
+      "velocity": 100
+    },
+    {
+      "bar": 6,
+      "on": 2.5,
+      "duration": 0.5,
+      "semitones": 2,
+      "octave": 2,
+      "degree": "2",
+      "velocity": 100
+    },
+    {
+      "bar": 6,
+      "on": 3.0,
+      "duration": 0.166667,
+      "semitones": 0,
+      "octave": 3,
+      "degree": "1",
+      "velocity": 100
+    },
+    {
+      "bar": 6,
+      "on": 3.0,
+      "duration": 0.5,
+      "semitones": 2,
+      "octave": 2,
+      "degree": "2",
+      "velocity": 100
+    },
+    {
+      "bar": 6,
+      "on": 3.5,
+      "duration": 0.166667,
+      "semitones": 2,
+      "octave": 3,
+      "degree": "2",
+      "velocity": 100
+    },
+    {
+      "bar": 6,
+      "on": 3.5,
+      "duration": 0.5,
+      "semitones": 2,
+      "octave": 2,
+      "degree": "2",
+      "velocity": 100
+    },
+    {
+      "bar": 7,
+      "on": 0.0,
+      "duration": 2.0,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 100
+    },
+    {
+      "bar": 7,
+      "on": 3.5,
+      "duration": 1.0,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 100
+    },
+    {
+      "bar": 8,
+      "on": 0.5,
+      "duration": 0.5,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 100
+    },
+    {
+      "bar": 8,
+      "on": 1.0,
+      "duration": 1.5,
+      "semitones": 0,
+      "octave": 3,
+      "degree": "1",
+      "velocity": 100
+    },
+    {
+      "bar": 8,
+      "on": 2.5,
+      "duration": 1.5,
+      "semitones": 7,
+      "octave": 2,
+      "degree": "b6",
+      "velocity": 100
+    }
+  ],
+  "style": "drill/classic"
+}

@@ -1,0 +1,107 @@
+{
+  "id": "drill.bass.clark-audio-drill-808-midi-10-em",
+  "name": "10 Em",
+  "kind": "bass",
+  "pack": "clark-audio-drill-808",
+  "publisher": "Clark Audio",
+  "pack_title": "Drill 808 MIDIs",
+  "source": "808 bass/Clark Audio - Drill 808 MIDIs/Clark Audio - Drill 808 MIDI 10 Em.mid",
+  "source_sha256": "e1fece982fdfd94ab7cf7f55bf631f0953f0c3a5feb03669af57579901ba1406",
+  "tempo_bpm": 130.0,
+  "basis": "sourced",
+  "sources": [
+    {
+      "cite": "Clark Audio, \"Drill 808 MIDIs\", Clark Audio - Drill 808 MIDI 10 Em.mid, read 12 December 2026",
+      "url": "https://clarkaudio.com/"
+    }
+  ],
+  "bars": 4,
+  "root_pc": 4,
+  "root_name": "E",
+  "quality": "minor",
+  "root_inferred": false,
+  "notes": [
+    {
+      "bar": 1,
+      "on": 0.0,
+      "duration": 3.5,
+      "semitones": 6,
+      "octave": 1,
+      "degree": "5",
+      "velocity": 98
+    },
+    {
+      "bar": 2,
+      "on": 3.0,
+      "duration": 0.5,
+      "semitones": 11,
+      "octave": 1,
+      "degree": "7#",
+      "velocity": 98
+    },
+    {
+      "bar": 2,
+      "on": 3.5,
+      "duration": 0.5,
+      "semitones": 2,
+      "octave": 2,
+      "degree": "2",
+      "velocity": 98
+    },
+    {
+      "bar": 3,
+      "on": 0.0,
+      "duration": 3.5,
+      "semitones": 6,
+      "octave": 1,
+      "degree": "5",
+      "velocity": 98
+    },
+    {
+      "bar": 4,
+      "on": 1.5,
+      "duration": 0.5,
+      "semitones": 6,
+      "octave": 2,
+      "degree": "5",
+      "velocity": 102
+    },
+    {
+      "bar": 4,
+      "on": 2.0,
+      "duration": 0.5,
+      "semitones": 6,
+      "octave": 2,
+      "degree": "5",
+      "velocity": 100
+    },
+    {
+      "bar": 4,
+      "on": 2.5,
+      "duration": 0.5,
+      "semitones": 1,
+      "octave": 2,
+      "degree": "b2",
+      "velocity": 97
+    },
+    {
+      "bar": 4,
+      "on": 3.0,
+      "duration": 0.5,
+      "semitones": 2,
+      "octave": 2,
+      "degree": "2",
+      "velocity": 95
+    },
+    {
+      "bar": 4,
+      "on": 3.5,
+      "duration": 0.5,
+      "semitones": 1,
+      "octave": 2,
+      "degree": "b2",
+      "velocity": 98
+    }
+  ],
+  "style": "drill/classic"
+}

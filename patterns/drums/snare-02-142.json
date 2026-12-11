@@ -1,0 +1,112 @@
+{
+  "id": "drill.digit.snare-02-142",
+  "name": "snare - loop 02 at 142 BPM",
+  "kind": "drum_layer",
+  "pack": "digit-sounds-drill-drums",
+  "publisher": "Digit Sounds",
+  "pack_title": "Free Drill Drums MIDI Pack 01",
+  "source": "drums/Digit_Sounds_Free_Drill_Drums_MIDI_Pack_01/142BPM/loop_02/DS_DM_142_loop_02_snare.mid",
+  "source_sha256": "0c4b29d00ae1c9ec2b5fb2081345f282c04cc9762706a2690cd928d2be070451",
+  "tempo_bpm": 142.0,
+  "basis": "sourced",
+  "sources": [
+    {
+      "cite": "Digit Sounds, \"Free Drill Drums MIDI Pack 01\", DS_DM_142_loop_02_snare.mid, read 12 December 2026",
+      "url": "https://digitalsounds.com/"
+    }
+  ],
+  "bars": 8,
+  "voice": "snare",
+  "notes": [
+    {
+      "bar": 1,
+      "on": 2.0,
+      "duration": 0.28125,
+      "voice": "snare",
+      "velocity": 127
+    },
+    {
+      "bar": 2,
+      "on": 3.5,
+      "duration": 0.239583,
+      "voice": "snare",
+      "velocity": 127
+    },
+    {
+      "bar": 3,
+      "on": 2.0,
+      "duration": 0.25,
+      "voice": "snare",
+      "velocity": 127
+    },
+    {
+      "bar": 4,
+      "on": 3.5,
+      "duration": 0.291667,
+      "voice": "snare",
+      "velocity": 127
+    },
+    {
+      "bar": 5,
+      "on": 2.0,
+      "duration": 0.25,
+      "voice": "snare",
+      "velocity": 127
+    },
+    {
+      "bar": 6,
+      "on": 3.5,
+      "duration": 0.291667,
+      "voice": "snare",
+      "velocity": 127
+    },
+    {
+      "bar": 7,
+      "on": 2.0,
+      "duration": 0.229167,
+      "voice": "snare",
+      "velocity": 127
+    },
+    {
+      "bar": 8,
+      "on": 1.5,
+      "duration": 0.166667,
+      "voice": "snare",
+      "velocity": 127
+    },
+    {
+      "bar": 8,
+      "on": 3.0,
+      "duration": 0.166667,
+      "voice": "snare",
+      "velocity": 127
+    }
+  ],
+  "grid": [
+    {
+      "snare": "........x......."
+    },
+    {
+      "snare": "..............x."
+    },
+    {
+      "snare": "........x......."
+    },
+    {
+      "snare": "..............x."
+    },
+    {
+      "snare": "........x......."
+    },
+    {
+      "snare": "..............x."
+    },
+    {
+      "snare": "........x......."
+    },
+    {
+      "snare": "......x.....x..."
+    }
+  ],
+  "style": "drill/classic"
+}

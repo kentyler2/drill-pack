@@ -1,0 +1,69 @@
+{
+  "id": "drill.digit.clap-01-142",
+  "name": "clap - loop 01 at 142 BPM",
+  "kind": "drum_layer",
+  "pack": "digit-sounds-drill-drums",
+  "publisher": "Digit Sounds",
+  "pack_title": "Free Drill Drums MIDI Pack 01",
+  "source": "drums/Digit_Sounds_Free_Drill_Drums_MIDI_Pack_01/142BPM/loop_01/DS_DM_142_loop_01_clap.mid",
+  "source_sha256": "902e7a3e115c8f02806b7271cd7d6c396448f2a23c5f5b7d77693d2bce42604e",
+  "tempo_bpm": 142.0,
+  "basis": "sourced",
+  "sources": [
+    {
+      "cite": "Digit Sounds, \"Free Drill Drums MIDI Pack 01\", DS_DM_142_loop_01_clap.mid, read 12 December 2026",
+      "url": "https://digitalsounds.com/"
+    }
+  ],
+  "bars": 8,
+  "voice": "clap",
+  "notes": [
+    {
+      "bar": 1,
+      "on": 2.0,
+      "duration": 0.385417,
+      "voice": "clap",
+      "velocity": 127
+    },
+    {
+      "bar": 4,
+      "on": 3.0,
+      "duration": 0.385417,
+      "voice": "clap",
+      "velocity": 127
+    },
+    {
+      "bar": 5,
+      "on": 2.0,
+      "duration": 0.385417,
+      "voice": "clap",
+      "velocity": 127
+    },
+    {
+      "bar": 8,
+      "on": 3.0,
+      "duration": 0.385417,
+      "voice": "clap",
+      "velocity": 127
+    }
+  ],
+  "grid": [
+    {
+      "clap": "........x......."
+    },
+    {},
+    {},
+    {
+      "clap": "............x..."
+    },
+    {
+      "clap": "........x......."
+    },
+    {},
+    {},
+    {
+      "clap": "............x..."
+    }
+  ],
+  "style": "drill/classic"
+}

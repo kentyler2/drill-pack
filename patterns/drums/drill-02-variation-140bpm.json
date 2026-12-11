@@ -1,0 +1,218 @@
+{
+  "id": "drill.pattern.drill-02-variation-140bpm",
+  "name": "02 Variation",
+  "kind": "drums",
+  "pack": "sonic-secrets-drill-drum",
+  "publisher": "The Sonic Secrets",
+  "pack_title": "Drill Drum MIDI",
+  "source": "drums/The Sonic Secrets - Drill Drum MIDI/Drill_02_Variation_140bpm.mid",
+  "source_sha256": "17a44b836508e1fbfb56d20151a31c2bccebd3fe9a7b4efc5be75338c5816498",
+  "tempo_bpm": 140.0,
+  "basis": "sourced",
+  "sources": [
+    {
+      "cite": "The Sonic Secrets, \"Drill Drum MIDI\", Drill_02_Variation_140bpm.mid, read 12 December 2026",
+      "url": "https://thesonicsecrets.com/production/drum-pattern-midi-pack/"
+    }
+  ],
+  "bars": 2,
+  "notes": [
+    {
+      "bar": 1,
+      "on": 0.0,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 1,
+      "on": 0.0,
+      "duration": 0.229167,
+      "voice": "kick",
+      "velocity": 100
+    },
+    {
+      "bar": 1,
+      "on": 0.75,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 1,
+      "on": 1.25,
+      "duration": 0.229167,
+      "voice": "rim",
+      "velocity": 100
+    },
+    {
+      "bar": 1,
+      "on": 1.5,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 1,
+      "on": 1.5,
+      "duration": 0.229167,
+      "voice": "kick",
+      "velocity": 100
+    },
+    {
+      "bar": 1,
+      "on": 2.0,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 1,
+      "on": 2.0,
+      "duration": 0.229167,
+      "voice": "snare",
+      "velocity": 100
+    },
+    {
+      "bar": 1,
+      "on": 2.75,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 1,
+      "on": 3.5,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 1,
+      "on": 3.75,
+      "duration": 0.229167,
+      "voice": "snare",
+      "velocity": 45
+    },
+    {
+      "bar": 2,
+      "on": 0.0,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 2,
+      "on": 0.0,
+      "duration": 0.229167,
+      "voice": "kick",
+      "velocity": 100
+    },
+    {
+      "bar": 2,
+      "on": 0.75,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 2,
+      "on": 1.5,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 2,
+      "on": 2.0,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 2,
+      "on": 2.5,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 80
+    },
+    {
+      "bar": 2,
+      "on": 2.5,
+      "duration": 0.104167,
+      "voice": "kick",
+      "velocity": 100
+    },
+    {
+      "bar": 2,
+      "on": 2.625,
+      "duration": 0.104167,
+      "voice": "closed_hat",
+      "velocity": 88
+    },
+    {
+      "bar": 2,
+      "on": 2.75,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 2,
+      "on": 2.75,
+      "duration": 0.229167,
+      "voice": "snare",
+      "velocity": 45
+    },
+    {
+      "bar": 2,
+      "on": 3.0,
+      "duration": 0.229167,
+      "voice": "snare",
+      "velocity": 100
+    },
+    {
+      "bar": 2,
+      "on": 3.25,
+      "duration": 0.0625,
+      "voice": "closed_hat",
+      "velocity": 68
+    },
+    {
+      "bar": 2,
+      "on": 3.333333,
+      "duration": 0.0625,
+      "voice": "closed_hat",
+      "velocity": 76
+    },
+    {
+      "bar": 2,
+      "on": 3.416667,
+      "duration": 0.0625,
+      "voice": "closed_hat",
+      "velocity": 84
+    },
+    {
+      "bar": 2,
+      "on": 3.5,
+      "duration": 0.229167,
+      "voice": "open_hat",
+      "velocity": 100
+    }
+  ],
+  "grid": [
+    {
+      "closed_hat": "x..x..x.x..x..x.",
+      "kick": "x.....x.........",
+      "rim": ".....x..........",
+      "snare": "........x......x"
+    },
+    {
+      "closed_hat": "x..x..x.x.xx.xx.",
+      "kick": "x.........x.....",
+      "snare": "...........xx...",
+      "open_hat": "..............x."
+    }
+  ],
+  "style": "drill/classic"
+}

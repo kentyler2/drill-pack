@@ -1,0 +1,68 @@
+{
+  "id": "drill.digit.open_hat-02-140",
+  "name": "open_hat - loop 02 at 140 BPM",
+  "kind": "drum_layer",
+  "pack": "digit-sounds-drill-drums",
+  "publisher": "Digit Sounds",
+  "pack_title": "Free Drill Drums MIDI Pack 01",
+  "source": "drums/Digit_Sounds_Free_Drill_Drums_MIDI_Pack_01/140BPM/loop_02/DS_DM_140_loop_02_open_hats.mid",
+  "source_sha256": "a42398e48ce8232eee88a012a4f71919563d19a2421ff9b1228b91b531a5f73b",
+  "tempo_bpm": 140.0,
+  "basis": "sourced",
+  "sources": [
+    {
+      "cite": "Digit Sounds, \"Free Drill Drums MIDI Pack 01\", DS_DM_140_loop_02_open_hats.mid, read 12 December 2026",
+      "url": "https://digitalsounds.com/"
+    }
+  ],
+  "bars": 7,
+  "voice": "open_hat",
+  "notes": [
+    {
+      "bar": 1,
+      "on": 1.0,
+      "duration": 1.0,
+      "voice": "open_hat",
+      "velocity": 127
+    },
+    {
+      "bar": 3,
+      "on": 1.0,
+      "duration": 1.0,
+      "voice": "open_hat",
+      "velocity": 127
+    },
+    {
+      "bar": 5,
+      "on": 1.0,
+      "duration": 1.0,
+      "voice": "open_hat",
+      "velocity": 127
+    },
+    {
+      "bar": 7,
+      "on": 1.0,
+      "duration": 1.0,
+      "voice": "open_hat",
+      "velocity": 127
+    }
+  ],
+  "grid": [
+    {
+      "open_hat": "....x..........."
+    },
+    {},
+    {
+      "open_hat": "....x..........."
+    },
+    {},
+    {
+      "open_hat": "....x..........."
+    },
+    {},
+    {
+      "open_hat": "....x..........."
+    }
+  ],
+  "style": "drill/classic"
+}

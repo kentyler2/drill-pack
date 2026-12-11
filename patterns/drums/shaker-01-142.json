@@ -1,0 +1,90 @@
+{
+  "id": "drill.digit.shaker-01-142",
+  "name": "shaker - loop 01 at 142 BPM",
+  "kind": "drum_layer",
+  "pack": "digit-sounds-drill-drums",
+  "publisher": "Digit Sounds",
+  "pack_title": "Free Drill Drums MIDI Pack 01",
+  "source": "drums/Digit_Sounds_Free_Drill_Drums_MIDI_Pack_01/142BPM/loop_01/DS_DM_142_loop_01_shaker.mid",
+  "source_sha256": "6cd9224bda1cceedfe33dd1218e604d4ee53d2174f5fa3d7f93014f449b94e7e",
+  "tempo_bpm": 142.0,
+  "basis": "sourced",
+  "sources": [
+    {
+      "cite": "Digit Sounds, \"Free Drill Drums MIDI Pack 01\", DS_DM_142_loop_01_shaker.mid, read 12 December 2026",
+      "url": "https://digitalsounds.com/"
+    }
+  ],
+  "bars": 5,
+  "voice": "shaker",
+  "notes": [
+    {
+      "bar": 1,
+      "on": 0.5,
+      "duration": 0.145833,
+      "voice": "shaker",
+      "velocity": 57
+    },
+    {
+      "bar": 1,
+      "on": 0.75,
+      "duration": 0.1875,
+      "voice": "shaker",
+      "velocity": 94
+    },
+    {
+      "bar": 1,
+      "on": 1.25,
+      "duration": 0.15625,
+      "voice": "shaker",
+      "velocity": 57
+    },
+    {
+      "bar": 1,
+      "on": 1.5,
+      "duration": 0.197917,
+      "voice": "shaker",
+      "velocity": 127
+    },
+    {
+      "bar": 5,
+      "on": 0.5,
+      "duration": 0.145833,
+      "voice": "shaker",
+      "velocity": 57
+    },
+    {
+      "bar": 5,
+      "on": 0.75,
+      "duration": 0.1875,
+      "voice": "shaker",
+      "velocity": 94
+    },
+    {
+      "bar": 5,
+      "on": 1.25,
+      "duration": 0.15625,
+      "voice": "shaker",
+      "velocity": 57
+    },
+    {
+      "bar": 5,
+      "on": 1.5,
+      "duration": 0.197917,
+      "voice": "shaker",
+      "velocity": 127
+    }
+  ],
+  "grid": [
+    {
+      "shaker": "..xx.xx........."
+    },
+    {},
+    {},
+    {},
+    {
+      "shaker": "..xx.xx........."
+    }
+  ],
+  "style": "drill/classic"
+}

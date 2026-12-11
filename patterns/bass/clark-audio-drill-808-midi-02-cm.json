@@ -1,0 +1,152 @@
+{
+  "id": "drill.bass.clark-audio-drill-808-midi-02-cm",
+  "name": "02 Cm",
+  "kind": "bass",
+  "pack": "clark-audio-drill-808",
+  "publisher": "Clark Audio",
+  "pack_title": "Drill 808 MIDIs",
+  "source": "808 bass/Clark Audio - Drill 808 MIDIs/Clark Audio - Drill 808 MIDI 02 Cm.mid",
+  "source_sha256": "3b31dae3280e4c867fc27998810032614752ab447f3926f1aad52e9b54cd65c5",
+  "tempo_bpm": 145.0,
+  "basis": "sourced",
+  "sources": [
+    {
+      "cite": "Clark Audio, \"Drill 808 MIDIs\", Clark Audio - Drill 808 MIDI 02 Cm.mid, read 12 December 2026",
+      "url": "https://clarkaudio.com/"
+    }
+  ],
+  "bars": 4,
+  "root_pc": 0,
+  "root_name": "C",
+  "quality": "minor",
+  "root_inferred": false,
+  "notes": [
+    {
+      "bar": 1,
+      "on": 0.0,
+      "duration": 2.0,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 127
+    },
+    {
+      "bar": 2,
+      "on": 1.0,
+      "duration": 1.0,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 127
+    },
+    {
+      "bar": 2,
+      "on": 2.0,
+      "duration": 0.375,
+      "semitones": 8,
+      "octave": 2,
+      "degree": "6",
+      "velocity": 127
+    },
+    {
+      "bar": 2,
+      "on": 2.5,
+      "duration": 0.125,
+      "semitones": 8,
+      "octave": 2,
+      "degree": "6",
+      "velocity": 127
+    },
+    {
+      "bar": 2,
+      "on": 2.625,
+      "duration": 0.125,
+      "semitones": 8,
+      "octave": 2,
+      "degree": "6",
+      "velocity": 127
+    },
+    {
+      "bar": 2,
+      "on": 2.75,
+      "duration": 0.25,
+      "semitones": 8,
+      "octave": 2,
+      "degree": "6",
+      "velocity": 127
+    },
+    {
+      "bar": 2,
+      "on": 3.0,
+      "duration": 0.375,
+      "semitones": 7,
+      "octave": 2,
+      "degree": "b6",
+      "velocity": 127
+    },
+    {
+      "bar": 2,
+      "on": 3.5,
+      "duration": 0.375,
+      "semitones": 7,
+      "octave": 2,
+      "degree": "b6",
+      "velocity": 127
+    },
+    {
+      "bar": 3,
+      "on": 0.0,
+      "duration": 2.0,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 127
+    },
+    {
+      "bar": 4,
+      "on": 2.0,
+      "duration": 0.25,
+      "semitones": 7,
+      "octave": 3,
+      "degree": "b6",
+      "velocity": 103
+    },
+    {
+      "bar": 4,
+      "on": 2.25,
+      "duration": 0.25,
+      "semitones": 7,
+      "octave": 3,
+      "degree": "b6",
+      "velocity": 109
+    },
+    {
+      "bar": 4,
+      "on": 2.5,
+      "duration": 0.5,
+      "semitones": 7,
+      "octave": 3,
+      "degree": "b6",
+      "velocity": 112
+    },
+    {
+      "bar": 4,
+      "on": 3.0,
+      "duration": 0.5,
+      "semitones": 8,
+      "octave": 3,
+      "degree": "6",
+      "velocity": 127
+    },
+    {
+      "bar": 4,
+      "on": 3.5,
+      "duration": 0.5,
+      "semitones": 7,
+      "octave": 3,
+      "degree": "b6",
+      "velocity": 106
+    }
+  ],
+  "style": "drill/classic"
+}

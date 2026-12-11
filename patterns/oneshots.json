@@ -1,0 +1,2016 @@
+{
+  "count": 55,
+  "oneshots": [
+    {
+      "id": "drill.oneshot.spat-cs-midi-01",
+      "name": "@spat - cs midi 01",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 01.mid",
+      "source_sha256": "94a312dd2cde72262b279c29b1bbafcbbe36b872fd52ea3e1a781bea63e82dae",
+      "tempo_bpm": 144.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - cs midi 01.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - belek cs 1",
+      "hits": 74,
+      "pitches": [
+        60
+      ],
+      "pitch_names": [
+        "C"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 16,
+        "max": 107
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-cs-midi-02",
+      "name": "@spat - cs midi 02",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 02.mid",
+      "source_sha256": "91c4aae79697d09c03070ff1b6ec673f6f016fca15fd20927c2e50a759dc9a98",
+      "tempo_bpm": 144.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - cs midi 02.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - belek cs 1",
+      "hits": 86,
+      "pitches": [
+        60
+      ],
+      "pitch_names": [
+        "C"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 13,
+        "max": 107
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-cs-midi-03",
+      "name": "@spat - cs midi 03",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 03.mid",
+      "source_sha256": "f473719dd3da82422f97a22950e5b906c2e38a6d7f57b2b08c52c6a9d040b7e0",
+      "tempo_bpm": 144.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - cs midi 03.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - belek cs 1",
+      "hits": 72,
+      "pitches": [
+        60,
+        62
+      ],
+      "pitch_names": [
+        "C",
+        "D"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 19,
+        "max": 100
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-cs-midi-04",
+      "name": "@spat - cs midi 04",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 04.mid",
+      "source_sha256": "23f3f2e9e1dd3168e6725ae564cf633d602aa8ebd773acbfd7cbd0b6cf05f823",
+      "tempo_bpm": 144.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - cs midi 04.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - belek cs 1",
+      "hits": 86,
+      "pitches": [
+        60,
+        62
+      ],
+      "pitch_names": [
+        "C",
+        "D"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 13,
+        "max": 100
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-cs-midi-05",
+      "name": "@spat - cs midi 05",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 05.mid",
+      "source_sha256": "6593ac682db727ba425490641078e55af1e3bed2836574dd51ee62b3ef632a62",
+      "tempo_bpm": 144.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - cs midi 05.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - belek cs 1",
+      "hits": 50,
+      "pitches": [
+        60
+      ],
+      "pitch_names": [
+        "C"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 24,
+        "max": 100
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-cs-midi-06",
+      "name": "@spat - cs midi 06",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 06.mid",
+      "source_sha256": "decdedc7d38e78064331673d17a7bc54e93d6a55ff0538e91a8bbde923207d3a",
+      "tempo_bpm": 144.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - cs midi 06.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - belek cs 1",
+      "hits": 100,
+      "pitches": [
+        60,
+        63
+      ],
+      "pitch_names": [
+        "C",
+        "Eb"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 21,
+        "max": 100
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-cs-midi-07",
+      "name": "@spat - cs midi 07",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 07.mid",
+      "source_sha256": "433131bcd639ec4abffa0fba31d2e10ccb75dc5cda64a0930927a202829d8cda",
+      "tempo_bpm": 144.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - cs midi 07.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - belek cs 1",
+      "hits": 80,
+      "pitches": [
+        60
+      ],
+      "pitch_names": [
+        "C"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 22,
+        "max": 100
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-cs-midi-08",
+      "name": "@spat - cs midi 08",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 08.mid",
+      "source_sha256": "4a05e48f0db110c778e282aba711710d453f2fa4608d0e81a02c62bcbddc75c8",
+      "tempo_bpm": 144.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - cs midi 08.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - belek cs 1",
+      "hits": 104,
+      "pitches": [
+        55,
+        60,
+        63
+      ],
+      "pitch_names": [
+        "G",
+        "C",
+        "Eb"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 24,
+        "max": 100
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-cs-midi-09",
+      "name": "@spat - cs midi 09",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 09.mid",
+      "source_sha256": "d1e289b95e42fa74a7697ce7cda8e860b7def08050bbfef181696f371ce09dd8",
+      "tempo_bpm": 144.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - cs midi 09.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - belek cs 1",
+      "hits": 46,
+      "pitches": [
+        60
+      ],
+      "pitch_names": [
+        "C"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 68,
+        "max": 100
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-cs-midi-10",
+      "name": "@spat - cs midi 10",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 10.mid",
+      "source_sha256": "b30abeb647170da6deb20afff54c67699cb0222c8065d5b31aac5ef567b9a390",
+      "tempo_bpm": 144.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - cs midi 10.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - belek cs 1",
+      "hits": 92,
+      "pitches": [
+        60,
+        62
+      ],
+      "pitch_names": [
+        "C",
+        "D"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 17,
+        "max": 105
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-cs-midi-11",
+      "name": "@spat - cs midi 11",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 11.mid",
+      "source_sha256": "b094164fe0472e66adf72134380173e7e30e90a1ee75715480be9118a6a5dc37",
+      "tempo_bpm": 144.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - cs midi 11.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - belek cs 1",
+      "hits": 53,
+      "pitches": [
+        60
+      ],
+      "pitch_names": [
+        "C"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 21,
+        "max": 100
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-cs-midi-12",
+      "name": "@spat - cs midi 12",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 12.mid",
+      "source_sha256": "68e5eeaaa69447126513cbc2a114ef61385ad36a37f12a1302ce268cdf8496c3",
+      "tempo_bpm": 144.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - cs midi 12.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - belek cs 1",
+      "hits": 84,
+      "pitches": [
+        60,
+        63
+      ],
+      "pitch_names": [
+        "C",
+        "Eb"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 14,
+        "max": 100
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-cs-midi-13",
+      "name": "@spat - cs midi 13",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 13.mid",
+      "source_sha256": "626202f876d4924198e3ac372aec9f42012870344dbf2844aaa7fa0e3bce251e",
+      "tempo_bpm": 144.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - cs midi 13.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - belek cs 1",
+      "hits": 102,
+      "pitches": [
+        59,
+        60,
+        63
+      ],
+      "pitch_names": [
+        "B",
+        "C",
+        "Eb"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 14,
+        "max": 100
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-cs-midi-14",
+      "name": "@spat - cs midi 14",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 14.mid",
+      "source_sha256": "2928b0bf506ae5426ed40b5f4e8869536a78907d86d1045459a47fc790350fa0",
+      "tempo_bpm": 144.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - cs midi 14.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - belek cs 1",
+      "hits": 74,
+      "pitches": [
+        60
+      ],
+      "pitch_names": [
+        "C"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 23,
+        "max": 101
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-cs-midi-15",
+      "name": "@spat - cs midi 15",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 15.mid",
+      "source_sha256": "ce369aba992daa26f035868ca48ddececece51a69d082a36b5a56c1222ae3022",
+      "tempo_bpm": 144.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - cs midi 15.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - belek cs 1",
+      "hits": 112,
+      "pitches": [
+        60,
+        62
+      ],
+      "pitch_names": [
+        "C",
+        "D"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 23,
+        "max": 106
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-cs-midi-16",
+      "name": "@spat - cs midi 16",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 16.mid",
+      "source_sha256": "afa4c233f46f35e2abb6df735778b5b4f5ba1e90d73a775a5c2e0e480e2ea585",
+      "tempo_bpm": 144.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - cs midi 16.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - belek cs 1",
+      "hits": 56,
+      "pitches": [
+        60,
+        62
+      ],
+      "pitch_names": [
+        "C",
+        "D"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 9,
+        "max": 100
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-cs-midi-17",
+      "name": "@spat - cs midi 17",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 17.mid",
+      "source_sha256": "bdf261d1ef6bb34573671676f30790fa8fc39e74c073685695115cebe032df8a",
+      "tempo_bpm": 144.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - cs midi 17.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - belek cs 1",
+      "hits": 80,
+      "pitches": [
+        60
+      ],
+      "pitch_names": [
+        "C"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 9,
+        "max": 100
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-cs-midi-18",
+      "name": "@spat - cs midi 18",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 18.mid",
+      "source_sha256": "be1962664c2a468722c3c4b177284b7611d959f0d9423e24b6db235d4249be12",
+      "tempo_bpm": 144.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - cs midi 18.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - belek cs 1",
+      "hits": 36,
+      "pitches": [
+        54,
+        60,
+        63
+      ],
+      "pitch_names": [
+        "F#",
+        "C",
+        "Eb"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 40,
+        "max": 100
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-cs-midi-19",
+      "name": "@spat - cs midi 19",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 19.mid",
+      "source_sha256": "4bf2d6d7219a49ff523bf50d83ebea928233aa02e145f66664c34d4f96f7ef2f",
+      "tempo_bpm": 144.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - cs midi 19.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - bongo 01 cs 1",
+      "hits": 43,
+      "pitches": [
+        60
+      ],
+      "pitch_names": [
+        "C"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 46,
+        "max": 100
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-cs-midi-20",
+      "name": "@spat - cs midi 20",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 20.mid",
+      "source_sha256": "8b29a84c3fed47f69de2cdc20506779955ec39a7c60c738d5394e091c7442153",
+      "tempo_bpm": 144.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - cs midi 20.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - bongo 01 cs 1",
+      "hits": 76,
+      "pitches": [
+        60
+      ],
+      "pitch_names": [
+        "C"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 36,
+        "max": 100
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-cs-midi-21",
+      "name": "@spat - cs midi 21",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 21.mid",
+      "source_sha256": "a00c0b27f83524c68837aad24d051d6170d878e652ac82d7c37c5521585faa1e",
+      "tempo_bpm": 143.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - cs midi 21.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - auriga cs 1",
+      "hits": 120,
+      "pitches": [
+        55,
+        56,
+        57,
+        58,
+        60,
+        61,
+        63
+      ],
+      "pitch_names": [
+        "G",
+        "Ab",
+        "A",
+        "Bb",
+        "C",
+        "C#",
+        "Eb"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.25
+      },
+      "velocity": {
+        "min": 11,
+        "max": 103
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-cs-midi-22",
+      "name": "@spat - cs midi 22",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 22.mid",
+      "source_sha256": "ca502b8589bef2626f45925af3a4ef56d551f3f34e3fd0e60d83da775a138a67",
+      "tempo_bpm": 143.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - cs midi 22.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - russ cs 1",
+      "hits": 46,
+      "pitches": [
+        60
+      ],
+      "pitch_names": [
+        "C"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 100,
+        "max": 100
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-cs-midi-23",
+      "name": "@spat - cs midi 23",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 23.mid",
+      "source_sha256": "1ac58df18742058af32acbd4270fc649730807c66fc25f976029f46123ee1dbe",
+      "tempo_bpm": 147.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - cs midi 23.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - belek cs 1",
+      "hits": 75,
+      "pitches": [
+        57,
+        58,
+        60
+      ],
+      "pitch_names": [
+        "A",
+        "Bb",
+        "C"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 9,
+        "max": 100
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-cs-midi-24",
+      "name": "@spat - cs midi 24",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 24.mid",
+      "source_sha256": "431f22254f56da981fd445600b757f4e017dd108092c36ee13f8afb42df8811a",
+      "tempo_bpm": 147.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - cs midi 24.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@errorbeats_uk - Fat Countersnare 1",
+      "hits": 46,
+      "pitches": [
+        60
+      ],
+      "pitch_names": [
+        "C"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 68,
+        "max": 100
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-cs-midi-25",
+      "name": "@spat - cs midi 25",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 25.mid",
+      "source_sha256": "3fe7e06bcf4c2aeba6e19cf08e10987ff2f657794d3b06acb6969f3312d57bd7",
+      "tempo_bpm": 145.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - cs midi 25.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - count cs 1",
+      "hits": 136,
+      "pitches": [
+        56,
+        58,
+        60,
+        61,
+        63,
+        64
+      ],
+      "pitch_names": [
+        "Ab",
+        "Bb",
+        "C",
+        "C#",
+        "Eb",
+        "E"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.25
+      },
+      "velocity": {
+        "min": 3,
+        "max": 102
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-cs-midi-26",
+      "name": "@spat - cs midi 26",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 26.mid",
+      "source_sha256": "2947dad0d6e1e33a92f6b780165d3e5cf42d08e18e6e38887c213024831dc057",
+      "tempo_bpm": 150.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - cs midi 26.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - best  cs 1",
+      "hits": 132,
+      "pitches": [
+        54,
+        56,
+        58,
+        59,
+        60,
+        63,
+        64
+      ],
+      "pitch_names": [
+        "F#",
+        "Ab",
+        "Bb",
+        "B",
+        "C",
+        "Eb",
+        "E"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.25
+      },
+      "velocity": {
+        "min": 5,
+        "max": 103
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-cs-midi-27",
+      "name": "@spat - cs midi 27",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 27.mid",
+      "source_sha256": "869f783dd24439feb36f6547337632da463edad50707961d067302acc7fcc449",
+      "tempo_bpm": 150.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - cs midi 27.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - auriga cs 1",
+      "hits": 50,
+      "pitches": [
+        60
+      ],
+      "pitch_names": [
+        "C"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 46,
+        "max": 100
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-cs-midi-28",
+      "name": "@spat - cs midi 28",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 28.mid",
+      "source_sha256": "626efbbbbe3bbb151d7aa7add13999ac0b68538380cd33ede1b6861c9c612928",
+      "tempo_bpm": 143.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - cs midi 28.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - disaster cs 1",
+      "hits": 110,
+      "pitches": [
+        56,
+        57,
+        58,
+        59,
+        60,
+        63
+      ],
+      "pitch_names": [
+        "Ab",
+        "A",
+        "Bb",
+        "B",
+        "C",
+        "Eb"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.25
+      },
+      "velocity": {
+        "min": 7,
+        "max": 100
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-cs-midi-29",
+      "name": "@spat - cs midi 29",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 29.mid",
+      "source_sha256": "40637b342a134f60afd46bb61e23c563386ba44d1ed9ad6dad703859213a0ae4",
+      "tempo_bpm": 155.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - cs midi 29.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - rapture cs 1",
+      "hits": 46,
+      "pitches": [
+        60
+      ],
+      "pitch_names": [
+        "C"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.5
+      },
+      "velocity": {
+        "min": 100,
+        "max": 100
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-kick-midi-01",
+      "name": "@spat - kick midi 01",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Kicks/@spat - kick midi 01.mid",
+      "source_sha256": "2c0a166e422a260e2ac25dfeae4e2758d016718e94ed39cddd218b7dc61aa2f9",
+      "tempo_bpm": 143.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - kick midi 01.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - better to be safe 1",
+      "hits": 15,
+      "pitches": [
+        60
+      ],
+      "pitch_names": [
+        "C"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 127,
+        "max": 127
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-kick-midi-02",
+      "name": "@spat - kick midi 02",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Kicks/@spat - kick midi 02.mid",
+      "source_sha256": "0a9eebde380f8fbfc0d9eac40bf4b6dd246f13fed60be7771f9d23f51523b996",
+      "tempo_bpm": 145.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - kick midi 02.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - better to be safe 1",
+      "hits": 13,
+      "pitches": [
+        60
+      ],
+      "pitch_names": [
+        "C"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 127,
+        "max": 127
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-kick-midi-03",
+      "name": "@spat - kick midi 03",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Kicks/@spat - kick midi 03.mid",
+      "source_sha256": "718d8485514402625240d3048c583714a7ba79132718192a70ee9526fc95469a",
+      "tempo_bpm": 143.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - kick midi 03.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - better to be safe 1",
+      "hits": 16,
+      "pitches": [
+        60
+      ],
+      "pitch_names": [
+        "C"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 127,
+        "max": 127
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-kick-midi-04",
+      "name": "@spat - kick midi 04",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Kicks/@spat - kick midi 04.mid",
+      "source_sha256": "3ee7f560a8cef3d0fd564502ba0479ac470a21942f191b2977023d0f07eec421",
+      "tempo_bpm": 155.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - kick midi 04.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - bully 1",
+      "hits": 14,
+      "pitches": [
+        59
+      ],
+      "pitch_names": [
+        "B"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 127,
+        "max": 127
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-kick-midi-05",
+      "name": "@spat - kick midi 05",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Kicks/@spat - kick midi 05.mid",
+      "source_sha256": "bedb4713cbd7be4ce63f0a27d4d824d8d847cb76af97a93e05adcb06eec1c1d5",
+      "tempo_bpm": 153.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - kick midi 05.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "!Ghosty - ghosttrap 1",
+      "hits": 20,
+      "pitches": [
+        60
+      ],
+      "pitch_names": [
+        "C"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 127,
+        "max": 127
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-kick-midi-06",
+      "name": "@spat - kick midi 06",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Kicks/@spat - kick midi 06.mid",
+      "source_sha256": "046beef08ad46a269ea1747dc9ae1554fc532e6607a7314ba522bcc5115270e4",
+      "tempo_bpm": 155.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - kick midi 06.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "TrapLordz - Overkill Kick (G) 1",
+      "hits": 17,
+      "pitches": [
+        60
+      ],
+      "pitch_names": [
+        "C"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 100,
+        "max": 100
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-perc-midi-01",
+      "name": "@spat - perc midi 01",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Percs/@spat - perc midi 01.mid",
+      "source_sha256": "d954acc2fa344bb3c9c91f67f0a9c03e307e02038406c0020b97d69e10c32f32",
+      "tempo_bpm": 145.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - perc midi 01.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "!Ghosty - onyx!^ 1",
+      "hits": 14,
+      "pitches": [
+        60
+      ],
+      "pitch_names": [
+        "C"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.167
+      },
+      "velocity": {
+        "min": 24,
+        "max": 100
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-perc-midi-02",
+      "name": "@spat - perc midi 02",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Percs/@spat - perc midi 02.mid",
+      "source_sha256": "f62401cfa21d158f0fdffa92ede5733455cbf7ebfa6c21bfede8da443a53e75e",
+      "tempo_bpm": 155.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - perc midi 02.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - cool perc 1",
+      "hits": 4,
+      "pitches": [
+        60
+      ],
+      "pitch_names": [
+        "C"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 87,
+        "max": 107
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-perc-midi-03",
+      "name": "@spat - perc midi 03",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Percs/@spat - perc midi 03.mid",
+      "source_sha256": "9949ce8f655dfabbb42a9d53fdb9e16c0e2ff0604517cec60576241c1f80a10c",
+      "tempo_bpm": 153.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - perc midi 03.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "TrapLordz - Passions Snare 1",
+      "hits": 31,
+      "pitches": [
+        45,
+        48,
+        53,
+        56,
+        60,
+        62,
+        65
+      ],
+      "pitch_names": [
+        "A",
+        "C",
+        "F",
+        "Ab",
+        "C",
+        "D",
+        "F"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 26,
+        "max": 93
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-snare-01",
+      "name": "@spat - snare 01",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Snares/@spat - snare 01.mid",
+      "source_sha256": "1a632ca2f8e7f7c292d0beff9729d5f244cc5971e7cf97d1b08cfb920e66faaf",
+      "tempo_bpm": 144.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - snare 01.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - tokyo snare 1",
+      "hits": 11,
+      "pitches": [
+        60
+      ],
+      "pitch_names": [
+        "C"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 66,
+        "max": 100
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-snare-02",
+      "name": "@spat - snare 02",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Snares/@spat - snare 02.mid",
+      "source_sha256": "cea317ac67ab9565fc4b02494f82dd898136d1a21e312a67dd8bc26610190bc2",
+      "tempo_bpm": 144.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - snare 02.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - tokyo snare 1",
+      "hits": 11,
+      "pitches": [
+        60
+      ],
+      "pitch_names": [
+        "C"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 66,
+        "max": 100
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-snare-03",
+      "name": "@spat - snare 03",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Snares/@spat - snare 03.mid",
+      "source_sha256": "1621743b8ba498b7f7104272bad5c68960ee9eb2735df8f193a60b5ec13b20d5",
+      "tempo_bpm": 144.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - snare 03.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - tokyo snare 1",
+      "hits": 8,
+      "pitches": [
+        60
+      ],
+      "pitch_names": [
+        "C"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 100,
+        "max": 100
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-snare-04",
+      "name": "@spat - snare 04",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Snares/@spat - snare 04.mid",
+      "source_sha256": "09e5438ac8370727eb7b65bb7aca16f3dbb1d7254ca378bb8166c2eda3ca5674",
+      "tempo_bpm": 144.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - snare 04.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - tokyo snare 1",
+      "hits": 13,
+      "pitches": [
+        60
+      ],
+      "pitch_names": [
+        "C"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 63,
+        "max": 100
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-snare-05",
+      "name": "@spat - snare 05",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Snares/@spat - snare 05.mid",
+      "source_sha256": "b6b43696c4c3de19c63cb4a0e6ea7a646231f781b3ac43e02d7872acfed5836e",
+      "tempo_bpm": 144.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - snare 05.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - tokyo snare 1",
+      "hits": 12,
+      "pitches": [
+        60
+      ],
+      "pitch_names": [
+        "C"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 55,
+        "max": 100
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-snare-06",
+      "name": "@spat - snare 06",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Snares/@spat - snare 06.mid",
+      "source_sha256": "aa1702e6bc8fd362f4b3a9ef64d213417cb01612045d9f63060fcb96640c8636",
+      "tempo_bpm": 144.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - snare 06.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - tokyo snare 1",
+      "hits": 10,
+      "pitches": [
+        60
+      ],
+      "pitch_names": [
+        "C"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 99,
+        "max": 100
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-snare-07",
+      "name": "@spat - snare 07",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Snares/@spat - snare 07.mid",
+      "source_sha256": "af1fb2ce246c9f79adbd3c9fcd3eed2730246a09db2765e414dfe94d84d811ca",
+      "tempo_bpm": 144.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - snare 07.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - tokyo snare 1",
+      "hits": 12,
+      "pitches": [
+        60
+      ],
+      "pitch_names": [
+        "C"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 99,
+        "max": 100
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-snare-08",
+      "name": "@spat - snare 08",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Snares/@spat - snare 08.mid",
+      "source_sha256": "fbcbaf7b4c6ca4e3f4dc657301db924ecae7d46f35a6bf7855bf316cca8147b1",
+      "tempo_bpm": 144.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - snare 08.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - tokyo snare 1",
+      "hits": 11,
+      "pitches": [
+        60
+      ],
+      "pitch_names": [
+        "C"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 86,
+        "max": 100
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-snare-09",
+      "name": "@spat - snare 09",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Snares/@spat - snare 09.mid",
+      "source_sha256": "af6779aad62cb36324f0a5d41cce5d0961c7c8a029a5a62870db8c34aea16c1e",
+      "tempo_bpm": 144.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - snare 09.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - tokyo snare 1",
+      "hits": 10,
+      "pitches": [
+        60
+      ],
+      "pitch_names": [
+        "C"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 86,
+        "max": 100
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-snare-10",
+      "name": "@spat - snare 10",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Snares/@spat - snare 10.mid",
+      "source_sha256": "e7c9478d7f72b70eb1f037529d6807466d31c78f44eef4a038e961c55c91a1fb",
+      "tempo_bpm": 144.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - snare 10.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - tokyo snare 1",
+      "hits": 14,
+      "pitches": [
+        60
+      ],
+      "pitch_names": [
+        "C"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 50,
+        "max": 100
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-snare-11",
+      "name": "@spat - snare 11",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Snares/@spat - snare 11.mid",
+      "source_sha256": "b0aee46a6f28012a0d3c0929fbc820b4a4f5e422c0473a3001ba9d3e3afe5ae8",
+      "tempo_bpm": 144.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - snare 11.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - tokyo snare 1",
+      "hits": 19,
+      "pitches": [
+        60
+      ],
+      "pitch_names": [
+        "C"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 24,
+        "max": 100
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-snare-12",
+      "name": "@spat - snare 12",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Snares/@spat - snare 12.mid",
+      "source_sha256": "025ca2b03369aedd89bda02970264b2ff292dd896fb7d69e536a89a8199debea",
+      "tempo_bpm": 143.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - snare 12.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - G.O.A.T. snare 1",
+      "hits": 11,
+      "pitches": [
+        60
+      ],
+      "pitch_names": [
+        "C"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 87,
+        "max": 100
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-snare-13",
+      "name": "@spat - snare 13",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Snares/@spat - snare 13.mid",
+      "source_sha256": "7e022bd086095461b01375b998b1b11c86d2f71a896d915e17a41c4ef4e3f311",
+      "tempo_bpm": 147.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - snare 13.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - tokyo snare 1",
+      "hits": 12,
+      "pitches": [
+        60
+      ],
+      "pitch_names": [
+        "C"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 40,
+        "max": 110
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-snare-14",
+      "name": "@spat - snare 14",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Snares/@spat - snare 14.mid",
+      "source_sha256": "14a7c8d940a6fa67f0bd9d46700fd41d5180a75609b6dfada0f85d0c0f0b8c9d",
+      "tempo_bpm": 145.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - snare 14.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - G.O.A.T. snare 1",
+      "hits": 11,
+      "pitches": [
+        60
+      ],
+      "pitch_names": [
+        "C"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 96,
+        "max": 100
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-snare-15",
+      "name": "@spat - snare 15",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Snares/@spat - snare 15.mid",
+      "source_sha256": "ce16ca912ef2c1f8dd76e0b125ca583959d519228eebb0ee4e368c8ef9661e2d",
+      "tempo_bpm": 150.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - snare 15.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - my g snare 1",
+      "hits": 16,
+      "pitches": [
+        60
+      ],
+      "pitch_names": [
+        "C"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 59,
+        "max": 100
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-snare-16",
+      "name": "@spat - snare 16",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Snares/@spat - snare 16.mid",
+      "source_sha256": "bae0ef813221a5a892d81f816536f151f344f58b35cdeee148d7d95e139f9ff5",
+      "tempo_bpm": 143.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - snare 16.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - pig snare 1",
+      "hits": 10,
+      "pitches": [
+        60
+      ],
+      "pitch_names": [
+        "C"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 122,
+        "max": 122
+      },
+      "style": "drill/classic"
+    },
+    {
+      "id": "drill.oneshot.spat-snare-17",
+      "name": "@spat - snare 17",
+      "kind": "oneshot",
+      "pack": "spat-physis-drill-kit",
+      "publisher": "@spat",
+      "pack_title": "PHYSIS Drill Midi Kit 2023",
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Snares/@spat - snare 17.mid",
+      "source_sha256": "4a357b7aee926047bcb069554b463b8a142bb166a3a53a79f0b140277bed8616",
+      "tempo_bpm": 155.0,
+      "basis": "sourced",
+      "sources": [
+        {
+          "cite": "@spat, \"PHYSIS Drill Midi Kit 2023\", @spat - snare 17.mid, read 12 December 2026",
+          "url": "https://spat.audio/"
+        }
+      ],
+      "instrument": "@spat - my g snare 1",
+      "hits": 12,
+      "pitches": [
+        60
+      ],
+      "pitch_names": [
+        "C"
+      ],
+      "length_beats": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "velocity": {
+        "min": 59,
+        "max": 100
+      },
+      "style": "drill/classic"
+    }
+  ]
+}

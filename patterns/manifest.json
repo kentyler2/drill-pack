@@ -1,0 +1,1765 @@
+{
+  "note": "Every source file that was read, its SHA-256 as it stood on 12 December 2026, and the pattern file it was converted into. The source MIDI itself is not part of this plugin; this table is the record of what was read.",
+  "sources": [
+    {
+      "source": "melodies/BVKER - Drill Essentials (Demo)/03_Dark_Drill_Chords_140BPM_C_Phrygian.mid",
+      "source_sha256": "31ba3561ebb81c36c3bb548605de34d07d8d7f18132f2119e43417022228a1dc",
+      "pack": "bvker-drill-essentials",
+      "pattern": "patterns/melody/03-dark-drill-chords-140bpm-c-phrygian.json",
+      "kind": "chords",
+      "id": "drill.melody.03-dark-drill-chords-140bpm-c-phrygian"
+    },
+    {
+      "source": "melodies/BVKER - Drill Essentials (Demo)/03_Dark_Drill_Melody_140BPM_C_Phrygian.mid",
+      "source_sha256": "19b6025ae3d38e5845848c301e78af24a717020f15cd43c8139d603d8d4c0ac1",
+      "pack": "bvker-drill-essentials",
+      "pattern": "patterns/melody/03-dark-drill-melody-140bpm-c-phrygian.json",
+      "kind": "melody",
+      "id": "drill.melody.03-dark-drill-melody-140bpm-c-phrygian"
+    },
+    {
+      "source": "melodies/BVKER - Drill Essentials (Demo)/05_Dramatic_Drill_Strings_Melody_140BPM_Dmin.mid",
+      "source_sha256": "ec572796b8ddee33459447addca651ea7b680d9b26162cb7c43ae28c8d73e90f",
+      "pack": "bvker-drill-essentials",
+      "pattern": "patterns/melody/05-dramatic-drill-strings-melody-140bpm-dmin.json",
+      "kind": "chords",
+      "id": "drill.melody.05-dramatic-drill-strings-melody-140bpm-dmin"
+    },
+    {
+      "source": "melodies/BVKER - Drill Essentials (Demo)/18_Aggressive_Drill_Strings_Melody_140BPM_E_Phrygian.mid",
+      "source_sha256": "d6b43a911e280fe1aac0edf743b3effd7fcb5a95d9d546502321dffd9981c83a",
+      "pack": "bvker-drill-essentials",
+      "pattern": "patterns/melody/18-aggressive-drill-strings-melody-140bpm-e-phrygian.json",
+      "kind": "chords",
+      "id": "drill.melody.18-aggressive-drill-strings-melody-140bpm-e-phrygian"
+    },
+    {
+      "source": "melodies/BVKER - Drill Essentials (Demo)/20_Vinyl_Drill_Pad_Chords_140BPM_E_Phrygian.mid",
+      "source_sha256": "b23aff5159a658c499cd09fde3e768e915b85c84e44eba71dfb15d7736333f9c",
+      "pack": "bvker-drill-essentials",
+      "pattern": "patterns/melody/20-vinyl-drill-pad-chords-140bpm-e-phrygian.json",
+      "kind": "chords",
+      "id": "drill.melody.20-vinyl-drill-pad-chords-140bpm-e-phrygian"
+    },
+    {
+      "source": "melodies/BVKER - Drill Essentials (Demo)/20_Vinyl_Drill_Piano_Melody_140BPM_E_Phrygian.mid",
+      "source_sha256": "e0b1ddd2d2fab1bf4f992d05196857d01cb2e208537aebfb3aff1da72ff43804",
+      "pack": "bvker-drill-essentials",
+      "pattern": "patterns/melody/20-vinyl-drill-piano-melody-140bpm-e-phrygian.json",
+      "kind": "chords",
+      "id": "drill.melody.20-vinyl-drill-piano-melody-140bpm-e-phrygian"
+    },
+    {
+      "source": "melodies/BVKER - Drill Essentials (Demo)/21_Dark_Drill_Guitar_Melody_140BPM_Emin.mid",
+      "source_sha256": "2caf084c1139cd878b088f54d2d0029eb90ca721d1a5c21d9b0efa5786eb5a24",
+      "pack": "bvker-drill-essentials",
+      "pattern": "patterns/melody/21-dark-drill-guitar-melody-140bpm-emin.json",
+      "kind": "melody",
+      "id": "drill.melody.21-dark-drill-guitar-melody-140bpm-emin"
+    },
+    {
+      "source": "melodies/BVKER - Drill Essentials (Demo)/30_Chill_Drill_Piano_Melody_140BPM_Amin.mid",
+      "source_sha256": "b2bd957ba8392ef509bd5f6d2af7ac6131fef566eb6940243a560f9ee6d93c1b",
+      "pack": "bvker-drill-essentials",
+      "pattern": "patterns/melody/30-chill-drill-piano-melody-140bpm-amin.json",
+      "kind": "chords",
+      "id": "drill.melody.30-chill-drill-piano-melody-140bpm-amin"
+    },
+    {
+      "source": "melodies/BVKER - Drill Essentials (Demo)/31_Aggressive_Drill_Melody_140BPM_A#.mid",
+      "source_sha256": "1652e3f5712d65263daf43f8c24396d6c3761607e7ff963c03cb2e5b462109ce",
+      "pack": "bvker-drill-essentials",
+      "pattern": "patterns/melody/31-aggressive-drill-melody-140bpm-a.json",
+      "kind": "chords",
+      "id": "drill.melody.31-aggressive-drill-melody-140bpm-a"
+    },
+    {
+      "source": "808 bass/Clark Audio - Drill 808 MIDIs/Clark Audio - Drill 808 MIDI 01 Cm.mid",
+      "source_sha256": "a394f92fd53bad5223b41403d5678714895ba07c2a8a697ed00543397f667762",
+      "pack": "clark-audio-drill-808",
+      "pattern": "patterns/bass/clark-audio-drill-808-midi-01-cm.json",
+      "kind": "bass",
+      "id": "drill.bass.clark-audio-drill-808-midi-01-cm"
+    },
+    {
+      "source": "808 bass/Clark Audio - Drill 808 MIDIs/Clark Audio - Drill 808 MIDI 02 Cm.mid",
+      "source_sha256": "3b31dae3280e4c867fc27998810032614752ab447f3926f1aad52e9b54cd65c5",
+      "pack": "clark-audio-drill-808",
+      "pattern": "patterns/bass/clark-audio-drill-808-midi-02-cm.json",
+      "kind": "bass",
+      "id": "drill.bass.clark-audio-drill-808-midi-02-cm"
+    },
+    {
+      "source": "808 bass/Clark Audio - Drill 808 MIDIs/Clark Audio - Drill 808 MIDI 03 C.mid",
+      "source_sha256": "d60ae39dd8b5610d4ee4b2ea2ec057d51035911ee96d9f9dc392ae20d5a3c021",
+      "pack": "clark-audio-drill-808",
+      "pattern": "patterns/bass/clark-audio-drill-808-midi-03-c.json",
+      "kind": "bass",
+      "id": "drill.bass.clark-audio-drill-808-midi-03-c"
+    },
+    {
+      "source": "808 bass/Clark Audio - Drill 808 MIDIs/Clark Audio - Drill 808 MIDI 04 E.mid",
+      "source_sha256": "44512ad1bc4db63df81d44de0fbd6559c43099d2acd1901dd35afed8814286ab",
+      "pack": "clark-audio-drill-808",
+      "pattern": "patterns/bass/clark-audio-drill-808-midi-04-e.json",
+      "kind": "bass",
+      "id": "drill.bass.clark-audio-drill-808-midi-04-e"
+    },
+    {
+      "source": "808 bass/Clark Audio - Drill 808 MIDIs/Clark Audio - Drill 808 MIDI 05 Em.mid",
+      "source_sha256": "07892fc8b56e347c12d4d81e4004c78c10ecd4e1d50a851c2fc68d1344528c0b",
+      "pack": "clark-audio-drill-808",
+      "pattern": "patterns/bass/clark-audio-drill-808-midi-05-em.json",
+      "kind": "bass",
+      "id": "drill.bass.clark-audio-drill-808-midi-05-em"
+    },
+    {
+      "source": "808 bass/Clark Audio - Drill 808 MIDIs/Clark Audio - Drill 808 MIDI 06 Cm.mid",
+      "source_sha256": "360e59b5db2f6b6d7381fc055c468e9f1e2132af4fd65f15fd8513b82d660c15",
+      "pack": "clark-audio-drill-808",
+      "pattern": "patterns/bass/clark-audio-drill-808-midi-06-cm.json",
+      "kind": "bass",
+      "id": "drill.bass.clark-audio-drill-808-midi-06-cm"
+    },
+    {
+      "source": "808 bass/Clark Audio - Drill 808 MIDIs/Clark Audio - Drill 808 MIDI 07 Dm.mid",
+      "source_sha256": "7b9775c7425c97336a477470367c2ee07616551603399dc41f958b2fb3e3941c",
+      "pack": "clark-audio-drill-808",
+      "pattern": "patterns/bass/clark-audio-drill-808-midi-07-dm.json",
+      "kind": "bass",
+      "id": "drill.bass.clark-audio-drill-808-midi-07-dm"
+    },
+    {
+      "source": "808 bass/Clark Audio - Drill 808 MIDIs/Clark Audio - Drill 808 MIDI 08 Em.mid",
+      "source_sha256": "16df4e1464970797d13027c4651265239cfc0705e53787207875a7e2b7ccc92e",
+      "pack": "clark-audio-drill-808",
+      "pattern": "patterns/bass/clark-audio-drill-808-midi-08-em.json",
+      "kind": "bass",
+      "id": "drill.bass.clark-audio-drill-808-midi-08-em"
+    },
+    {
+      "source": "808 bass/Clark Audio - Drill 808 MIDIs/Clark Audio - Drill 808 MIDI 09 Em.mid",
+      "source_sha256": "7c5f013fb819a19f4706fe004afda1364d09dee3f12beb1c676e5ea69c0c2fb0",
+      "pack": "clark-audio-drill-808",
+      "pattern": "patterns/bass/clark-audio-drill-808-midi-09-em.json",
+      "kind": "bass",
+      "id": "drill.bass.clark-audio-drill-808-midi-09-em"
+    },
+    {
+      "source": "808 bass/Clark Audio - Drill 808 MIDIs/Clark Audio - Drill 808 MIDI 10 Em.mid",
+      "source_sha256": "e1fece982fdfd94ab7cf7f55bf631f0953f0c3a5feb03669af57579901ba1406",
+      "pack": "clark-audio-drill-808",
+      "pattern": "patterns/bass/clark-audio-drill-808-midi-10-em.json",
+      "kind": "bass",
+      "id": "drill.bass.clark-audio-drill-808-midi-10-em"
+    },
+    {
+      "source": "808 bass/Clark Audio - Drill 808 MIDIs/Clark Audio - Drill 808 MIDI 11 Am.mid",
+      "source_sha256": "c3d8b9173a52d3a521f98452755df840d6767df736b3d110ce35749c81898d63",
+      "pack": "clark-audio-drill-808",
+      "pattern": "patterns/bass/clark-audio-drill-808-midi-11-am.json",
+      "kind": "bass",
+      "id": "drill.bass.clark-audio-drill-808-midi-11-am"
+    },
+    {
+      "source": "808 bass/Clark Audio - Drill 808 MIDIs/Clark Audio - Drill 808 MIDI 12 Bm.mid",
+      "source_sha256": "92ebf2bf776d984857e4fb8073fd99d757d8d8b7d8974764424ba3749b11558e",
+      "pack": "clark-audio-drill-808",
+      "pattern": "patterns/bass/clark-audio-drill-808-midi-12-bm.json",
+      "kind": "bass",
+      "id": "drill.bass.clark-audio-drill-808-midi-12-bm"
+    },
+    {
+      "source": "808 bass/Clark Audio - Drill 808 MIDIs/Clark Audio - Drill 808 MIDI 13 Dm.mid",
+      "source_sha256": "46afced8b8984210565fedae153957734a622d8e6301ebbb45c7c2c387a82877",
+      "pack": "clark-audio-drill-808",
+      "pattern": "patterns/bass/clark-audio-drill-808-midi-13-dm.json",
+      "kind": "bass",
+      "id": "drill.bass.clark-audio-drill-808-midi-13-dm"
+    },
+    {
+      "source": "808 bass/Clark Audio - Drill 808 MIDIs/Clark Audio - Drill 808 MIDI 14 Dm.mid",
+      "source_sha256": "60d1fa431638e57fd7d020b5903168a6d2d290600697416234786ecf6f364719",
+      "pack": "clark-audio-drill-808",
+      "pattern": "patterns/bass/clark-audio-drill-808-midi-14-dm.json",
+      "kind": "bass",
+      "id": "drill.bass.clark-audio-drill-808-midi-14-dm"
+    },
+    {
+      "source": "drums/Clark Audio - Drill Hi Hat MIDI/Clark Audio - Drill HiHat MIDI 01.mid",
+      "source_sha256": "159b410326730ef0b2d42e31558c8d03b738826acd603caf1cd7b60f1425b7dd",
+      "pack": "clark-audio-drill-hihat",
+      "pattern": "patterns/drums/clark-audio-drill-hihat-midi-01.json",
+      "kind": "drum_layer",
+      "id": "drill.hihat.clark-audio-drill-hihat-midi-01"
+    },
+    {
+      "source": "drums/Clark Audio - Drill Hi Hat MIDI/Clark Audio - Drill HiHat MIDI 02.mid",
+      "source_sha256": "837725fcf4b0383db0fca233feb0a777002901b392ba7c0da51c8da952a3ce4e",
+      "pack": "clark-audio-drill-hihat",
+      "pattern": "patterns/drums/clark-audio-drill-hihat-midi-02.json",
+      "kind": "drum_layer",
+      "id": "drill.hihat.clark-audio-drill-hihat-midi-02"
+    },
+    {
+      "source": "drums/Clark Audio - Drill Hi Hat MIDI/Clark Audio - Drill HiHat MIDI 03.mid",
+      "source_sha256": "e348a3b4769136d98331d9f2e60857865355e1ec7cff7c216047c5a3c36a9cd9",
+      "pack": "clark-audio-drill-hihat",
+      "pattern": "patterns/drums/clark-audio-drill-hihat-midi-03.json",
+      "kind": "drum_layer",
+      "id": "drill.hihat.clark-audio-drill-hihat-midi-03"
+    },
+    {
+      "source": "drums/Clark Audio - Drill Hi Hat MIDI/Clark Audio - Drill HiHat MIDI 04.mid",
+      "source_sha256": "7097eef4bff4e890e87bfc4b9598514995fbafefd1c433434497949bfadc2509",
+      "pack": "clark-audio-drill-hihat",
+      "pattern": "patterns/drums/clark-audio-drill-hihat-midi-04.json",
+      "kind": "drum_layer",
+      "id": "drill.hihat.clark-audio-drill-hihat-midi-04"
+    },
+    {
+      "source": "drums/Clark Audio - Drill Hi Hat MIDI/Clark Audio - Drill HiHat MIDI 05.mid",
+      "source_sha256": "8b4185489e241cba22c5cf46c68ca992d6ff5e7b2b77c45818ab871fc48849b5",
+      "pack": "clark-audio-drill-hihat",
+      "pattern": "patterns/drums/clark-audio-drill-hihat-midi-05.json",
+      "kind": "drum_layer",
+      "id": "drill.hihat.clark-audio-drill-hihat-midi-05"
+    },
+    {
+      "source": "drums/Digit_Sounds_Free_Drill_Drums_MIDI_Pack_01/140BPM/loop_01/DS_DM_140_loop_01_counter_hi_hats.mid",
+      "source_sha256": "2cac9afff8c4deecfda29d9c1b5711c2278e1740f979e2c2c23caad1c463abd3",
+      "pack": "digit-sounds-drill-drums",
+      "pattern": "patterns/drums/counter-hat-01-140.json",
+      "kind": "drum_layer",
+      "id": "drill.digit.counter_hat-01-140"
+    },
+    {
+      "source": "drums/Digit_Sounds_Free_Drill_Drums_MIDI_Pack_01/140BPM/loop_01/DS_DM_140_loop_01_hi_hats.mid",
+      "source_sha256": "c5def46d2a7d473804f27e53023e90dfaf878066566eb1d8b10ac831e34170b6",
+      "pack": "digit-sounds-drill-drums",
+      "pattern": "patterns/drums/closed-hat-01-140.json",
+      "kind": "drum_layer",
+      "id": "drill.digit.closed_hat-01-140"
+    },
+    {
+      "source": "drums/Digit_Sounds_Free_Drill_Drums_MIDI_Pack_01/140BPM/loop_01/DS_DM_140_loop_01_kick.mid",
+      "source_sha256": "03d9274acef9eb468fee784a540f0f3902f80be4b0b0e23e5a45791a2f9aa15a",
+      "pack": "digit-sounds-drill-drums",
+      "pattern": "patterns/drums/kick-01-140.json",
+      "kind": "drum_layer",
+      "id": "drill.digit.kick-01-140"
+    },
+    {
+      "source": "drums/Digit_Sounds_Free_Drill_Drums_MIDI_Pack_01/140BPM/loop_01/DS_DM_140_loop_01_shaker.mid",
+      "source_sha256": "558e3ae8c2e815e1e08a5277db8cfd8d7ef956a19b6f3a52691a9e297f995fc0",
+      "pack": "digit-sounds-drill-drums",
+      "pattern": "patterns/drums/shaker-01-140.json",
+      "kind": "drum_layer",
+      "id": "drill.digit.shaker-01-140"
+    },
+    {
+      "source": "drums/Digit_Sounds_Free_Drill_Drums_MIDI_Pack_01/140BPM/loop_01/DS_DM_140_loop_01_snare.mid",
+      "source_sha256": "a31d38f54e2c143230b685a7019e3a56247c8b3abadaa52b8c91e814c5bde250",
+      "pack": "digit-sounds-drill-drums",
+      "pattern": "patterns/drums/snare-01-140.json",
+      "kind": "drum_layer",
+      "id": "drill.digit.snare-01-140"
+    },
+    {
+      "source": "drums/Digit_Sounds_Free_Drill_Drums_MIDI_Pack_01/140BPM/loop_02/DS_DM_140_loop_02_counter_hi_hats.mid",
+      "source_sha256": "a365e8029a748304046d5fa2d74d0fce011c01498cd0dca1a62e557ec71f7a91",
+      "pack": "digit-sounds-drill-drums",
+      "pattern": "patterns/drums/counter-hat-02-140.json",
+      "kind": "drum_layer",
+      "id": "drill.digit.counter_hat-02-140"
+    },
+    {
+      "source": "drums/Digit_Sounds_Free_Drill_Drums_MIDI_Pack_01/140BPM/loop_02/DS_DM_140_loop_02_hi_hats.mid",
+      "source_sha256": "08c5411a4c72b4d02b55e01a82c1cb782d669638b645b50eb3d2966e793c0478",
+      "pack": "digit-sounds-drill-drums",
+      "pattern": "patterns/drums/closed-hat-02-140.json",
+      "kind": "drum_layer",
+      "id": "drill.digit.closed_hat-02-140"
+    },
+    {
+      "source": "drums/Digit_Sounds_Free_Drill_Drums_MIDI_Pack_01/140BPM/loop_02/DS_DM_140_loop_02_kick.mid",
+      "source_sha256": "96e13b60a21ebd91a49b91819fd1d7d41eb5dd22b04141dbd5d49b41ac60c3be",
+      "pack": "digit-sounds-drill-drums",
+      "pattern": "patterns/drums/kick-02-140.json",
+      "kind": "drum_layer",
+      "id": "drill.digit.kick-02-140"
+    },
+    {
+      "source": "drums/Digit_Sounds_Free_Drill_Drums_MIDI_Pack_01/140BPM/loop_02/DS_DM_140_loop_02_open_hats.mid",
+      "source_sha256": "a42398e48ce8232eee88a012a4f71919563d19a2421ff9b1228b91b531a5f73b",
+      "pack": "digit-sounds-drill-drums",
+      "pattern": "patterns/drums/open-hat-02-140.json",
+      "kind": "drum_layer",
+      "id": "drill.digit.open_hat-02-140"
+    },
+    {
+      "source": "drums/Digit_Sounds_Free_Drill_Drums_MIDI_Pack_01/140BPM/loop_02/DS_DM_140_loop_02_snare.mid",
+      "source_sha256": "1bb312acdffcf467ac15ecea3376e564432d1310bf1a93997af8def7d8516d61",
+      "pack": "digit-sounds-drill-drums",
+      "pattern": "patterns/drums/snare-02-140.json",
+      "kind": "drum_layer",
+      "id": "drill.digit.snare-02-140"
+    },
+    {
+      "source": "drums/Digit_Sounds_Free_Drill_Drums_MIDI_Pack_01/140BPM/loop_03/DS_DM_140_loop_03_counter_hi_hats.mid",
+      "source_sha256": "3252532611410c788e2c7aa9d60456c27957f591d65779b855c37b879e95430d",
+      "pack": "digit-sounds-drill-drums",
+      "pattern": "patterns/drums/counter-hat-03-140.json",
+      "kind": "drum_layer",
+      "id": "drill.digit.counter_hat-03-140"
+    },
+    {
+      "source": "drums/Digit_Sounds_Free_Drill_Drums_MIDI_Pack_01/140BPM/loop_03/DS_DM_140_loop_03_counter_snare.mid",
+      "source_sha256": "3c1c641009dc58e7df3daedddc8e049dac0cf876db8e48a7feff266ebf4ebf70",
+      "pack": "digit-sounds-drill-drums",
+      "pattern": "patterns/drums/counter-snare-03-140.json",
+      "kind": "drum_layer",
+      "id": "drill.digit.counter_snare-03-140"
+    },
+    {
+      "source": "drums/Digit_Sounds_Free_Drill_Drums_MIDI_Pack_01/140BPM/loop_03/DS_DM_140_loop_03_hi_hats.mid",
+      "source_sha256": "dbb2ad1ee698f3dea70594c25aa1112e943e61f611b0f1441e8352729f44a1d5",
+      "pack": "digit-sounds-drill-drums",
+      "pattern": "patterns/drums/closed-hat-03-140.json",
+      "kind": "drum_layer",
+      "id": "drill.digit.closed_hat-03-140"
+    },
+    {
+      "source": "drums/Digit_Sounds_Free_Drill_Drums_MIDI_Pack_01/140BPM/loop_03/DS_DM_140_loop_03_kick.mid",
+      "source_sha256": "cdbdf503fe0a4fbce9f485bcb571b050883c2d4906670a088fbd20b5ac3c4ebd",
+      "pack": "digit-sounds-drill-drums",
+      "pattern": "patterns/drums/kick-03-140.json",
+      "kind": "drum_layer",
+      "id": "drill.digit.kick-03-140"
+    },
+    {
+      "source": "drums/Digit_Sounds_Free_Drill_Drums_MIDI_Pack_01/140BPM/loop_03/DS_DM_140_loop_03_snare.mid",
+      "source_sha256": "31b47640929f607123ac2672587fec43b6b96484ba4804bd6d12514554ab0fc6",
+      "pack": "digit-sounds-drill-drums",
+      "pattern": "patterns/drums/snare-03-140.json",
+      "kind": "drum_layer",
+      "id": "drill.digit.snare-03-140"
+    },
+    {
+      "source": "drums/Digit_Sounds_Free_Drill_Drums_MIDI_Pack_01/142BPM/loop_01/DS_DM_142_loop_01_clap.mid",
+      "source_sha256": "902e7a3e115c8f02806b7271cd7d6c396448f2a23c5f5b7d77693d2bce42604e",
+      "pack": "digit-sounds-drill-drums",
+      "pattern": "patterns/drums/clap-01-142.json",
+      "kind": "drum_layer",
+      "id": "drill.digit.clap-01-142"
+    },
+    {
+      "source": "drums/Digit_Sounds_Free_Drill_Drums_MIDI_Pack_01/142BPM/loop_01/DS_DM_142_loop_01_counter_hi_hats.mid",
+      "source_sha256": "14580dbca3d2b790783d387a3235ae72feb96f0f2375773ad0b5f28293c061d9",
+      "pack": "digit-sounds-drill-drums",
+      "pattern": "patterns/drums/counter-hat-01-142.json",
+      "kind": "drum_layer",
+      "id": "drill.digit.counter_hat-01-142"
+    },
+    {
+      "source": "drums/Digit_Sounds_Free_Drill_Drums_MIDI_Pack_01/142BPM/loop_01/DS_DM_142_loop_01_hi_hats.mid",
+      "source_sha256": "8bb19470ec7abc9e069594f285a93f00f76e080be7b7ff18d345b6e598409a61",
+      "pack": "digit-sounds-drill-drums",
+      "pattern": "patterns/drums/closed-hat-01-142.json",
+      "kind": "drum_layer",
+      "id": "drill.digit.closed_hat-01-142"
+    },
+    {
+      "source": "drums/Digit_Sounds_Free_Drill_Drums_MIDI_Pack_01/142BPM/loop_01/DS_DM_142_loop_01_kick.mid",
+      "source_sha256": "68324e56869c364bc272feb5007e4be0d6ca414799d3e00c0f5151c6863cd65e",
+      "pack": "digit-sounds-drill-drums",
+      "pattern": "patterns/drums/kick-01-142.json",
+      "kind": "drum_layer",
+      "id": "drill.digit.kick-01-142"
+    },
+    {
+      "source": "drums/Digit_Sounds_Free_Drill_Drums_MIDI_Pack_01/142BPM/loop_01/DS_DM_142_loop_01_shaker.mid",
+      "source_sha256": "6cd9224bda1cceedfe33dd1218e604d4ee53d2174f5fa3d7f93014f449b94e7e",
+      "pack": "digit-sounds-drill-drums",
+      "pattern": "patterns/drums/shaker-01-142.json",
+      "kind": "drum_layer",
+      "id": "drill.digit.shaker-01-142"
+    },
+    {
+      "source": "drums/Digit_Sounds_Free_Drill_Drums_MIDI_Pack_01/142BPM/loop_01/DS_DM_142_loop_01_snare.mid",
+      "source_sha256": "6e1e71df1db11d96a953d22d046c4e875975b52f6f0f857465ef089df0ccbe32",
+      "pack": "digit-sounds-drill-drums",
+      "pattern": "patterns/drums/snare-01-142.json",
+      "kind": "drum_layer",
+      "id": "drill.digit.snare-01-142"
+    },
+    {
+      "source": "drums/Digit_Sounds_Free_Drill_Drums_MIDI_Pack_01/142BPM/loop_02/DS_DM_142_loop_02_clap.mid",
+      "source_sha256": "7dee42410983086bf615341ee839e868774ef765f2dd82bbfcde8d87e83deb98",
+      "pack": "digit-sounds-drill-drums",
+      "pattern": "patterns/drums/clap-02-142.json",
+      "kind": "drum_layer",
+      "id": "drill.digit.clap-02-142"
+    },
+    {
+      "source": "drums/Digit_Sounds_Free_Drill_Drums_MIDI_Pack_01/142BPM/loop_02/DS_DM_142_loop_02_counter_hi_hats.mid",
+      "source_sha256": "7ff03511fea6fb67d0f77ff743c6d95155777da8383ac55399757bd591bec07c",
+      "pack": "digit-sounds-drill-drums",
+      "pattern": "patterns/drums/counter-hat-02-142.json",
+      "kind": "drum_layer",
+      "id": "drill.digit.counter_hat-02-142"
+    },
+    {
+      "source": "drums/Digit_Sounds_Free_Drill_Drums_MIDI_Pack_01/142BPM/loop_02/DS_DM_142_loop_02_hi_hats.mid",
+      "source_sha256": "b0c96a2e725eda2cd55ac837dc99fda79f8a58b7bd141edfc0731c630cab4035",
+      "pack": "digit-sounds-drill-drums",
+      "pattern": "patterns/drums/closed-hat-02-142.json",
+      "kind": "drum_layer",
+      "id": "drill.digit.closed_hat-02-142"
+    },
+    {
+      "source": "drums/Digit_Sounds_Free_Drill_Drums_MIDI_Pack_01/142BPM/loop_02/DS_DM_142_loop_02_kick.mid",
+      "source_sha256": "778d71400b71d29e928885f7f2c9fac3acab2bc8dfff88e3dbdcab51906a631d",
+      "pack": "digit-sounds-drill-drums",
+      "pattern": "patterns/drums/kick-02-142.json",
+      "kind": "drum_layer",
+      "id": "drill.digit.kick-02-142"
+    },
+    {
+      "source": "drums/Digit_Sounds_Free_Drill_Drums_MIDI_Pack_01/142BPM/loop_02/DS_DM_142_loop_02_perc.mid",
+      "source_sha256": "385142556226227476956d02673c3f8799e0f9274e1e8c93eb59b73d5faa2ca8",
+      "pack": "digit-sounds-drill-drums",
+      "pattern": "patterns/drums/perc-02-142.json",
+      "kind": "drum_layer",
+      "id": "drill.digit.perc-02-142"
+    },
+    {
+      "source": "drums/Digit_Sounds_Free_Drill_Drums_MIDI_Pack_01/142BPM/loop_02/DS_DM_142_loop_02_snare.mid",
+      "source_sha256": "0c4b29d00ae1c9ec2b5fb2081345f282c04cc9762706a2690cd928d2be070451",
+      "pack": "digit-sounds-drill-drums",
+      "pattern": "patterns/drums/snare-02-142.json",
+      "kind": "drum_layer",
+      "id": "drill.digit.snare-02-142"
+    },
+    {
+      "source": "808 + drums/Drill_808_Am_i-bII_v1_142bpm.mid",
+      "source_sha256": "994006a5016ea6c27319513eff333275c58b997ae6aa6364520cd139020336c3",
+      "pack": "sonic-secrets-drill-808",
+      "pattern": "patterns/bass/drill-808-am-i-bii-v1-142bpm.json",
+      "kind": "bass",
+      "id": "drill.bass.drill-808-am-i-bii-v1-142bpm"
+    },
+    {
+      "source": "808 + drums/Drill_808_Am_i-bII_v1_142bpm.mid",
+      "source_sha256": "994006a5016ea6c27319513eff333275c58b997ae6aa6364520cd139020336c3",
+      "pack": "sonic-secrets-drill-808",
+      "pattern": "patterns/drums/sonic-808-drill-808-am-i-bii-v1-142bpm.json",
+      "kind": "drums",
+      "id": "drill.pattern.sonic-808-drill-808-am-i-bii-v1-142bpm"
+    },
+    {
+      "source": "808 + drums/Drill_808_Am_i-bVI-V_v1_142bpm.mid",
+      "source_sha256": "73efcf7d4dfec6cebe319c29ed30ce56002c3c30b1a7271603130a3e30228782",
+      "pack": "sonic-secrets-drill-808",
+      "pattern": "patterns/bass/drill-808-am-i-bvi-v-v1-142bpm.json",
+      "kind": "bass",
+      "id": "drill.bass.drill-808-am-i-bvi-v-v1-142bpm"
+    },
+    {
+      "source": "808 + drums/Drill_808_Am_i-bVI-V_v1_142bpm.mid",
+      "source_sha256": "73efcf7d4dfec6cebe319c29ed30ce56002c3c30b1a7271603130a3e30228782",
+      "pack": "sonic-secrets-drill-808",
+      "pattern": "patterns/drums/sonic-808-drill-808-am-i-bvi-v-v1-142bpm.json",
+      "kind": "drums",
+      "id": "drill.pattern.sonic-808-drill-808-am-i-bvi-v-v1-142bpm"
+    },
+    {
+      "source": "808 + drums/Drill_808_Cm_i-bII_v1_142bpm.mid",
+      "source_sha256": "7d992f2bbc32bd94eca8d1c59d78362badda6d7a1892e8231fc2c5f5222812c9",
+      "pack": "sonic-secrets-drill-808",
+      "pattern": "patterns/bass/drill-808-cm-i-bii-v1-142bpm.json",
+      "kind": "bass",
+      "id": "drill.bass.drill-808-cm-i-bii-v1-142bpm"
+    },
+    {
+      "source": "808 + drums/Drill_808_Cm_i-bII_v1_142bpm.mid",
+      "source_sha256": "7d992f2bbc32bd94eca8d1c59d78362badda6d7a1892e8231fc2c5f5222812c9",
+      "pack": "sonic-secrets-drill-808",
+      "pattern": "patterns/drums/sonic-808-drill-808-cm-i-bii-v1-142bpm.json",
+      "kind": "drums",
+      "id": "drill.pattern.sonic-808-drill-808-cm-i-bii-v1-142bpm"
+    },
+    {
+      "source": "808 + drums/Drill_808_Cm_i-bVI-V_v1_142bpm.mid",
+      "source_sha256": "1a6edb3b8fc766fadf60526cf2cf7ab34811c51ab37eef05f00fd5a397c1a1ea",
+      "pack": "sonic-secrets-drill-808",
+      "pattern": "patterns/bass/drill-808-cm-i-bvi-v-v1-142bpm.json",
+      "kind": "bass",
+      "id": "drill.bass.drill-808-cm-i-bvi-v-v1-142bpm"
+    },
+    {
+      "source": "808 + drums/Drill_808_Cm_i-bVI-V_v1_142bpm.mid",
+      "source_sha256": "1a6edb3b8fc766fadf60526cf2cf7ab34811c51ab37eef05f00fd5a397c1a1ea",
+      "pack": "sonic-secrets-drill-808",
+      "pattern": "patterns/drums/sonic-808-drill-808-cm-i-bvi-v-v1-142bpm.json",
+      "kind": "drums",
+      "id": "drill.pattern.sonic-808-drill-808-cm-i-bvi-v-v1-142bpm"
+    },
+    {
+      "source": "drums/The Sonic Secrets - Drill Drum MIDI/Drill_01_Main_142bpm.mid",
+      "source_sha256": "12d81d77f8552e141710f4d298a5bbb9315247a5f832245a6122414da550467d",
+      "pack": "sonic-secrets-drill-drum",
+      "pattern": "patterns/drums/drill-01-main-142bpm.json",
+      "kind": "drums",
+      "id": "drill.pattern.drill-01-main-142bpm"
+    },
+    {
+      "source": "drums/The Sonic Secrets - Drill Drum MIDI/Drill_02_Variation_140bpm.mid",
+      "source_sha256": "17a44b836508e1fbfb56d20151a31c2bccebd3fe9a7b4efc5be75338c5816498",
+      "pack": "sonic-secrets-drill-drum",
+      "pattern": "patterns/drums/drill-02-variation-140bpm.json",
+      "kind": "drums",
+      "id": "drill.pattern.drill-02-variation-140bpm"
+    },
+    {
+      "source": "drums/The Sonic Secrets - Drill Drum MIDI/Drill_03_Main_with_fill_142bpm.mid",
+      "source_sha256": "ebd215ca9aa16e2da443973eae962dc536068ae1a952b6e66db535d3b6715acd",
+      "pack": "sonic-secrets-drill-drum",
+      "pattern": "patterns/drums/drill-03-main-with-fill-142bpm.json",
+      "kind": "drums",
+      "id": "drill.pattern.drill-03-main-with-fill-142bpm"
+    },
+    {
+      "source": "drums/The Sonic Secrets - Drill Drum MIDI/Drill_04_Variation_with_fill_140bpm.mid",
+      "source_sha256": "cace05ca3d71299760a1d266a6d34a6c459724daddbec015714d32927dd2aba5",
+      "pack": "sonic-secrets-drill-drum",
+      "pattern": "patterns/drums/drill-04-variation-with-fill-140bpm.json",
+      "kind": "drums",
+      "id": "drill.pattern.drill-04-variation-with-fill-140bpm"
+    },
+    {
+      "source": "drums/The Sonic Secrets - Drill Drum MIDI/Drill_05_8bar_section_142bpm.mid",
+      "source_sha256": "d76750c4e634eb75c4f6749bc3d0e4705a7309bf23b142c8688b123f55736291",
+      "pack": "sonic-secrets-drill-drum",
+      "pattern": "patterns/drums/drill-05-8bar-section-142bpm.json",
+      "kind": "drums",
+      "id": "drill.pattern.drill-05-8bar-section-142bpm"
+    },
+    {
+      "source": "drums/The Sonic Secrets - Drill Drum MIDI/Drill_06_Intro_142bpm.mid",
+      "source_sha256": "ac8fd4ae8116491c53ecd37c4847f788000a950bc182ad020db69ea5ecbc5b5b",
+      "pack": "sonic-secrets-drill-drum",
+      "pattern": "patterns/drums/drill-06-intro-142bpm.json",
+      "kind": "drums",
+      "id": "drill.pattern.drill-06-intro-142bpm"
+    },
+    {
+      "source": "drums/The Sonic Secrets - Drill Drum MIDI/Drill_07_Stripped_142bpm.mid",
+      "source_sha256": "721b7d27f2e49a7bd39ef4e56577ae3b8e7c9805d63e43006813bdf62942e98f",
+      "pack": "sonic-secrets-drill-drum",
+      "pattern": "patterns/drums/drill-07-stripped-142bpm.json",
+      "kind": "drums",
+      "id": "drill.pattern.drill-07-stripped-142bpm"
+    },
+    {
+      "source": "drums/The Sonic Secrets - Drill Drum MIDI/Drill_08_Breakdown_142bpm.mid",
+      "source_sha256": "62a1ecd9f81b078d86620af61c4c57dfddf7352f5d7c14ced0b48cfe69d779bd",
+      "pack": "sonic-secrets-drill-drum",
+      "pattern": "patterns/drums/drill-08-breakdown-142bpm.json",
+      "kind": "drums",
+      "id": "drill.pattern.drill-08-breakdown-142bpm"
+    },
+    {
+      "source": "drums/The Sonic Secrets - Drill Drum MIDI/Drill_09_Drop_142bpm.mid",
+      "source_sha256": "24333453b69b3ad8a5a56aceb640d0817524b60d80a8cf34ebd0d80cf75ef64d",
+      "pack": "sonic-secrets-drill-drum",
+      "pattern": "patterns/drums/drill-09-drop-142bpm.json",
+      "kind": "drums",
+      "id": "drill.pattern.drill-09-drop-142bpm"
+    },
+    {
+      "source": "drums/The Sonic Secrets - Drill Drum MIDI/Drill_10_Busy_hats_142bpm.mid",
+      "source_sha256": "20b2cbfe5fc000a242bb7555dc6ac0c1c9a13bd2e4f8be381f9cece794680eff",
+      "pack": "sonic-secrets-drill-drum",
+      "pattern": "patterns/drums/drill-10-busy-hats-142bpm.json",
+      "kind": "drums",
+      "id": "drill.pattern.drill-10-busy-hats-142bpm"
+    },
+    {
+      "source": "808 bass/808s/@spat - 808 midi 01.mid",
+      "source_sha256": "8f16f7196e1b96fd93103613c453380a7232e071b9c600051ce1866897282a3a",
+      "pack": "spat-808",
+      "pattern": "patterns/bass/spat-808-midi-01.json",
+      "kind": "bass",
+      "id": "drill.bass.spat-808-midi-01"
+    },
+    {
+      "source": "808 bass/808s/@spat - 808 midi 02.mid",
+      "source_sha256": "9dd206ec02bcbd48e0b99eb59800057ad5d3291e103bb6ff4a534c0f824c5ec7",
+      "pack": "spat-808",
+      "pattern": "patterns/bass/spat-808-midi-02.json",
+      "kind": "bass",
+      "id": "drill.bass.spat-808-midi-02"
+    },
+    {
+      "source": "808 bass/808s/@spat - 808 midi 03.mid",
+      "source_sha256": "377fd0ff490fbf1e85982948608a4b8f0f76990345afe42830b3d8fe5fb44c74",
+      "pack": "spat-808",
+      "pattern": "patterns/bass/spat-808-midi-03.json",
+      "kind": "bass",
+      "id": "drill.bass.spat-808-midi-03"
+    },
+    {
+      "source": "808 bass/808s/@spat - 808 midi 04.mid",
+      "source_sha256": "789e93207dd0b2a6c9367980d097625d44d7f3cd215ba7e86566df888b62c7cb",
+      "pack": "spat-808",
+      "pattern": "patterns/bass/spat-808-midi-04.json",
+      "kind": "bass",
+      "id": "drill.bass.spat-808-midi-04"
+    },
+    {
+      "source": "808 bass/808s/@spat - 808 midi 05.mid",
+      "source_sha256": "5d619755fe4be027d53409b8cb0a4bc9c6cf2b43a2103ab42d3dc70ede66d233",
+      "pack": "spat-808",
+      "pattern": "patterns/bass/spat-808-midi-05.json",
+      "kind": "bass",
+      "id": "drill.bass.spat-808-midi-05"
+    },
+    {
+      "source": "808 bass/808s/@spat - 808 midi 06.mid",
+      "source_sha256": "cef958622dff242fa06ae7b0b2fa65a47e46d78a965d7cfd0da0596d222b19dc",
+      "pack": "spat-808",
+      "pattern": "patterns/bass/spat-808-midi-06.json",
+      "kind": "bass",
+      "id": "drill.bass.spat-808-midi-06"
+    },
+    {
+      "source": "808 bass/808s/@spat - 808 midi 07.mid",
+      "source_sha256": "540ac1d229e382e5d51e4587e15639e0253e1d2f994c2562f73fbcb8b46178f0",
+      "pack": "spat-808",
+      "pattern": "patterns/bass/spat-808-midi-07.json",
+      "kind": "bass",
+      "id": "drill.bass.spat-808-midi-07"
+    },
+    {
+      "source": "808 bass/808s/@spat - 808 midi 08.mid",
+      "source_sha256": "b8f3490ef874e2f9e7d3acb7d9d9b1327e3823e66850b16554ae09736d796e3f",
+      "pack": "spat-808",
+      "pattern": "patterns/bass/spat-808-midi-08.json",
+      "kind": "bass",
+      "id": "drill.bass.spat-808-midi-08"
+    },
+    {
+      "source": "808 bass/808s/@spat - 808 midi 09.mid",
+      "source_sha256": "269e81783fa6423f1c1a33c6ea07d70f43bfe69301c2679a25dae7e382c76370",
+      "pack": "spat-808",
+      "pattern": "patterns/bass/spat-808-midi-09.json",
+      "kind": "bass",
+      "id": "drill.bass.spat-808-midi-09"
+    },
+    {
+      "source": "808 bass/808s/@spat - 808 midi 10.mid",
+      "source_sha256": "2c4882a4e3eb688a0b6c1fec19fe6647dfb1a487f83779f1fa8d363d40b9ef9c",
+      "pack": "spat-808",
+      "pattern": "patterns/bass/spat-808-midi-10.json",
+      "kind": "bass",
+      "id": "drill.bass.spat-808-midi-10"
+    },
+    {
+      "source": "808 bass/808s/@spat - 808 midi 11.mid",
+      "source_sha256": "21b0d35db2f486f75704b863991f6eebca13bf961945c3bb572915db52767a91",
+      "pack": "spat-808",
+      "pattern": "patterns/bass/spat-808-midi-11.json",
+      "kind": "bass",
+      "id": "drill.bass.spat-808-midi-11"
+    },
+    {
+      "source": "808 bass/808s/@spat - 808 midi 12.mid",
+      "source_sha256": "dc9ad99bfc8f47f357a972da3bbf5275e2c4c3e0d817ff7fb0a61c58ee3fce79",
+      "pack": "spat-808",
+      "pattern": "patterns/bass/spat-808-midi-12.json",
+      "kind": "bass",
+      "id": "drill.bass.spat-808-midi-12"
+    },
+    {
+      "source": "808 bass/808s/@spat - 808 midi 13.mid",
+      "source_sha256": "c5b2a2490198af42e940b7fa46cb63c4ee34632abeb90d3762fd814d0254ff85",
+      "pack": "spat-808",
+      "pattern": "patterns/bass/spat-808-midi-13.json",
+      "kind": "bass",
+      "id": "drill.bass.spat-808-midi-13"
+    },
+    {
+      "source": "808 bass/808s/@spat - 808 midi 14.mid",
+      "source_sha256": "8f42426d9587ada22b26d5aecfdcaf208c7994b621ed3ec0ce30205246936ead",
+      "pack": "spat-808",
+      "pattern": "patterns/bass/spat-808-midi-14.json",
+      "kind": "bass",
+      "id": "drill.bass.spat-808-midi-14"
+    },
+    {
+      "source": "808 bass/808s/@spat - 808 midi 15.mid",
+      "source_sha256": "d10c064115090a44cb9862d6e56600b659ed4ef1b5dbfcb8bbebde36175d7a7c",
+      "pack": "spat-808",
+      "pattern": "patterns/bass/spat-808-midi-15.json",
+      "kind": "bass",
+      "id": "drill.bass.spat-808-midi-15"
+    },
+    {
+      "source": "808 bass/808s/@spat - 808 midi 16.mid",
+      "source_sha256": "bef904a2eaaa48cf635800f0cd36c7747f60067cccf498df1c1255b15a6a74b4",
+      "pack": "spat-808",
+      "pattern": "patterns/bass/spat-808-midi-16.json",
+      "kind": "bass",
+      "id": "drill.bass.spat-808-midi-16"
+    },
+    {
+      "source": "808 bass/808s/@spat - 808 midi 17.mid",
+      "source_sha256": "d5d84082cde124b2422e80784f0aed7a83a71304e3920bac766468c64b51ac8b",
+      "pack": "spat-808",
+      "pattern": "patterns/bass/spat-808-midi-17.json",
+      "kind": "bass",
+      "id": "drill.bass.spat-808-midi-17"
+    },
+    {
+      "source": "808 bass/808s/@spat - 808 midi 18.mid",
+      "source_sha256": "c45346db3c4d889f5e5fb9a0afd3c882b5568ae8509cb5ae09ef5a0f2825d81d",
+      "pack": "spat-808",
+      "pattern": "patterns/bass/spat-808-midi-18.json",
+      "kind": "bass",
+      "id": "drill.bass.spat-808-midi-18"
+    },
+    {
+      "source": "808 bass/808s/@spat - 808 midi 19.mid",
+      "source_sha256": "dfce313fe20e697d05de3e307c8afd3f678b4346f955c8002198c429931bbd3a",
+      "pack": "spat-808",
+      "pattern": "patterns/bass/spat-808-midi-19.json",
+      "kind": "bass",
+      "id": "drill.bass.spat-808-midi-19"
+    },
+    {
+      "source": "808 bass/808s/@spat - 808 midi 20.mid",
+      "source_sha256": "f17d2c10b7426a135bfa1fccc5091c08ff99c66690aa77233871d986cacd3ba6",
+      "pack": "spat-808",
+      "pattern": "patterns/bass/spat-808-midi-20.json",
+      "kind": "bass",
+      "id": "drill.bass.spat-808-midi-20"
+    },
+    {
+      "source": "808 bass/808s/@spat - 808 midi 21.mid",
+      "source_sha256": "65cebe79cbf33be35e120a34725c7da7b91e47f2e27964ec391ca3f4fb3c83fc",
+      "pack": "spat-808",
+      "pattern": "patterns/bass/spat-808-midi-21.json",
+      "kind": "bass",
+      "id": "drill.bass.spat-808-midi-21"
+    },
+    {
+      "source": "808 bass/808s/@spat - 808 midi 22.mid",
+      "source_sha256": "6c0d7f04bc9c81285ddb4f3ecc747d0b3bd5045afb831a42841c4e0b98f370e1",
+      "pack": "spat-808",
+      "pattern": "patterns/bass/spat-808-midi-22.json",
+      "kind": "bass",
+      "id": "drill.bass.spat-808-midi-22"
+    },
+    {
+      "source": "808 bass/808s/@spat - 808 midi 23.mid",
+      "source_sha256": "afd4d9a3a6b4d5f50ec644b3f64a0fd9a59bfcca6ec960745eaf4d0bceb6365c",
+      "pack": "spat-808",
+      "pattern": "patterns/bass/spat-808-midi-23.json",
+      "kind": "bass",
+      "id": "drill.bass.spat-808-midi-23"
+    },
+    {
+      "source": "808 bass/808s/@spat - 808 midi 24.mid",
+      "source_sha256": "ba9cfbdc89069514fa8dd6b08d6f074d8081878cc02f1818b172369a73bf987b",
+      "pack": "spat-808",
+      "pattern": "patterns/bass/spat-808-midi-24.json",
+      "kind": "bass",
+      "id": "drill.bass.spat-808-midi-24"
+    },
+    {
+      "source": "808 bass/808s/@spat - 808 midi 25.mid",
+      "source_sha256": "ae0bceb7fefd953f064ebdd8adb1c5583f3e624e9a2149fccdca7a1c8897b16d",
+      "pack": "spat-808",
+      "pattern": "patterns/bass/spat-808-midi-25.json",
+      "kind": "bass",
+      "id": "drill.bass.spat-808-midi-25"
+    },
+    {
+      "source": "808 bass/808s/@spat - 808 midi 26.mid",
+      "source_sha256": "9b9e7db90d1137c903ec9de776630d6ceeb1e57c7474cb664d38838f4c18303c",
+      "pack": "spat-808",
+      "pattern": "patterns/bass/spat-808-midi-26.json",
+      "kind": "bass",
+      "id": "drill.bass.spat-808-midi-26"
+    },
+    {
+      "source": "melodies/MELODIES ( MIDI )/AIR - F# MINOR ( MIDI ) @SPAT.mid",
+      "source_sha256": "624228dbd96191c9ea24e2792843099a83728bcc3171efbdde973b61f6731383",
+      "pack": "spat-drill-melodies",
+      "pattern": "patterns/melody/air-f-minor-midi-spat-kontakt-7-1.json",
+      "kind": "chords",
+      "id": "drill.melody.air-f-minor-midi-spat-kontakt-7-1"
+    },
+    {
+      "source": "melodies/MELODIES ( MIDI )/BATMAN - D# MINOR ( MIDI ) @SPAT.mid",
+      "source_sha256": "ca716a3d2af87133e6db7d38ff20d6e1886dc3a33868b44e6d5a0a4e274a2a91",
+      "pack": "spat-drill-melodies",
+      "pattern": "patterns/melody/batman-d-minor-midi-spat-fl-keys-1.json",
+      "kind": "chords",
+      "id": "drill.melody.batman-d-minor-midi-spat-fl-keys-1"
+    },
+    {
+      "source": "melodies/MELODIES ( MIDI )/BATMAN - D# MINOR ( MIDI ) @SPAT.mid",
+      "source_sha256": "ca716a3d2af87133e6db7d38ff20d6e1886dc3a33868b44e6d5a0a4e274a2a91",
+      "pack": "spat-drill-melodies",
+      "pattern": "patterns/melody/batman-d-minor-midi-spat-fl-keys-3.json",
+      "kind": "melody",
+      "id": "drill.melody.batman-d-minor-midi-spat-fl-keys-3"
+    },
+    {
+      "source": "melodies/MELODIES ( MIDI )/CALI - C MINOR ( MIDI )@SPAT.mid",
+      "source_sha256": "7ef018435f2b76b3278b9fa61a3343f53b80bce5e9b96d7e99ad28ad6b236ac4",
+      "pack": "spat-drill-melodies",
+      "pattern": "patterns/melody/cali-c-minor-midi-spat-kontakt-7-1.json",
+      "kind": "chords",
+      "id": "drill.melody.cali-c-minor-midi-spat-kontakt-7-1"
+    },
+    {
+      "source": "melodies/MELODIES ( MIDI )/EAGLE - D# MINOR ( MIDI ) @SPAT.mid",
+      "source_sha256": "04600a16bc5948764716b34aa3169b622688e1667bcbae9c9fb697e6032017a1",
+      "pack": "spat-drill-melodies",
+      "pattern": "patterns/melody/eagle-d-minor-midi-spat-fl-keys-1.json",
+      "kind": "chords",
+      "id": "drill.melody.eagle-d-minor-midi-spat-fl-keys-1"
+    },
+    {
+      "source": "melodies/MELODIES ( MIDI )/EMPTY - G# MINOR ( MIDI ) @SPAT.mid",
+      "source_sha256": "4377404f73c5c29d37e81c5ca6dd7e717db9e3f2c16d669b6d3bf566877adae0",
+      "pack": "spat-drill-melodies",
+      "pattern": "patterns/melody/empty-g-minor-midi-spat-xpand-2-1.json",
+      "kind": "chords",
+      "id": "drill.melody.empty-g-minor-midi-spat-xpand-2-1"
+    },
+    {
+      "source": "melodies/MELODIES ( MIDI )/FEELING - D MINOR ( MIDI ) @SPAT.mid",
+      "source_sha256": "68fe552d73b15c67fe721a22f8e59efe2cb924393442a807e51b265fa5952910",
+      "pack": "spat-drill-melodies",
+      "pattern": "patterns/melody/feeling-d-minor-midi-spat-fl-keys-1.json",
+      "kind": "chords",
+      "id": "drill.melody.feeling-d-minor-midi-spat-fl-keys-1"
+    },
+    {
+      "source": "melodies/MELODIES ( MIDI )/GAZA - E MINOR ( MIDI ) @SPAT.mid",
+      "source_sha256": "d6c10c1432eddffdc5608325e5a530a96637767f973f6999f66e5abde164f44a",
+      "pack": "spat-drill-melodies",
+      "pattern": "patterns/melody/gaza-e-minor-midi-spat-xpand-2-4-1.json",
+      "kind": "chords",
+      "id": "drill.melody.gaza-e-minor-midi-spat-xpand-2-4-1"
+    },
+    {
+      "source": "melodies/MELODIES ( MIDI )/GLORY - D MINOR ( MIDI ) @SPAT.mid",
+      "source_sha256": "4edcffaedeb666b1f85f4cce6ed48b8df50dcf9ce4f47067eae86ab5e8d7e531",
+      "pack": "spat-drill-melodies",
+      "pattern": "patterns/melody/glory-d-minor-midi-spat-fl-keys-1.json",
+      "kind": "chords",
+      "id": "drill.melody.glory-d-minor-midi-spat-fl-keys-1"
+    },
+    {
+      "source": "melodies/MELODIES ( MIDI )/GOAL - F MINOR ( MIDI ) @SPAT.mid",
+      "source_sha256": "5fa67c56f538844f874d8ef4e15aa2f0bce524df5cf1399741ee4bc482a455e7",
+      "pack": "spat-drill-melodies",
+      "pattern": "patterns/melody/goal-f-minor-midi-spat-kontakt-7-1.json",
+      "kind": "chords",
+      "id": "drill.melody.goal-f-minor-midi-spat-kontakt-7-1"
+    },
+    {
+      "source": "melodies/MELODIES ( MIDI )/GOAL II - F MINOR ( MIDI ) @SPAT.mid",
+      "source_sha256": "f7d6e02c277f24ed94db3daaa2ea94bb730c4e6951eb82e10fb2f54f8ab7c2ea",
+      "pack": "spat-drill-melodies",
+      "pattern": "patterns/melody/goal-ii-f-minor-midi-spat-kontakt-7-1.json",
+      "kind": "chords",
+      "id": "drill.melody.goal-ii-f-minor-midi-spat-kontakt-7-1"
+    },
+    {
+      "source": "melodies/MELODIES ( MIDI )/HUNTER - E MINOR ( MIDI ) @SPAT.mid",
+      "source_sha256": "a5b88a3b8053591ccd9af0760e38d9af902faff2e7ea490adc5e60b7f0fb3aee",
+      "pack": "spat-drill-melodies",
+      "pattern": "patterns/melody/hunter-e-minor-midi-spat-xpand-2-3-1.json",
+      "kind": "chords",
+      "id": "drill.melody.hunter-e-minor-midi-spat-xpand-2-3-1"
+    },
+    {
+      "source": "melodies/MELODIES ( MIDI )/IMPER - E MINOR ( MIDI ) @SPAT.mid",
+      "source_sha256": "6b1a0bf7d5d0945c718fdbc58e11a060fab7d94ee65a9137d6e760de3c0341f7",
+      "pack": "spat-drill-melodies",
+      "pattern": "patterns/melody/imper-e-minor-midi-spat-xpand-2-1.json",
+      "kind": "chords",
+      "id": "drill.melody.imper-e-minor-midi-spat-xpand-2-1"
+    },
+    {
+      "source": "melodies/MELODIES ( MIDI )/KEEP - C MINOR ( MIDI ) @SPAT.mid",
+      "source_sha256": "5d09e6df77682754f5d06b77839350316cc124bdb4279e2c38da2c01e6604c09",
+      "pack": "spat-drill-melodies",
+      "pattern": "patterns/melody/keep-c-minor-midi-spat-fl-keys-1.json",
+      "kind": "chords",
+      "id": "drill.melody.keep-c-minor-midi-spat-fl-keys-1"
+    },
+    {
+      "source": "melodies/MELODIES ( MIDI )/MOBILE - E MINOR ( MIDI ) @SPAT.mid",
+      "source_sha256": "c0edc4807afd2b9ab3b49fa8c5533b8fa06eaae8d4ab1f7ed24f7c9f515e9fa5",
+      "pack": "spat-drill-melodies",
+      "pattern": "patterns/melody/mobile-e-minor-midi-spat-xpand-2-1.json",
+      "kind": "chords",
+      "id": "drill.melody.mobile-e-minor-midi-spat-xpand-2-1"
+    },
+    {
+      "source": "melodies/MELODIES ( MIDI )/NEED YOU - C MINOR ( MIDI ) @SPAT.mid",
+      "source_sha256": "b23e40f1b519146ec4ef562a55a11692d09d09d38cfce19d0e2c3406ed6ecc35",
+      "pack": "spat-drill-melodies",
+      "pattern": "patterns/melody/need-you-c-minor-midi-spat-kontakt-7-1.json",
+      "kind": "melody",
+      "id": "drill.melody.need-you-c-minor-midi-spat-kontakt-7-1"
+    },
+    {
+      "source": "melodies/MELODIES ( MIDI )/OLD - F MINOR ( MIDI ) @SPAT.mid",
+      "source_sha256": "a5afdb8a5e3b31375505c5377c81d420677ceb971b0d0f5326abc6cee2681f1e",
+      "pack": "spat-drill-melodies",
+      "pattern": "patterns/melody/old-f-minor-midi-spat-fl-keys-1.json",
+      "kind": "chords",
+      "id": "drill.melody.old-f-minor-midi-spat-fl-keys-1"
+    },
+    {
+      "source": "melodies/MELODIES ( MIDI )/SILENT - E MINOR ( MIDI ) @SPAT.mid",
+      "source_sha256": "1766cd8fe2fbd4f8773ef5e82bfa5eb81e06b2c2d66b1a56f1eb9baf9b57446d",
+      "pack": "spat-drill-melodies",
+      "pattern": "patterns/melody/silent-e-minor-midi-spat-xpand-2-1.json",
+      "kind": "chords",
+      "id": "drill.melody.silent-e-minor-midi-spat-xpand-2-1"
+    },
+    {
+      "source": "melodies/MELODIES ( MIDI )/SIMPLE - E MINOR ( MIDI ) @SPAT.mid",
+      "source_sha256": "e19b60f7d8ffde489a1b80f147b025bbe24d636de9e0636621ba44b89c75e496",
+      "pack": "spat-drill-melodies",
+      "pattern": "patterns/melody/simple-e-minor-midi-spat-xpand-2-1.json",
+      "kind": "chords",
+      "id": "drill.melody.simple-e-minor-midi-spat-xpand-2-1"
+    },
+    {
+      "source": "melodies/MELODIES ( MIDI )/SPEED - A MINOR ( MIDI ) @SPAT.mid",
+      "source_sha256": "dcff453ea854de75abbbb41d060616d921eb65b3a7bd8fa7958bf008167739f5",
+      "pack": "spat-drill-melodies",
+      "pattern": "patterns/melody/speed-a-minor-midi-spat-fl-keys-1.json",
+      "kind": "chords",
+      "id": "drill.melody.speed-a-minor-midi-spat-fl-keys-1"
+    },
+    {
+      "source": "melodies/MELODIES ( MIDI )/STEP ON ME - F MINOR ( MIDI ) @SPAT.mid",
+      "source_sha256": "912d7d6b622f0b8c75d3f4107c569ab4a110364d55ac4798238b7c9e2ec03efb",
+      "pack": "spat-drill-melodies",
+      "pattern": "patterns/melody/step-on-me-f-minor-midi-spat-fl-keys-1.json",
+      "kind": "chords",
+      "id": "drill.melody.step-on-me-f-minor-midi-spat-fl-keys-1"
+    },
+    {
+      "source": "melodies/MELODIES ( MIDI )/TIME - G MINOR ( MIDI ) @SPAT.mid",
+      "source_sha256": "530f80ad6d788c70a42b5ade80842bcb26e6871ade4a7309d19dc82cdb7d4146",
+      "pack": "spat-drill-melodies",
+      "pattern": "patterns/melody/time-g-minor-midi-spat-fl-keys-1.json",
+      "kind": "chords",
+      "id": "drill.melody.time-g-minor-midi-spat-fl-keys-1"
+    },
+    {
+      "source": "melodies/MELODIES ( MIDI )/WAIT - E MINOR ( MIDI ) @SPAT.mid",
+      "source_sha256": "90991fd8fa8aa039828c8e9c63e27844018b74697344d50cc106447c9404fe51",
+      "pack": "spat-drill-melodies",
+      "pattern": "patterns/melody/wait-e-minor-midi-spat-xpand-2-1.json",
+      "kind": "chords",
+      "id": "drill.melody.wait-e-minor-midi-spat-xpand-2-1"
+    },
+    {
+      "source": "melodies/MELODIES ( MIDI )/WALK - C MINOR ( MIDI ) @SPAT.mid",
+      "source_sha256": "53f90958dcc93a25bf0c71f1d1a6d0aef0e06e04915ed3bb9f5159519acf6d6b",
+      "pack": "spat-drill-melodies",
+      "pattern": "patterns/melody/walk-c-minor-midi-spat-fl-keys-1.json",
+      "kind": "chords",
+      "id": "drill.melody.walk-c-minor-midi-spat-fl-keys-1"
+    },
+    {
+      "source": "melodies/MELODIES ( MIDI )/YOU - F# MINOR ( MIDI ) @SPAT.mid",
+      "source_sha256": "ba76ff5229286b61047e7276f2ea3c6e427123aa75fd877f8110e3617b2e1da3",
+      "pack": "spat-drill-melodies",
+      "pattern": "patterns/melody/you-f-minor-midi-spat-xpand-2-1.json",
+      "kind": "chords",
+      "id": "drill.melody.you-f-minor-midi-spat-xpand-2-1"
+    },
+    {
+      "source": "melodies/MELODIES ( MIDI )/ZEN - E MINOR ( MIDI ) @SPAT.mid",
+      "source_sha256": "855bffd184a8b7fe54f2716a9e87f0652b24f8ba0d6117b319f6bca2c6ad43c2",
+      "pack": "spat-drill-melodies",
+      "pattern": "patterns/melody/zen-e-minor-midi-spat-xpand-2-2-1.json",
+      "kind": "chords",
+      "id": "drill.melody.zen-e-minor-midi-spat-xpand-2-2-1"
+    },
+    {
+      "source": "melodies/@spat - MAGMA Vol. II - Free Drill Midi Kit/ANCIENT - C MINOR @SPAT.mid",
+      "source_sha256": "a6b57b50b61965e624a08f3f09c90d4e9546e0eae5045588bb7d934b61b914a4",
+      "pack": "spat-magma-drill-kit",
+      "pattern": "patterns/melody/ancient-c-minor-spat-fl-keys-1.json",
+      "kind": "chords",
+      "id": "drill.melody.ancient-c-minor-spat-fl-keys-1"
+    },
+    {
+      "source": "melodies/@spat - MAGMA Vol. II - Free Drill Midi Kit/BLUES - D MINOR @SPAT.mid",
+      "source_sha256": "9ba7a73eaa359ccd5417ad46830e47d144a50f790cd975ce852024f95698d7cd",
+      "pack": "spat-magma-drill-kit",
+      "pattern": "patterns/melody/blues-d-minor-spat-fl-keys-1.json",
+      "kind": "chords",
+      "id": "drill.melody.blues-d-minor-spat-fl-keys-1"
+    },
+    {
+      "source": "melodies/@spat - MAGMA Vol. II - Free Drill Midi Kit/BULLET - A MINOR @SPAT.mid",
+      "source_sha256": "54df984ec16e9172b1ed253e32e5d22c2d173c959046cc932053f2e0510daa51",
+      "pack": "spat-magma-drill-kit",
+      "pattern": "patterns/melody/bullet-a-minor-spat-fl-keys-1.json",
+      "kind": "melody",
+      "id": "drill.melody.bullet-a-minor-spat-fl-keys-1"
+    },
+    {
+      "source": "melodies/@spat - MAGMA Vol. II - Free Drill Midi Kit/CHILL - E MINOR @SPAT.mid",
+      "source_sha256": "024b8c6d3d880fc713a58a0264b653ce39513d496677c094c78646880a317a85",
+      "pack": "spat-magma-drill-kit",
+      "pattern": "patterns/melody/chill-e-minor-spat-cymatics-grandmother-keys-one-shot-c-1.json",
+      "kind": "chords",
+      "id": "drill.melody.chill-e-minor-spat-cymatics-grandmother-keys-one-shot-c-1"
+    },
+    {
+      "source": "melodies/@spat - MAGMA Vol. II - Free Drill Midi Kit/CRYING - C MINOR @SPAT.mid",
+      "source_sha256": "8106863476ccb5ddcf8371921ad8cd80bd140dc60c89bf2011ae732ef0bc2f60",
+      "pack": "spat-magma-drill-kit",
+      "pattern": "patterns/melody/crying-c-minor-spat-fl-keys-1.json",
+      "kind": "chords",
+      "id": "drill.melody.crying-c-minor-spat-fl-keys-1"
+    },
+    {
+      "source": "melodies/@spat - MAGMA Vol. II - Free Drill Midi Kit/DARK - D# MINOR @SPAT.mid",
+      "source_sha256": "f9eea29fe7dac8fa1e28edd05d2636c35a21c7c28031dcf46d1de789a2aa8106",
+      "pack": "spat-magma-drill-kit",
+      "pattern": "patterns/melody/dark-d-minor-spat-srx-studio-vst2-64bit-1.json",
+      "kind": "chords",
+      "id": "drill.melody.dark-d-minor-spat-srx-studio-vst2-64bit-1"
+    },
+    {
+      "source": "melodies/@spat - MAGMA Vol. II - Free Drill Midi Kit/DENT - G MINOR @SPAT.mid",
+      "source_sha256": "beaf142c2b497ea3a6b9ea39ace256fd6d07bd694460b6e4aacda0df96694bfa",
+      "pack": "spat-magma-drill-kit",
+      "pattern": "patterns/melody/dent-g-minor-spat-kontakt-7-2-1.json",
+      "kind": "chords",
+      "id": "drill.melody.dent-g-minor-spat-kontakt-7-2-1"
+    },
+    {
+      "source": "melodies/@spat - MAGMA Vol. II - Free Drill Midi Kit/FAULT -  C# MINOR @SPAT.mid",
+      "source_sha256": "827c4f73ae34081561126ff804eb2bc4b2d03c26fb7bf237b41093b4126fc8b3",
+      "pack": "spat-magma-drill-kit",
+      "pattern": "patterns/melody/fault-c-minor-spat-morphine-1.json",
+      "kind": "chords",
+      "id": "drill.melody.fault-c-minor-spat-morphine-1"
+    },
+    {
+      "source": "melodies/@spat - MAGMA Vol. II - Free Drill Midi Kit/GLORY - D# MINOR @SPAT.mid",
+      "source_sha256": "284825e319460620a28d8635865d6a37660e6d4b01c6f7ac6c004c9455562d07",
+      "pack": "spat-magma-drill-kit",
+      "pattern": "patterns/melody/glory-d-minor-spat-kontakt-7-1.json",
+      "kind": "chords",
+      "id": "drill.melody.glory-d-minor-spat-kontakt-7-1"
+    },
+    {
+      "source": "melodies/@spat - MAGMA Vol. II - Free Drill Midi Kit/HORUS - C MINOR @SPAT.mid",
+      "source_sha256": "242311577b2682482fa40bf3b99da6c00909be82a856a145a929af932170bcc5",
+      "pack": "spat-magma-drill-kit",
+      "pattern": "patterns/melody/horus-c-minor-spat-srx-strings-vst3-64bit-1.json",
+      "kind": "chords",
+      "id": "drill.melody.horus-c-minor-spat-srx-strings-vst3-64bit-1"
+    },
+    {
+      "source": "melodies/@spat - MAGMA Vol. II - Free Drill Midi Kit/LIL BABY - C# MINOR @SPAT.mid",
+      "source_sha256": "d6a89b5884886897cfba4ed4b6c1d201346579283b600c3e1a0fee598fbf9cf8",
+      "pack": "spat-magma-drill-kit",
+      "pattern": "patterns/melody/lil-baby-c-minor-spat-srx-piano-2-vst2-64bit-1.json",
+      "kind": "chords",
+      "id": "drill.melody.lil-baby-c-minor-spat-srx-piano-2-vst2-64bit-1"
+    },
+    {
+      "source": "melodies/@spat - MAGMA Vol. II - Free Drill Midi Kit/LO-FI - E MINOR @SPAT.mid",
+      "source_sha256": "a5f4606cd8f7f91ca9bc25fdb3f3ccc1ddcd85852cdf24997806ccf5f94cb900",
+      "pack": "spat-magma-drill-kit",
+      "pattern": "patterns/melody/lo-fi-e-minor-spat-srx-electric-piano-vst2-64bit-1.json",
+      "kind": "chords",
+      "id": "drill.melody.lo-fi-e-minor-spat-srx-electric-piano-vst2-64bit-1"
+    },
+    {
+      "source": "melodies/@spat - MAGMA Vol. II - Free Drill Midi Kit/MAD - D# MINOR @SPAT.mid",
+      "source_sha256": "b7ffd3edf23d67d16f15894b6d3e5ceac1b92630089534f2fd763850fcebe4f4",
+      "pack": "spat-magma-drill-kit",
+      "pattern": "patterns/melody/mad-d-minor-spat-xpand-2-1.json",
+      "kind": "melody",
+      "id": "drill.melody.mad-d-minor-spat-xpand-2-1"
+    },
+    {
+      "source": "melodies/@spat - MAGMA Vol. II - Free Drill Midi Kit/MOZART - C# MINOR @SPAT.mid",
+      "source_sha256": "d89fbeb40a0c306647c4634a5154acf540eef8099eafa3d0d42e3dcc449455c9",
+      "pack": "spat-magma-drill-kit",
+      "pattern": "patterns/melody/mozart-c-minor-spat-srx-piano-2-vst2-64bit-1.json",
+      "kind": "chords",
+      "id": "drill.melody.mozart-c-minor-spat-srx-piano-2-vst2-64bit-1"
+    },
+    {
+      "source": "melodies/@spat - MAGMA Vol. II - Free Drill Midi Kit/ORGAN - C MINOR @SPAT.mid",
+      "source_sha256": "ba321dcdee97f425fe8b088f6672167f90880ab3d1e1cc8c9d06163249bd4499",
+      "pack": "spat-magma-drill-kit",
+      "pattern": "patterns/melody/organ-c-minor-spat-morphine-1.json",
+      "kind": "chords",
+      "id": "drill.melody.organ-c-minor-spat-morphine-1"
+    },
+    {
+      "source": "melodies/@spat - MAGMA Vol. II - Free Drill Midi Kit/RUSH - D# MINOR @SPAT.mid",
+      "source_sha256": "bb15d3ad8d134d2bf42b5e6f6297b6aaaa3a5d827e6394a464de69c557442c45",
+      "pack": "spat-magma-drill-kit",
+      "pattern": "patterns/melody/rush-d-minor-spat-xpand-2-1.json",
+      "kind": "chords",
+      "id": "drill.melody.rush-d-minor-spat-xpand-2-1"
+    },
+    {
+      "source": "melodies/@spat - MAGMA Vol. II - Free Drill Midi Kit/SAD - D MINOR @SPAT.mid",
+      "source_sha256": "76c34620d34f5111e1d653bb84e321fc2671123c7ed243abbf14cfe349b0c84e",
+      "pack": "spat-magma-drill-kit",
+      "pattern": "patterns/melody/sad-d-minor-spat-srx-piano-2-vst2-64bit-1.json",
+      "kind": "chords",
+      "id": "drill.melody.sad-d-minor-spat-srx-piano-2-vst2-64bit-1"
+    },
+    {
+      "source": "melodies/@spat - MAGMA Vol. II - Free Drill Midi Kit/SOUL - C MINOR @SPAT.mid",
+      "source_sha256": "75c6f81d078345d4fbdd511405cb9ceaf49301f2b1dfe8083088122b36eed6ae",
+      "pack": "spat-magma-drill-kit",
+      "pattern": "patterns/melody/soul-c-minor-spat-kontakt-7-1.json",
+      "kind": "chords",
+      "id": "drill.melody.soul-c-minor-spat-kontakt-7-1"
+    },
+    {
+      "source": "melodies/@spat - MAGMA Vol. II - Free Drill Midi Kit/TALL - F MINOR @SPAT.mid",
+      "source_sha256": "4fc02ebae45ed883957e55193d57e7bba56913ef76efe428938f0ae890466026",
+      "pack": "spat-magma-drill-kit",
+      "pattern": "patterns/melody/tall-f-minor-spat-srx-piano-2-vst2-64bit-1.json",
+      "kind": "chords",
+      "id": "drill.melody.tall-f-minor-spat-srx-piano-2-vst2-64bit-1"
+    },
+    {
+      "source": "melodies/@spat - MAGMA Vol. II - Free Drill Midi Kit/TOURUS - B MINOR @SPAT.mid",
+      "source_sha256": "645c4c908191d0af28c0a729f3b28ef161a67d286e33110201ca8ec21b9155bf",
+      "pack": "spat-magma-drill-kit",
+      "pattern": "patterns/melody/tourus-b-minor-spat-m400-string-section-1.json",
+      "kind": "chords",
+      "id": "drill.melody.tourus-b-minor-spat-m400-string-section-1"
+    },
+    {
+      "source": "melodies/@spat - MAGMA Vol. II - Free Drill Midi Kit/VILLAN - C# MINOR @SPAT.mid",
+      "source_sha256": "f6352383dfc18e5e569936116a8504a2fed02eabc8826f908ad4b768eac2ffe9",
+      "pack": "spat-magma-drill-kit",
+      "pattern": "patterns/melody/villan-c-minor-spat-kontakt-7-2-1.json",
+      "kind": "chords",
+      "id": "drill.melody.villan-c-minor-spat-kontakt-7-2-1"
+    },
+    {
+      "source": "melodies/@spat - MAGMA Vol. II - Free Drill Midi Kit/VIOLIN - E MINOR @SPAT.mid",
+      "source_sha256": "2d3d25e0807001ac349238154a8d354df73cb522740bc32799eb9b521b98ffcb",
+      "pack": "spat-magma-drill-kit",
+      "pattern": "patterns/melody/violin-e-minor-spat-srx-orchestra-vst2-64bit-1.json",
+      "kind": "chords",
+      "id": "drill.melody.violin-e-minor-spat-srx-orchestra-vst2-64bit-1"
+    },
+    {
+      "source": "melodies/@spat - MAGMA Vol. II - Free Drill Midi Kit/WORK - D MINOR @SPAT.mid",
+      "source_sha256": "b47b83f96b14cc33fe3a87a75922ef5cd963f0b2bd07b823e3826caeef16ac0a",
+      "pack": "spat-magma-drill-kit",
+      "pattern": "patterns/melody/work-d-minor-spat-srx-strings-vst2-64bit-2-1.json",
+      "kind": "chords",
+      "id": "drill.melody.work-d-minor-spat-srx-strings-vst2-64bit-2-1"
+    },
+    {
+      "source": "melodies/@spat - MAGMA Vol. II - Free Drill Midi Kit/YORK - F MINOR @SPAT.mid",
+      "source_sha256": "86d03bd982e675ba95c660d9eae6dc2b28eff559fcde4a1588580ab494963d54",
+      "pack": "spat-magma-drill-kit",
+      "pattern": "patterns/melody/york-f-minor-spat-srx-world-vst2-64bit-1.json",
+      "kind": "chords",
+      "id": "drill.melody.york-f-minor-spat-srx-world-vst2-64bit-1"
+    },
+    {
+      "source": "melodies/Melos/@spat - melo midi 01.mid",
+      "source_sha256": "f425ff9d5efc6c735ce82eecd1ca1d43ac489d8ba716b5c18537e708b7ffec18",
+      "pack": "spat-melos",
+      "pattern": "patterns/melody/spat-melo-midi-01-fl-keys-1.json",
+      "kind": "chords",
+      "id": "drill.melody.spat-melo-midi-01-fl-keys-1"
+    },
+    {
+      "source": "melodies/Melos/@spat - melo midi 02.mid",
+      "source_sha256": "a4ff091066ce7b1820f583bcebf7e6d61ba54f4fc0efc4b8a1a73f5102e22a12",
+      "pack": "spat-melos",
+      "pattern": "patterns/melody/spat-melo-midi-02-fl-keys-1.json",
+      "kind": "chords",
+      "id": "drill.melody.spat-melo-midi-02-fl-keys-1"
+    },
+    {
+      "source": "melodies/Melos/@spat - melo midi 03.mid",
+      "source_sha256": "20c40970745f93f1a7c8ff938989670649183ce5d7b6dedc1d5cfde878f7275c",
+      "pack": "spat-melos",
+      "pattern": "patterns/melody/spat-melo-midi-03-fl-keys-1.json",
+      "kind": "chords",
+      "id": "drill.melody.spat-melo-midi-03-fl-keys-1"
+    },
+    {
+      "source": "melodies/Melos/@spat - melo midi 04.mid",
+      "source_sha256": "1a6db6ba987d5c5305a9d75cd74806b7a55082f8119fd4c644b8c66146ab2aaf",
+      "pack": "spat-melos",
+      "pattern": "patterns/melody/spat-melo-midi-04-fl-keys-1.json",
+      "kind": "chords",
+      "id": "drill.melody.spat-melo-midi-04-fl-keys-1"
+    },
+    {
+      "source": "melodies/Melos/@spat - melo midi 05.mid",
+      "source_sha256": "ffe957a8ee2aed667d1cdbda10fad5ff798f0c72b51fbb26319d2dcce5c123a8",
+      "pack": "spat-melos",
+      "pattern": "patterns/melody/spat-melo-midi-05-fl-keys-1.json",
+      "kind": "chords",
+      "id": "drill.melody.spat-melo-midi-05-fl-keys-1"
+    },
+    {
+      "source": "melodies/Melos/@spat - melo midi 06.mid",
+      "source_sha256": "2bda5563059cd1e52c933a440e77e0045eabfb988290d60b256bea3f4550e2b9",
+      "pack": "spat-melos",
+      "pattern": "patterns/melody/spat-melo-midi-06-xpand-2-1.json",
+      "kind": "chords",
+      "id": "drill.melody.spat-melo-midi-06-xpand-2-1"
+    },
+    {
+      "source": "melodies/Melos/@spat - melo midi 07.mid",
+      "source_sha256": "973d91e218ce8765b76ab04bbda5cc140a1ac28d1fa93924fe4ff14be588d03b",
+      "pack": "spat-melos",
+      "pattern": "patterns/melody/spat-melo-midi-07-xpand-2-1.json",
+      "kind": "chords",
+      "id": "drill.melody.spat-melo-midi-07-xpand-2-1"
+    },
+    {
+      "source": "melodies/Melos/@spat - melo midi 08.mid",
+      "source_sha256": "48d7cee1961aa17265be8ad943dc43de10f59f2832aade0ec697f2400542b801",
+      "pack": "spat-melos",
+      "pattern": "patterns/melody/spat-melo-midi-08-kontakt-7-1.json",
+      "kind": "chords",
+      "id": "drill.melody.spat-melo-midi-08-kontakt-7-1"
+    },
+    {
+      "source": "melodies/Melos/@spat - melo midi 09.mid",
+      "source_sha256": "368123ea618f91993b5959016cfb4c877f53eb101e639af2013ff130d2b0c812",
+      "pack": "spat-melos",
+      "pattern": "patterns/melody/spat-melo-midi-09-kontakt-7-1.json",
+      "kind": "chords",
+      "id": "drill.melody.spat-melo-midi-09-kontakt-7-1"
+    },
+    {
+      "source": "melodies/Melos/@spat - melo midi 10.mid",
+      "source_sha256": "3125d306d41c13f8fe0d6f0106a6eb1e332300c98d680c5917ff63a69d65e550",
+      "pack": "spat-melos",
+      "pattern": "patterns/melody/spat-melo-midi-10-xpand-2-1.json",
+      "kind": "chords",
+      "id": "drill.melody.spat-melo-midi-10-xpand-2-1"
+    },
+    {
+      "source": "melodies/Melos/@spat - melo midi 11.mid",
+      "source_sha256": "e607b617ea6f011618e8cb64fe0e1bc80a90009a654ef07273ece4e634cbd665",
+      "pack": "spat-melos",
+      "pattern": "patterns/melody/spat-melo-midi-11-xpand-2-1.json",
+      "kind": "chords",
+      "id": "drill.melody.spat-melo-midi-11-xpand-2-1"
+    },
+    {
+      "source": "melodies/Melos/@spat - melo midi 12.mid",
+      "source_sha256": "ff92eee5cce6ac6c49dd6bd061bbcdb9dc8f6aa08a999f157f85965f9a030ddb",
+      "pack": "spat-melos",
+      "pattern": "patterns/melody/spat-melo-midi-12-kontakt-7-2-1.json",
+      "kind": "chords",
+      "id": "drill.melody.spat-melo-midi-12-kontakt-7-2-1"
+    },
+    {
+      "source": "melodies/Melos/@spat - melo midi 13.mid",
+      "source_sha256": "7cb908e94086650650443df9b2349174f86c697af33b5d53d657782b680c907c",
+      "pack": "spat-melos",
+      "pattern": "patterns/melody/spat-melo-midi-13-xpand-2-1.json",
+      "kind": "chords",
+      "id": "drill.melody.spat-melo-midi-13-xpand-2-1"
+    },
+    {
+      "source": "melodies/Melos/@spat - melo midi 14.mid",
+      "source_sha256": "e0aef886fa620b41aefd88cc0173897ec63beda8cbec7f4bf2748214e9e69587",
+      "pack": "spat-melos",
+      "pattern": "patterns/melody/spat-melo-midi-14-kontakt-7-1.json",
+      "kind": "chords",
+      "id": "drill.melody.spat-melo-midi-14-kontakt-7-1"
+    },
+    {
+      "source": "melodies/Melos/@spat - melo midi 15.mid",
+      "source_sha256": "9c01024774705436c6110e70901bd975846589add350bc476ba0a419e39fc68f",
+      "pack": "spat-melos",
+      "pattern": "patterns/melody/spat-melo-midi-15-xpand-2-1.json",
+      "kind": "chords",
+      "id": "drill.melody.spat-melo-midi-15-xpand-2-1"
+    },
+    {
+      "source": "melodies/Melos/@spat - melo midi 16.mid",
+      "source_sha256": "4889824ba650b7157edee8000c4a1825dae2051ef36fc05ce56335e09fc58bae",
+      "pack": "spat-melos",
+      "pattern": "patterns/melody/spat-melo-midi-16-kontakt-7-1.json",
+      "kind": "chords",
+      "id": "drill.melody.spat-melo-midi-16-kontakt-7-1"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 01.mid",
+      "source_sha256": "94a312dd2cde72262b279c29b1bbafcbbe36b872fd52ea3e1a781bea63e82dae",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-cs-midi-01.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-cs-midi-01"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 02.mid",
+      "source_sha256": "91c4aae79697d09c03070ff1b6ec673f6f016fca15fd20927c2e50a759dc9a98",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-cs-midi-02.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-cs-midi-02"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 03.mid",
+      "source_sha256": "f473719dd3da82422f97a22950e5b906c2e38a6d7f57b2b08c52c6a9d040b7e0",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-cs-midi-03.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-cs-midi-03"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 04.mid",
+      "source_sha256": "23f3f2e9e1dd3168e6725ae564cf633d602aa8ebd773acbfd7cbd0b6cf05f823",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-cs-midi-04.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-cs-midi-04"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 05.mid",
+      "source_sha256": "6593ac682db727ba425490641078e55af1e3bed2836574dd51ee62b3ef632a62",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-cs-midi-05.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-cs-midi-05"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 06.mid",
+      "source_sha256": "decdedc7d38e78064331673d17a7bc54e93d6a55ff0538e91a8bbde923207d3a",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-cs-midi-06.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-cs-midi-06"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 07.mid",
+      "source_sha256": "433131bcd639ec4abffa0fba31d2e10ccb75dc5cda64a0930927a202829d8cda",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-cs-midi-07.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-cs-midi-07"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 08.mid",
+      "source_sha256": "4a05e48f0db110c778e282aba711710d453f2fa4608d0e81a02c62bcbddc75c8",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-cs-midi-08.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-cs-midi-08"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 09.mid",
+      "source_sha256": "d1e289b95e42fa74a7697ce7cda8e860b7def08050bbfef181696f371ce09dd8",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-cs-midi-09.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-cs-midi-09"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 10.mid",
+      "source_sha256": "b30abeb647170da6deb20afff54c67699cb0222c8065d5b31aac5ef567b9a390",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-cs-midi-10.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-cs-midi-10"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 11.mid",
+      "source_sha256": "b094164fe0472e66adf72134380173e7e30e90a1ee75715480be9118a6a5dc37",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-cs-midi-11.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-cs-midi-11"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 12.mid",
+      "source_sha256": "68e5eeaaa69447126513cbc2a114ef61385ad36a37f12a1302ce268cdf8496c3",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-cs-midi-12.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-cs-midi-12"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 13.mid",
+      "source_sha256": "626202f876d4924198e3ac372aec9f42012870344dbf2844aaa7fa0e3bce251e",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-cs-midi-13.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-cs-midi-13"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 14.mid",
+      "source_sha256": "2928b0bf506ae5426ed40b5f4e8869536a78907d86d1045459a47fc790350fa0",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-cs-midi-14.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-cs-midi-14"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 15.mid",
+      "source_sha256": "ce369aba992daa26f035868ca48ddececece51a69d082a36b5a56c1222ae3022",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-cs-midi-15.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-cs-midi-15"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 16.mid",
+      "source_sha256": "afa4c233f46f35e2abb6df735778b5b4f5ba1e90d73a775a5c2e0e480e2ea585",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-cs-midi-16.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-cs-midi-16"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 17.mid",
+      "source_sha256": "bdf261d1ef6bb34573671676f30790fa8fc39e74c073685695115cebe032df8a",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-cs-midi-17.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-cs-midi-17"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 18.mid",
+      "source_sha256": "be1962664c2a468722c3c4b177284b7611d959f0d9423e24b6db235d4249be12",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-cs-midi-18.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-cs-midi-18"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 19.mid",
+      "source_sha256": "4bf2d6d7219a49ff523bf50d83ebea928233aa02e145f66664c34d4f96f7ef2f",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-cs-midi-19.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-cs-midi-19"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 20.mid",
+      "source_sha256": "8b29a84c3fed47f69de2cdc20506779955ec39a7c60c738d5394e091c7442153",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-cs-midi-20.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-cs-midi-20"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 21.mid",
+      "source_sha256": "a00c0b27f83524c68837aad24d051d6170d878e652ac82d7c37c5521585faa1e",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-cs-midi-21.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-cs-midi-21"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 22.mid",
+      "source_sha256": "ca502b8589bef2626f45925af3a4ef56d551f3f34e3fd0e60d83da775a138a67",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-cs-midi-22.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-cs-midi-22"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 23.mid",
+      "source_sha256": "1ac58df18742058af32acbd4270fc649730807c66fc25f976029f46123ee1dbe",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-cs-midi-23.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-cs-midi-23"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 24.mid",
+      "source_sha256": "431f22254f56da981fd445600b757f4e017dd108092c36ee13f8afb42df8811a",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-cs-midi-24.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-cs-midi-24"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 25.mid",
+      "source_sha256": "3fe7e06bcf4c2aeba6e19cf08e10987ff2f657794d3b06acb6969f3312d57bd7",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-cs-midi-25.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-cs-midi-25"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 26.mid",
+      "source_sha256": "2947dad0d6e1e33a92f6b780165d3e5cf42d08e18e6e38887c213024831dc057",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-cs-midi-26.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-cs-midi-26"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 27.mid",
+      "source_sha256": "869f783dd24439feb36f6547337632da463edad50707961d067302acc7fcc449",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-cs-midi-27.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-cs-midi-27"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 28.mid",
+      "source_sha256": "626efbbbbe3bbb151d7aa7add13999ac0b68538380cd33ede1b6861c9c612928",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-cs-midi-28.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-cs-midi-28"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Hi Hats/@spat - cs midi 29.mid",
+      "source_sha256": "40637b342a134f60afd46bb61e23c563386ba44d1ed9ad6dad703859213a0ae4",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-cs-midi-29.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-cs-midi-29"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Kicks/@spat - kick midi 01.mid",
+      "source_sha256": "2c0a166e422a260e2ac25dfeae4e2758d016718e94ed39cddd218b7dc61aa2f9",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-kick-midi-01.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-kick-midi-01"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Kicks/@spat - kick midi 02.mid",
+      "source_sha256": "0a9eebde380f8fbfc0d9eac40bf4b6dd246f13fed60be7771f9d23f51523b996",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-kick-midi-02.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-kick-midi-02"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Kicks/@spat - kick midi 03.mid",
+      "source_sha256": "718d8485514402625240d3048c583714a7ba79132718192a70ee9526fc95469a",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-kick-midi-03.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-kick-midi-03"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Kicks/@spat - kick midi 04.mid",
+      "source_sha256": "3ee7f560a8cef3d0fd564502ba0479ac470a21942f191b2977023d0f07eec421",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-kick-midi-04.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-kick-midi-04"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Kicks/@spat - kick midi 05.mid",
+      "source_sha256": "bedb4713cbd7be4ce63f0a27d4d824d8d847cb76af97a93e05adcb06eec1c1d5",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-kick-midi-05.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-kick-midi-05"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Kicks/@spat - kick midi 06.mid",
+      "source_sha256": "046beef08ad46a269ea1747dc9ae1554fc532e6607a7314ba522bcc5115270e4",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-kick-midi-06.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-kick-midi-06"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Percs/@spat - perc midi 01.mid",
+      "source_sha256": "d954acc2fa344bb3c9c91f67f0a9c03e307e02038406c0020b97d69e10c32f32",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-perc-midi-01.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-perc-midi-01"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Percs/@spat - perc midi 02.mid",
+      "source_sha256": "f62401cfa21d158f0fdffa92ede5733455cbf7ebfa6c21bfede8da443a53e75e",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-perc-midi-02.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-perc-midi-02"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Percs/@spat - perc midi 03.mid",
+      "source_sha256": "9949ce8f655dfabbb42a9d53fdb9e16c0e2ff0604517cec60576241c1f80a10c",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-perc-midi-03.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-perc-midi-03"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Snares/@spat - snare 01.mid",
+      "source_sha256": "1a632ca2f8e7f7c292d0beff9729d5f244cc5971e7cf97d1b08cfb920e66faaf",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-snare-01.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-snare-01"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Snares/@spat - snare 02.mid",
+      "source_sha256": "cea317ac67ab9565fc4b02494f82dd898136d1a21e312a67dd8bc26610190bc2",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-snare-02.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-snare-02"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Snares/@spat - snare 03.mid",
+      "source_sha256": "1621743b8ba498b7f7104272bad5c68960ee9eb2735df8f193a60b5ec13b20d5",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-snare-03.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-snare-03"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Snares/@spat - snare 04.mid",
+      "source_sha256": "09e5438ac8370727eb7b65bb7aca16f3dbb1d7254ca378bb8166c2eda3ca5674",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-snare-04.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-snare-04"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Snares/@spat - snare 05.mid",
+      "source_sha256": "b6b43696c4c3de19c63cb4a0e6ea7a646231f781b3ac43e02d7872acfed5836e",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-snare-05.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-snare-05"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Snares/@spat - snare 06.mid",
+      "source_sha256": "aa1702e6bc8fd362f4b3a9ef64d213417cb01612045d9f63060fcb96640c8636",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-snare-06.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-snare-06"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Snares/@spat - snare 07.mid",
+      "source_sha256": "af1fb2ce246c9f79adbd3c9fcd3eed2730246a09db2765e414dfe94d84d811ca",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-snare-07.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-snare-07"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Snares/@spat - snare 08.mid",
+      "source_sha256": "fbcbaf7b4c6ca4e3f4dc657301db924ecae7d46f35a6bf7855bf316cca8147b1",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-snare-08.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-snare-08"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Snares/@spat - snare 09.mid",
+      "source_sha256": "af6779aad62cb36324f0a5d41cce5d0961c7c8a029a5a62870db8c34aea16c1e",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-snare-09.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-snare-09"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Snares/@spat - snare 10.mid",
+      "source_sha256": "e7c9478d7f72b70eb1f037529d6807466d31c78f44eef4a038e961c55c91a1fb",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-snare-10.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-snare-10"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Snares/@spat - snare 11.mid",
+      "source_sha256": "b0aee46a6f28012a0d3c0929fbc820b4a4f5e422c0473a3001ba9d3e3afe5ae8",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-snare-11.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-snare-11"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Snares/@spat - snare 12.mid",
+      "source_sha256": "025ca2b03369aedd89bda02970264b2ff292dd896fb7d69e536a89a8199debea",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-snare-12.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-snare-12"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Snares/@spat - snare 13.mid",
+      "source_sha256": "7e022bd086095461b01375b998b1b11c86d2f71a896d915e17a41c4ef4e3f311",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-snare-13.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-snare-13"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Snares/@spat - snare 14.mid",
+      "source_sha256": "14a7c8d940a6fa67f0bd9d46700fd41d5180a75609b6dfada0f85d0c0f0b8c9d",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-snare-14.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-snare-14"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Snares/@spat - snare 15.mid",
+      "source_sha256": "ce16ca912ef2c1f8dd76e0b125ca583959d519228eebb0ee4e368c8ef9661e2d",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-snare-15.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-snare-15"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Snares/@spat - snare 16.mid",
+      "source_sha256": "bae0ef813221a5a892d81f816536f151f344f58b35cdeee148d7d95e139f9ff5",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-snare-16.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-snare-16"
+    },
+    {
+      "source": "drums/@spat - PHYSIS - Drill Midi Kit 2023/Snares/@spat - snare 17.mid",
+      "source_sha256": "4a357b7aee926047bcb069554b463b8a142bb166a3a53a79f0b140277bed8616",
+      "pack": "spat-physis-drill-kit",
+      "pattern": "patterns/oneshot/spat-snare-17.json",
+      "kind": "oneshot",
+      "id": "drill.oneshot.spat-snare-17"
+    }
+  ]
+}

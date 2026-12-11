@@ -1,0 +1,208 @@
+{
+  "id": "drill.digit.counter_hat-02-142",
+  "name": "counter_hat - loop 02 at 142 BPM",
+  "kind": "drum_layer",
+  "pack": "digit-sounds-drill-drums",
+  "publisher": "Digit Sounds",
+  "pack_title": "Free Drill Drums MIDI Pack 01",
+  "source": "drums/Digit_Sounds_Free_Drill_Drums_MIDI_Pack_01/142BPM/loop_02/DS_DM_142_loop_02_counter_hi_hats.mid",
+  "source_sha256": "7ff03511fea6fb67d0f77ff743c6d95155777da8383ac55399757bd591bec07c",
+  "tempo_bpm": 142.0,
+  "basis": "sourced",
+  "sources": [
+    {
+      "cite": "Digit Sounds, \"Free Drill Drums MIDI Pack 01\", DS_DM_142_loop_02_counter_hi_hats.mid, read 12 December 2026",
+      "url": "https://digitalsounds.com/"
+    }
+  ],
+  "bars": 7,
+  "voice": "counter_hat",
+  "notes": [
+    {
+      "bar": 1,
+      "on": 1.5,
+      "duration": 0.083333,
+      "voice": "counter_hat",
+      "velocity": 127
+    },
+    {
+      "bar": 1,
+      "on": 1.583333,
+      "duration": 0.083333,
+      "voice": "counter_hat",
+      "velocity": 111
+    },
+    {
+      "bar": 1,
+      "on": 1.666667,
+      "duration": 0.083333,
+      "voice": "counter_hat",
+      "velocity": 93
+    },
+    {
+      "bar": 1,
+      "on": 1.75,
+      "duration": 0.083333,
+      "voice": "counter_hat",
+      "velocity": 76
+    },
+    {
+      "bar": 1,
+      "on": 1.833333,
+      "duration": 0.083333,
+      "voice": "counter_hat",
+      "velocity": 58
+    },
+    {
+      "bar": 1,
+      "on": 1.916667,
+      "duration": 0.083333,
+      "voice": "counter_hat",
+      "velocity": 40
+    },
+    {
+      "bar": 3,
+      "on": 1.5,
+      "duration": 0.083333,
+      "voice": "counter_hat",
+      "velocity": 28
+    },
+    {
+      "bar": 3,
+      "on": 1.583333,
+      "duration": 0.083333,
+      "voice": "counter_hat",
+      "velocity": 50
+    },
+    {
+      "bar": 3,
+      "on": 1.666667,
+      "duration": 0.083333,
+      "voice": "counter_hat",
+      "velocity": 68
+    },
+    {
+      "bar": 3,
+      "on": 1.75,
+      "duration": 0.083333,
+      "voice": "counter_hat",
+      "velocity": 88
+    },
+    {
+      "bar": 3,
+      "on": 1.833333,
+      "duration": 0.083333,
+      "voice": "counter_hat",
+      "velocity": 106
+    },
+    {
+      "bar": 3,
+      "on": 1.916667,
+      "duration": 0.083333,
+      "voice": "counter_hat",
+      "velocity": 127
+    },
+    {
+      "bar": 5,
+      "on": 1.5,
+      "duration": 0.083333,
+      "voice": "counter_hat",
+      "velocity": 127
+    },
+    {
+      "bar": 5,
+      "on": 1.583333,
+      "duration": 0.083333,
+      "voice": "counter_hat",
+      "velocity": 111
+    },
+    {
+      "bar": 5,
+      "on": 1.666667,
+      "duration": 0.083333,
+      "voice": "counter_hat",
+      "velocity": 93
+    },
+    {
+      "bar": 5,
+      "on": 1.75,
+      "duration": 0.083333,
+      "voice": "counter_hat",
+      "velocity": 76
+    },
+    {
+      "bar": 5,
+      "on": 1.833333,
+      "duration": 0.083333,
+      "voice": "counter_hat",
+      "velocity": 58
+    },
+    {
+      "bar": 5,
+      "on": 1.916667,
+      "duration": 0.083333,
+      "voice": "counter_hat",
+      "velocity": 40
+    },
+    {
+      "bar": 7,
+      "on": 1.5,
+      "duration": 0.083333,
+      "voice": "counter_hat",
+      "velocity": 28
+    },
+    {
+      "bar": 7,
+      "on": 1.583333,
+      "duration": 0.083333,
+      "voice": "counter_hat",
+      "velocity": 50
+    },
+    {
+      "bar": 7,
+      "on": 1.666667,
+      "duration": 0.083333,
+      "voice": "counter_hat",
+      "velocity": 68
+    },
+    {
+      "bar": 7,
+      "on": 1.75,
+      "duration": 0.083333,
+      "voice": "counter_hat",
+      "velocity": 88
+    },
+    {
+      "bar": 7,
+      "on": 1.833333,
+      "duration": 0.083333,
+      "voice": "counter_hat",
+      "velocity": 106
+    },
+    {
+      "bar": 7,
+      "on": 1.916667,
+      "duration": 0.083333,
+      "voice": "counter_hat",
+      "velocity": 127
+    }
+  ],
+  "grid": [
+    {
+      "counter_hat": "......xxx......."
+    },
+    {},
+    {
+      "counter_hat": "......xxx......."
+    },
+    {},
+    {
+      "counter_hat": "......xxx......."
+    },
+    {},
+    {
+      "counter_hat": "......xxx......."
+    }
+  ],
+  "style": "drill/classic"
+}

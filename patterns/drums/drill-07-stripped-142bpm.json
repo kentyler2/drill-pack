@@ -1,0 +1,81 @@
+{
+  "id": "drill.pattern.drill-07-stripped-142bpm",
+  "name": "07 Stripped",
+  "kind": "drums",
+  "pack": "sonic-secrets-drill-drum",
+  "publisher": "The Sonic Secrets",
+  "pack_title": "Drill Drum MIDI",
+  "source": "drums/The Sonic Secrets - Drill Drum MIDI/Drill_07_Stripped_142bpm.mid",
+  "source_sha256": "721b7d27f2e49a7bd39ef4e56577ae3b8e7c9805d63e43006813bdf62942e98f",
+  "tempo_bpm": 142.0,
+  "basis": "sourced",
+  "sources": [
+    {
+      "cite": "The Sonic Secrets, \"Drill Drum MIDI\", Drill_07_Stripped_142bpm.mid, read 12 December 2026",
+      "url": "https://thesonicsecrets.com/production/drum-pattern-midi-pack/"
+    }
+  ],
+  "bars": 2,
+  "notes": [
+    {
+      "bar": 1,
+      "on": 0.0,
+      "duration": 0.229167,
+      "voice": "kick",
+      "velocity": 100
+    },
+    {
+      "bar": 1,
+      "on": 1.75,
+      "duration": 0.229167,
+      "voice": "snare",
+      "velocity": 45
+    },
+    {
+      "bar": 1,
+      "on": 2.0,
+      "duration": 0.229167,
+      "voice": "snare",
+      "velocity": 100
+    },
+    {
+      "bar": 1,
+      "on": 2.5,
+      "duration": 0.229167,
+      "voice": "kick",
+      "velocity": 100
+    },
+    {
+      "bar": 2,
+      "on": 0.5,
+      "duration": 0.229167,
+      "voice": "kick",
+      "velocity": 100
+    },
+    {
+      "bar": 2,
+      "on": 3.0,
+      "duration": 0.229167,
+      "voice": "snare",
+      "velocity": 100
+    },
+    {
+      "bar": 2,
+      "on": 3.75,
+      "duration": 0.229167,
+      "voice": "snare",
+      "velocity": 45
+    }
+  ],
+  "grid": [
+    {
+      "kick": "x.........x.....",
+      "snare": ".......xx......."
+    },
+    {
+      "kick": "..x.............",
+      "snare": "............x..x"
+    }
+  ],
+  "style": "drill/classic"
+}

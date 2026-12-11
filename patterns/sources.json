@@ -1,0 +1,79 @@
+{
+  "sonic-secrets-drill-drum": {
+    "publisher": "The Sonic Secrets",
+    "title": "Drill Drum MIDI",
+    "url": "https://thesonicsecrets.com/production/drum-pattern-midi-pack/",
+    "terms": "Free for your own music, including beats you sell; the publisher asks that the files themselves are not resold or shared.",
+    "files_converted": 10
+  },
+  "sonic-secrets-drill-808": {
+    "publisher": "The Sonic Secrets",
+    "title": "Drill 808 (slides)",
+    "url": "https://thesonicsecrets.com/production/drum-pattern-midi-pack/",
+    "terms": "Free for your own music, including beats you sell; the publisher asks that the files themselves are not resold or shared.",
+    "files_converted": 8
+  },
+  "clark-audio-drill-808": {
+    "publisher": "Clark Audio",
+    "title": "Drill 808 MIDIs",
+    "url": "https://clarkaudio.com/",
+    "terms": "Free download; no licence text ships with the files.",
+    "files_converted": 14
+  },
+  "spat-808": {
+    "publisher": "@spat",
+    "title": "808 MIDI pack",
+    "url": "https://spat.audio/",
+    "terms": "Free download; no licence text ships with the files.",
+    "files_converted": 26
+  },
+  "clark-audio-drill-hihat": {
+    "publisher": "Clark Audio",
+    "title": "Drill HiHat MIDI",
+    "url": "https://clarkaudio.com/",
+    "terms": "Free download; no licence text ships with the files.",
+    "files_converted": 5
+  },
+  "digit-sounds-drill-drums": {
+    "publisher": "Digit Sounds",
+    "title": "Free Drill Drums MIDI Pack 01",
+    "url": "https://digitalsounds.com/",
+    "terms": "Free download; no licence text ships with the files.",
+    "files_converted": 27
+  },
+  "spat-physis-drill-kit": {
+    "publisher": "@spat",
+    "title": "PHYSIS Drill Midi Kit 2023",
+    "url": "https://spat.audio/",
+    "terms": "Free download; no licence text ships with the files.",
+    "files_converted": 55
+  },
+  "spat-magma-drill-kit": {
+    "publisher": "@spat",
+    "title": "MAGMA Vol. II - Free Drill Midi Kit",
+    "url": "https://spat.audio/",
+    "terms": "Free download; no licence text ships with the files.",
+    "files_converted": 24
+  },
+  "bvker-drill-essentials": {
+    "publisher": "BVKER",
+    "title": "Drill Essentials (Demo)",
+    "url": "https://bvker.com/",
+    "terms": "Demo pack; no licence text ships with the files.",
+    "files_converted": 9
+  },
+  "spat-drill-melodies": {
+    "publisher": "@spat",
+    "title": "Drill Melodies (MIDI)",
+    "url": "https://spat.audio/",
+    "terms": "Free download; no licence text ships with the files.",
+    "files_converted": 26
+  },
+  "spat-melos": {
+    "publisher": "@spat",
+    "title": "Melos - melo midi",
+    "url": "https://spat.audio/",
+    "terms": "Free download; no licence text ships with the files.",
+    "files_converted": 16
+  }
+}

@@ -1,0 +1,417 @@
+{
+  "id": "drill.melody.horus-c-minor-spat-srx-strings-vst3-64bit-1",
+  "name": "HORUS - C MINOR @SPAT - SRX STRINGS(VST3 64bit) 1",
+  "kind": "chords",
+  "pack": "spat-magma-drill-kit",
+  "publisher": "@spat",
+  "pack_title": "MAGMA Vol. II - Free Drill Midi Kit",
+  "source": "melodies/@spat - MAGMA Vol. II - Free Drill Midi Kit/HORUS - C MINOR @SPAT.mid",
+  "source_sha256": "242311577b2682482fa40bf3b99da6c00909be82a856a145a929af932170bcc5",
+  "tempo_bpm": 143.0,
+  "basis": "sourced",
+  "sources": [
+    {
+      "cite": "@spat, \"MAGMA Vol. II - Free Drill Midi Kit\", HORUS - C MINOR @SPAT.mid, read 12 December 2026",
+      "url": "https://spat.audio/"
+    }
+  ],
+  "bars": 8,
+  "root_pc": 0,
+  "root_name": "C",
+  "quality": "minor",
+  "root_inferred": false,
+  "instrument": "SRX STRINGS(VST3 64bit) 1",
+  "voices": 3,
+  "notes": [
+    {
+      "bar": 1,
+      "on": 0.0,
+      "duration": 3.0,
+      "semitones": 2,
+      "octave": 2,
+      "degree": "2",
+      "velocity": 81
+    },
+    {
+      "bar": 1,
+      "on": 0.0,
+      "duration": 4.0,
+      "semitones": 7,
+      "octave": 1,
+      "degree": "b6",
+      "velocity": 64
+    },
+    {
+      "bar": 1,
+      "on": 0.0,
+      "duration": 7.25,
+      "semitones": 0,
+      "octave": 1,
+      "degree": "1",
+      "velocity": 53
+    },
+    {
+      "bar": 1,
+      "on": 3.0,
+      "duration": 5.0,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 70
+    },
+    {
+      "bar": 2,
+      "on": 0.0,
+      "duration": 4.0,
+      "semitones": 3,
+      "octave": 2,
+      "degree": "b3",
+      "velocity": 81
+    },
+    {
+      "bar": 2,
+      "on": 3.0,
+      "duration": 1.0,
+      "semitones": 2,
+      "octave": 2,
+      "degree": "2",
+      "velocity": 95
+    },
+    {
+      "bar": 3,
+      "on": 0.0,
+      "duration": 3.0,
+      "semitones": 7,
+      "octave": 1,
+      "degree": "b6",
+      "velocity": 76
+    },
+    {
+      "bar": 3,
+      "on": 0.0,
+      "duration": 4.25,
+      "semitones": 2,
+      "octave": 2,
+      "degree": "2",
+      "velocity": 89
+    },
+    {
+      "bar": 3,
+      "on": 0.0,
+      "duration": 7.0,
+      "semitones": 0,
+      "octave": 1,
+      "degree": "1",
+      "velocity": 83
+    },
+    {
+      "bar": 3,
+      "on": 3.0,
+      "duration": 5.0,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 73
+    },
+    {
+      "bar": 4,
+      "on": 0.0,
+      "duration": 4.0,
+      "semitones": 5,
+      "octave": 2,
+      "degree": "4",
+      "velocity": 84
+    },
+    {
+      "bar": 4,
+      "on": 3.0,
+      "duration": 1.0,
+      "semitones": 7,
+      "octave": 2,
+      "degree": "b6",
+      "velocity": 82
+    },
+    {
+      "bar": 5,
+      "on": 0.0,
+      "duration": 3.0,
+      "semitones": 7,
+      "octave": 1,
+      "degree": "b6",
+      "velocity": 38
+    },
+    {
+      "bar": 5,
+      "on": 0.0,
+      "duration": 4.25,
+      "semitones": 2,
+      "octave": 2,
+      "degree": "2",
+      "velocity": 87
+    },
+    {
+      "bar": 5,
+      "on": 0.0,
+      "duration": 7.25,
+      "semitones": 0,
+      "octave": 1,
+      "degree": "1",
+      "velocity": 73
+    },
+    {
+      "bar": 5,
+      "on": 3.0,
+      "duration": 5.0,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 80
+    },
+    {
+      "bar": 6,
+      "on": 0.0,
+      "duration": 4.0,
+      "semitones": 3,
+      "octave": 2,
+      "degree": "b3",
+      "velocity": 90
+    },
+    {
+      "bar": 6,
+      "on": 3.0,
+      "duration": 1.0,
+      "semitones": 2,
+      "octave": 2,
+      "degree": "2",
+      "velocity": 84
+    },
+    {
+      "bar": 7,
+      "on": 0.0,
+      "duration": 3.25,
+      "semitones": 8,
+      "octave": 1,
+      "degree": "6",
+      "velocity": 74
+    },
+    {
+      "bar": 7,
+      "on": 0.0,
+      "duration": 4.0,
+      "semitones": 8,
+      "octave": 0,
+      "degree": "6",
+      "velocity": 88
+    },
+    {
+      "bar": 7,
+      "on": 0.0,
+      "duration": 4.0,
+      "semitones": 2,
+      "octave": 2,
+      "degree": "2",
+      "velocity": 77
+    },
+    {
+      "bar": 7,
+      "on": 3.0,
+      "duration": 3.0,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 68
+    },
+    {
+      "bar": 8,
+      "on": 0.0,
+      "duration": 3.0,
+      "semitones": 7,
+      "octave": 1,
+      "degree": "b6",
+      "velocity": 74
+    },
+    {
+      "bar": 8,
+      "on": 0.0,
+      "duration": 4.0,
+      "semitones": 7,
+      "octave": 0,
+      "degree": "b6",
+      "velocity": 82
+    },
+    {
+      "bar": 8,
+      "on": 2.0,
+      "duration": 2.0,
+      "semitones": 2,
+      "octave": 2,
+      "degree": "2",
+      "velocity": 84
+    },
+    {
+      "bar": 8,
+      "on": 3.0,
+      "duration": 1.0,
+      "semitones": 3,
+      "octave": 2,
+      "degree": "b3",
+      "velocity": 83
+    }
+  ],
+  "top_line": [
+    {
+      "bar": 1,
+      "on": 0.0,
+      "duration": 3.0,
+      "semitones": 2,
+      "octave": 2,
+      "degree": "2",
+      "velocity": 81
+    },
+    {
+      "bar": 1,
+      "on": 3.0,
+      "duration": 5.0,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 70
+    },
+    {
+      "bar": 2,
+      "on": 0.0,
+      "duration": 4.0,
+      "semitones": 3,
+      "octave": 2,
+      "degree": "b3",
+      "velocity": 81
+    },
+    {
+      "bar": 2,
+      "on": 3.0,
+      "duration": 1.0,
+      "semitones": 2,
+      "octave": 2,
+      "degree": "2",
+      "velocity": 95
+    },
+    {
+      "bar": 3,
+      "on": 0.0,
+      "duration": 4.25,
+      "semitones": 2,
+      "octave": 2,
+      "degree": "2",
+      "velocity": 89
+    },
+    {
+      "bar": 3,
+      "on": 3.0,
+      "duration": 5.0,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 73
+    },
+    {
+      "bar": 4,
+      "on": 0.0,
+      "duration": 4.0,
+      "semitones": 5,
+      "octave": 2,
+      "degree": "4",
+      "velocity": 84
+    },
+    {
+      "bar": 4,
+      "on": 3.0,
+      "duration": 1.0,
+      "semitones": 7,
+      "octave": 2,
+      "degree": "b6",
+      "velocity": 82
+    },
+    {
+      "bar": 5,
+      "on": 0.0,
+      "duration": 4.25,
+      "semitones": 2,
+      "octave": 2,
+      "degree": "2",
+      "velocity": 87
+    },
+    {
+      "bar": 5,
+      "on": 3.0,
+      "duration": 5.0,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 80
+    },
+    {
+      "bar": 6,
+      "on": 0.0,
+      "duration": 4.0,
+      "semitones": 3,
+      "octave": 2,
+      "degree": "b3",
+      "velocity": 90
+    },
+    {
+      "bar": 6,
+      "on": 3.0,
+      "duration": 1.0,
+      "semitones": 2,
+      "octave": 2,
+      "degree": "2",
+      "velocity": 84
+    },
+    {
+      "bar": 7,
+      "on": 0.0,
+      "duration": 4.0,
+      "semitones": 2,
+      "octave": 2,
+      "degree": "2",
+      "velocity": 77
+    },
+    {
+      "bar": 7,
+      "on": 3.0,
+      "duration": 3.0,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 68
+    },
+    {
+      "bar": 8,
+      "on": 0.0,
+      "duration": 3.0,
+      "semitones": 7,
+      "octave": 1,
+      "degree": "b6",
+      "velocity": 74
+    },
+    {
+      "bar": 8,
+      "on": 2.0,
+      "duration": 2.0,
+      "semitones": 2,
+      "octave": 2,
+      "degree": "2",
+      "velocity": 84
+    },
+    {
+      "bar": 8,
+      "on": 3.0,
+      "duration": 1.0,
+      "semitones": 3,
+      "octave": 2,
+      "degree": "b3",
+      "velocity": 83
+    }
+  ],
+  "style": "drill/classic"
+}

@@ -1,0 +1,161 @@
+{
+  "id": "drill.digit.clap-02-142",
+  "name": "clap - loop 02 at 142 BPM",
+  "kind": "drum_layer",
+  "pack": "digit-sounds-drill-drums",
+  "publisher": "Digit Sounds",
+  "pack_title": "Free Drill Drums MIDI Pack 01",
+  "source": "drums/Digit_Sounds_Free_Drill_Drums_MIDI_Pack_01/142BPM/loop_02/DS_DM_142_loop_02_clap.mid",
+  "source_sha256": "7dee42410983086bf615341ee839e868774ef765f2dd82bbfcde8d87e83deb98",
+  "tempo_bpm": 142.0,
+  "basis": "sourced",
+  "sources": [
+    {
+      "cite": "Digit Sounds, \"Free Drill Drums MIDI Pack 01\", DS_DM_142_loop_02_clap.mid, read 12 December 2026",
+      "url": "https://digitalsounds.com/"
+    }
+  ],
+  "bars": 8,
+  "voice": "clap",
+  "notes": [
+    {
+      "bar": 1,
+      "on": 0.75,
+      "duration": 0.177083,
+      "voice": "clap",
+      "velocity": 127
+    },
+    {
+      "bar": 1,
+      "on": 1.5,
+      "duration": 0.177083,
+      "voice": "clap",
+      "velocity": 127
+    },
+    {
+      "bar": 2,
+      "on": 0.75,
+      "duration": 0.177083,
+      "voice": "clap",
+      "velocity": 127
+    },
+    {
+      "bar": 2,
+      "on": 1.5,
+      "duration": 0.166667,
+      "voice": "clap",
+      "velocity": 127
+    },
+    {
+      "bar": 3,
+      "on": 0.75,
+      "duration": 0.1875,
+      "voice": "clap",
+      "velocity": 127
+    },
+    {
+      "bar": 3,
+      "on": 1.5,
+      "duration": 0.177083,
+      "voice": "clap",
+      "velocity": 127
+    },
+    {
+      "bar": 4,
+      "on": 0.75,
+      "duration": 0.1875,
+      "voice": "clap",
+      "velocity": 127
+    },
+    {
+      "bar": 4,
+      "on": 1.5,
+      "duration": 0.197917,
+      "voice": "clap",
+      "velocity": 127
+    },
+    {
+      "bar": 5,
+      "on": 0.75,
+      "duration": 0.197917,
+      "voice": "clap",
+      "velocity": 127
+    },
+    {
+      "bar": 5,
+      "on": 1.5,
+      "duration": 0.166667,
+      "voice": "clap",
+      "velocity": 127
+    },
+    {
+      "bar": 6,
+      "on": 0.75,
+      "duration": 0.208333,
+      "voice": "clap",
+      "velocity": 127
+    },
+    {
+      "bar": 6,
+      "on": 1.5,
+      "duration": 0.197917,
+      "voice": "clap",
+      "velocity": 127
+    },
+    {
+      "bar": 7,
+      "on": 0.75,
+      "duration": 0.21875,
+      "voice": "clap",
+      "velocity": 127
+    },
+    {
+      "bar": 7,
+      "on": 1.5,
+      "duration": 0.177083,
+      "voice": "clap",
+      "velocity": 127
+    },
+    {
+      "bar": 8,
+      "on": 0.75,
+      "duration": 0.208333,
+      "voice": "clap",
+      "velocity": 127
+    },
+    {
+      "bar": 8,
+      "on": 1.5,
+      "duration": 0.177083,
+      "voice": "clap",
+      "velocity": 127
+    }
+  ],
+  "grid": [
+    {
+      "clap": "...x..x........."
+    },
+    {
+      "clap": "...x..x........."
+    },
+    {
+      "clap": "...x..x........."
+    },
+    {
+      "clap": "...x..x........."
+    },
+    {
+      "clap": "...x..x........."
+    },
+    {
+      "clap": "...x..x........."
+    },
+    {
+      "clap": "...x..x........."
+    },
+    {
+      "clap": "...x..x........."
+    }
+  ],
+  "style": "drill/classic"
+}

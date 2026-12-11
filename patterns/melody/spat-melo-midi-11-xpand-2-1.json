@@ -1,0 +1,651 @@
+{
+  "id": "drill.melody.spat-melo-midi-11-xpand-2-1",
+  "name": "@spat - melo midi 11 - Xpand!2 1",
+  "kind": "chords",
+  "pack": "spat-melos",
+  "publisher": "@spat",
+  "pack_title": "Melos - melo midi",
+  "source": "melodies/Melos/@spat - melo midi 11.mid",
+  "source_sha256": "e607b617ea6f011618e8cb64fe0e1bc80a90009a654ef07273ece4e634cbd665",
+  "tempo_bpm": 130.0,
+  "basis": "sourced",
+  "sources": [
+    {
+      "cite": "@spat, \"Melos - melo midi\", @spat - melo midi 11.mid, read 12 December 2026",
+      "url": "https://spat.audio/"
+    }
+  ],
+  "bars": 16,
+  "root_pc": 7,
+  "root_name": "G",
+  "quality": "minor",
+  "root_inferred": true,
+  "instrument": "Xpand!2 1",
+  "voices": 2,
+  "notes": [
+    {
+      "bar": 1,
+      "on": 0.0,
+      "duration": 1.5,
+      "semitones": 5,
+      "octave": 1,
+      "degree": "4",
+      "velocity": 90
+    },
+    {
+      "bar": 1,
+      "on": 1.166667,
+      "duration": 4.666667,
+      "semitones": 5,
+      "octave": 0,
+      "degree": "4",
+      "velocity": 45
+    },
+    {
+      "bar": 1,
+      "on": 1.666667,
+      "duration": 5.833333,
+      "semitones": 5,
+      "octave": 1,
+      "degree": "4",
+      "velocity": 82
+    },
+    {
+      "bar": 1,
+      "on": 2.666667,
+      "duration": 9.0,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 88
+    },
+    {
+      "bar": 1,
+      "on": 3.666667,
+      "duration": 9.833333,
+      "semitones": 8,
+      "octave": 2,
+      "degree": "6",
+      "velocity": 96
+    },
+    {
+      "bar": 2,
+      "on": 3.666667,
+      "duration": 7.0,
+      "semitones": 7,
+      "octave": 2,
+      "degree": "b6",
+      "velocity": 90
+    },
+    {
+      "bar": 3,
+      "on": 3.666667,
+      "duration": 3.166667,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 87
+    },
+    {
+      "bar": 4,
+      "on": 1.5,
+      "duration": 3.333333,
+      "semitones": 1,
+      "octave": 2,
+      "degree": "b2",
+      "velocity": 114
+    },
+    {
+      "bar": 4,
+      "on": 3.5,
+      "duration": 4.166667,
+      "semitones": 5,
+      "octave": 0,
+      "degree": "4",
+      "velocity": 87
+    },
+    {
+      "bar": 5,
+      "on": 0.833333,
+      "duration": 7.0,
+      "semitones": 5,
+      "octave": 1,
+      "degree": "4",
+      "velocity": 93
+    },
+    {
+      "bar": 5,
+      "on": 1.833333,
+      "duration": 9.666667,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 99
+    },
+    {
+      "bar": 5,
+      "on": 3.666667,
+      "duration": 11.5,
+      "semitones": 8,
+      "octave": 2,
+      "degree": "6",
+      "velocity": 127
+    },
+    {
+      "bar": 6,
+      "on": 3.833333,
+      "duration": 7.333333,
+      "semitones": 7,
+      "octave": 2,
+      "degree": "b6",
+      "velocity": 82
+    },
+    {
+      "bar": 7,
+      "on": 3.5,
+      "duration": 3.666667,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 86
+    },
+    {
+      "bar": 8,
+      "on": 3.5,
+      "duration": 0.25,
+      "semitones": 5,
+      "octave": 1,
+      "degree": "4",
+      "velocity": 87
+    },
+    {
+      "bar": 8,
+      "on": 3.666667,
+      "duration": 2.666667,
+      "semitones": 0,
+      "octave": 1,
+      "degree": "1",
+      "velocity": 88
+    },
+    {
+      "bar": 8,
+      "on": 3.666667,
+      "duration": 3.0,
+      "semitones": 5,
+      "octave": 0,
+      "degree": "4",
+      "velocity": 46
+    },
+    {
+      "bar": 9,
+      "on": 0.666667,
+      "duration": 7.166667,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 90
+    },
+    {
+      "bar": 9,
+      "on": 1.666667,
+      "duration": 7.333333,
+      "semitones": 5,
+      "octave": 2,
+      "degree": "4",
+      "velocity": 99
+    },
+    {
+      "bar": 9,
+      "on": 2.666667,
+      "duration": 6.833333,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 96
+    },
+    {
+      "bar": 9,
+      "on": 3.666667,
+      "duration": 6.333333,
+      "semitones": 8,
+      "octave": 2,
+      "degree": "6",
+      "velocity": 125
+    },
+    {
+      "bar": 10,
+      "on": 3.666667,
+      "duration": 3.0,
+      "semitones": 7,
+      "octave": 2,
+      "degree": "b6",
+      "velocity": 94
+    },
+    {
+      "bar": 11,
+      "on": 1.666667,
+      "duration": 2.0,
+      "semitones": 5,
+      "octave": 1,
+      "degree": "4",
+      "velocity": 102
+    },
+    {
+      "bar": 11,
+      "on": 2.666667,
+      "duration": 1.166667,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 97
+    },
+    {
+      "bar": 11,
+      "on": 3.666667,
+      "duration": 2.166667,
+      "semitones": 1,
+      "octave": 2,
+      "degree": "b2",
+      "velocity": 127
+    },
+    {
+      "bar": 12,
+      "on": 0.833333,
+      "duration": 2.0,
+      "semitones": 5,
+      "octave": 2,
+      "degree": "4",
+      "velocity": 105
+    },
+    {
+      "bar": 12,
+      "on": 1.833333,
+      "duration": 1.166667,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 89
+    },
+    {
+      "bar": 12,
+      "on": 2.666667,
+      "duration": 1.072917,
+      "semitones": 8,
+      "octave": 2,
+      "degree": "6",
+      "velocity": 100
+    },
+    {
+      "bar": 12,
+      "on": 3.666667,
+      "duration": 1.833333,
+      "semitones": 7,
+      "octave": 2,
+      "degree": "b6",
+      "velocity": 86
+    },
+    {
+      "bar": 12,
+      "on": 3.666667,
+      "duration": 3.5,
+      "semitones": 5,
+      "octave": 0,
+      "degree": "4",
+      "velocity": 85
+    },
+    {
+      "bar": 13,
+      "on": 0.833333,
+      "duration": 7.0,
+      "semitones": 0,
+      "octave": 1,
+      "degree": "1",
+      "velocity": 70
+    },
+    {
+      "bar": 13,
+      "on": 1.666667,
+      "duration": 6.166667,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 96
+    },
+    {
+      "bar": 13,
+      "on": 2.666667,
+      "duration": 5.833333,
+      "semitones": 5,
+      "octave": 1,
+      "degree": "4",
+      "velocity": 94
+    },
+    {
+      "bar": 13,
+      "on": 3.666667,
+      "duration": 6.0,
+      "semitones": 8,
+      "octave": 2,
+      "degree": "6",
+      "velocity": 127
+    },
+    {
+      "bar": 14,
+      "on": 3.666667,
+      "duration": 3.166667,
+      "semitones": 7,
+      "octave": 2,
+      "degree": "b6",
+      "velocity": 123
+    },
+    {
+      "bar": 15,
+      "on": 1.666667,
+      "duration": 2.166667,
+      "semitones": 1,
+      "octave": 2,
+      "degree": "b2",
+      "velocity": 116
+    },
+    {
+      "bar": 15,
+      "on": 2.833333,
+      "duration": 2.833333,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 84
+    },
+    {
+      "bar": 15,
+      "on": 3.666667,
+      "duration": 2.0,
+      "semitones": 5,
+      "octave": 2,
+      "degree": "4",
+      "velocity": 87
+    },
+    {
+      "bar": 16,
+      "on": 0.666667,
+      "duration": 1.166667,
+      "semitones": 8,
+      "octave": 1,
+      "degree": "6",
+      "velocity": 90
+    },
+    {
+      "bar": 16,
+      "on": 1.666667,
+      "duration": 1.666667,
+      "semitones": 7,
+      "octave": 1,
+      "degree": "b6",
+      "velocity": 90
+    },
+    {
+      "bar": 16,
+      "on": 2.666667,
+      "duration": 1.0,
+      "semitones": 7,
+      "octave": 2,
+      "degree": "b6",
+      "velocity": 102
+    }
+  ],
+  "top_line": [
+    {
+      "bar": 1,
+      "on": 2.666667,
+      "duration": 9.0,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 88
+    },
+    {
+      "bar": 1,
+      "on": 3.666667,
+      "duration": 9.833333,
+      "semitones": 8,
+      "octave": 2,
+      "degree": "6",
+      "velocity": 96
+    },
+    {
+      "bar": 2,
+      "on": 3.666667,
+      "duration": 7.0,
+      "semitones": 7,
+      "octave": 2,
+      "degree": "b6",
+      "velocity": 90
+    },
+    {
+      "bar": 3,
+      "on": 3.666667,
+      "duration": 3.166667,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 87
+    },
+    {
+      "bar": 4,
+      "on": 1.5,
+      "duration": 3.333333,
+      "semitones": 1,
+      "octave": 2,
+      "degree": "b2",
+      "velocity": 114
+    },
+    {
+      "bar": 5,
+      "on": 1.833333,
+      "duration": 9.666667,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 99
+    },
+    {
+      "bar": 5,
+      "on": 3.666667,
+      "duration": 11.5,
+      "semitones": 8,
+      "octave": 2,
+      "degree": "6",
+      "velocity": 127
+    },
+    {
+      "bar": 6,
+      "on": 3.833333,
+      "duration": 7.333333,
+      "semitones": 7,
+      "octave": 2,
+      "degree": "b6",
+      "velocity": 82
+    },
+    {
+      "bar": 7,
+      "on": 3.5,
+      "duration": 3.666667,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 86
+    },
+    {
+      "bar": 9,
+      "on": 0.666667,
+      "duration": 7.166667,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 90
+    },
+    {
+      "bar": 9,
+      "on": 1.666667,
+      "duration": 7.333333,
+      "semitones": 5,
+      "octave": 2,
+      "degree": "4",
+      "velocity": 99
+    },
+    {
+      "bar": 9,
+      "on": 2.666667,
+      "duration": 6.833333,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 96
+    },
+    {
+      "bar": 9,
+      "on": 3.666667,
+      "duration": 6.333333,
+      "semitones": 8,
+      "octave": 2,
+      "degree": "6",
+      "velocity": 125
+    },
+    {
+      "bar": 10,
+      "on": 3.666667,
+      "duration": 3.0,
+      "semitones": 7,
+      "octave": 2,
+      "degree": "b6",
+      "velocity": 94
+    },
+    {
+      "bar": 11,
+      "on": 2.666667,
+      "duration": 1.166667,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 97
+    },
+    {
+      "bar": 11,
+      "on": 3.666667,
+      "duration": 2.166667,
+      "semitones": 1,
+      "octave": 2,
+      "degree": "b2",
+      "velocity": 127
+    },
+    {
+      "bar": 12,
+      "on": 0.833333,
+      "duration": 2.0,
+      "semitones": 5,
+      "octave": 2,
+      "degree": "4",
+      "velocity": 105
+    },
+    {
+      "bar": 12,
+      "on": 1.833333,
+      "duration": 1.166667,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 89
+    },
+    {
+      "bar": 12,
+      "on": 2.666667,
+      "duration": 1.072917,
+      "semitones": 8,
+      "octave": 2,
+      "degree": "6",
+      "velocity": 100
+    },
+    {
+      "bar": 12,
+      "on": 3.666667,
+      "duration": 1.833333,
+      "semitones": 7,
+      "octave": 2,
+      "degree": "b6",
+      "velocity": 86
+    },
+    {
+      "bar": 13,
+      "on": 1.666667,
+      "duration": 6.166667,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 96
+    },
+    {
+      "bar": 13,
+      "on": 3.666667,
+      "duration": 6.0,
+      "semitones": 8,
+      "octave": 2,
+      "degree": "6",
+      "velocity": 127
+    },
+    {
+      "bar": 14,
+      "on": 3.666667,
+      "duration": 3.166667,
+      "semitones": 7,
+      "octave": 2,
+      "degree": "b6",
+      "velocity": 123
+    },
+    {
+      "bar": 15,
+      "on": 1.666667,
+      "duration": 2.166667,
+      "semitones": 1,
+      "octave": 2,
+      "degree": "b2",
+      "velocity": 116
+    },
+    {
+      "bar": 15,
+      "on": 2.833333,
+      "duration": 2.833333,
+      "semitones": 0,
+      "octave": 2,
+      "degree": "1",
+      "velocity": 84
+    },
+    {
+      "bar": 15,
+      "on": 3.666667,
+      "duration": 2.0,
+      "semitones": 5,
+      "octave": 2,
+      "degree": "4",
+      "velocity": 87
+    },
+    {
+      "bar": 16,
+      "on": 0.666667,
+      "duration": 1.166667,
+      "semitones": 8,
+      "octave": 1,
+      "degree": "6",
+      "velocity": 90
+    },
+    {
+      "bar": 16,
+      "on": 2.666667,
+      "duration": 1.0,
+      "semitones": 7,
+      "octave": 2,
+      "degree": "b6",
+      "velocity": 102
+    }
+  ],
+  "style": "drill/classic"
+}

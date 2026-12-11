@@ -1,0 +1,154 @@
+{
+  "id": "drill.digit.kick-02-142",
+  "name": "kick - loop 02 at 142 BPM",
+  "kind": "drum_layer",
+  "pack": "digit-sounds-drill-drums",
+  "publisher": "Digit Sounds",
+  "pack_title": "Free Drill Drums MIDI Pack 01",
+  "source": "drums/Digit_Sounds_Free_Drill_Drums_MIDI_Pack_01/142BPM/loop_02/DS_DM_142_loop_02_kick.mid",
+  "source_sha256": "778d71400b71d29e928885f7f2c9fac3acab2bc8dfff88e3dbdcab51906a631d",
+  "tempo_bpm": 142.0,
+  "basis": "sourced",
+  "sources": [
+    {
+      "cite": "Digit Sounds, \"Free Drill Drums MIDI Pack 01\", DS_DM_142_loop_02_kick.mid, read 12 December 2026",
+      "url": "https://digitalsounds.com/"
+    }
+  ],
+  "bars": 8,
+  "voice": "kick",
+  "notes": [
+    {
+      "bar": 1,
+      "on": 0.0,
+      "duration": 0.635417,
+      "voice": "kick",
+      "velocity": 127
+    },
+    {
+      "bar": 2,
+      "on": 1.0,
+      "duration": 0.833333,
+      "voice": "kick",
+      "velocity": 127
+    },
+    {
+      "bar": 2,
+      "on": 2.0,
+      "duration": 0.8125,
+      "voice": "kick",
+      "velocity": 127
+    },
+    {
+      "bar": 2,
+      "on": 3.0,
+      "duration": 0.78125,
+      "voice": "kick",
+      "velocity": 127
+    },
+    {
+      "bar": 3,
+      "on": 0.0,
+      "duration": 0.625,
+      "voice": "kick",
+      "velocity": 127
+    },
+    {
+      "bar": 4,
+      "on": 1.0,
+      "duration": 0.791667,
+      "voice": "kick",
+      "velocity": 127
+    },
+    {
+      "bar": 4,
+      "on": 2.5,
+      "duration": 0.802083,
+      "voice": "kick",
+      "velocity": 127
+    },
+    {
+      "bar": 4,
+      "on": 3.0,
+      "duration": 0.770833,
+      "voice": "kick",
+      "velocity": 127
+    },
+    {
+      "bar": 5,
+      "on": 0.0,
+      "duration": 0.791667,
+      "voice": "kick",
+      "velocity": 127
+    },
+    {
+      "bar": 6,
+      "on": 1.0,
+      "duration": 0.854167,
+      "voice": "kick",
+      "velocity": 127
+    },
+    {
+      "bar": 6,
+      "on": 2.0,
+      "duration": 0.84375,
+      "voice": "kick",
+      "velocity": 127
+    },
+    {
+      "bar": 6,
+      "on": 3.0,
+      "duration": 0.791667,
+      "voice": "kick",
+      "velocity": 127
+    },
+    {
+      "bar": 7,
+      "on": 0.0,
+      "duration": 0.802083,
+      "voice": "kick",
+      "velocity": 127
+    },
+    {
+      "bar": 8,
+      "on": 1.0,
+      "duration": 0.791667,
+      "voice": "kick",
+      "velocity": 127
+    },
+    {
+      "bar": 8,
+      "on": 2.5,
+      "duration": 0.84375,
+      "voice": "kick",
+      "velocity": 127
+    }
+  ],
+  "grid": [
+    {
+      "kick": "x..............."
+    },
+    {
+      "kick": "....x...x...x..."
+    },
+    {
+      "kick": "x..............."
+    },
+    {
+      "kick": "....x.....x.x..."
+    },
+    {
+      "kick": "x..............."
+    },
+    {
+      "kick": "....x...x...x..."
+    },
+    {
+      "kick": "x..............."
+    },
+    {
+      "kick": "....x.....x....."
+    }
+  ],
+  "style": "drill/classic"
+}

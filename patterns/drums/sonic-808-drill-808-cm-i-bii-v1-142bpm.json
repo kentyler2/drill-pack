@@ -1,0 +1,385 @@
+{
+  "id": "drill.pattern.sonic-808-drill-808-cm-i-bii-v1-142bpm",
+  "name": "Drill_808_Cm_i-bII_v1_142bpm - drums",
+  "kind": "drums",
+  "pack": "sonic-secrets-drill-808",
+  "publisher": "The Sonic Secrets",
+  "pack_title": "Drill 808 (slides)",
+  "source": "808 + drums/Drill_808_Cm_i-bII_v1_142bpm.mid",
+  "source_sha256": "7d992f2bbc32bd94eca8d1c59d78362badda6d7a1892e8231fc2c5f5222812c9",
+  "tempo_bpm": 142.0,
+  "basis": "sourced",
+  "sources": [
+    {
+      "cite": "The Sonic Secrets, \"Drill 808 (slides)\", Drill_808_Cm_i-bII_v1_142bpm.mid, read 12 December 2026",
+      "url": "https://thesonicsecrets.com/production/drum-pattern-midi-pack/"
+    }
+  ],
+  "bars": 4,
+  "notes": [
+    {
+      "bar": 1,
+      "on": 0.0,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 1,
+      "on": 0.0,
+      "duration": 0.229167,
+      "voice": "kick",
+      "velocity": 100
+    },
+    {
+      "bar": 1,
+      "on": 0.75,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 1,
+      "on": 1.5,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 1,
+      "on": 1.75,
+      "duration": 0.229167,
+      "voice": "snare",
+      "velocity": 45
+    },
+    {
+      "bar": 1,
+      "on": 2.0,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 1,
+      "on": 2.0,
+      "duration": 0.229167,
+      "voice": "snare",
+      "velocity": 100
+    },
+    {
+      "bar": 1,
+      "on": 2.5,
+      "duration": 0.229167,
+      "voice": "kick",
+      "velocity": 100
+    },
+    {
+      "bar": 1,
+      "on": 2.75,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 1,
+      "on": 3.25,
+      "duration": 0.229167,
+      "voice": "rim",
+      "velocity": 100
+    },
+    {
+      "bar": 1,
+      "on": 3.5,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 2,
+      "on": 0.0,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 2,
+      "on": 0.5,
+      "duration": 0.229167,
+      "voice": "kick",
+      "velocity": 100
+    },
+    {
+      "bar": 2,
+      "on": 0.75,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 2,
+      "on": 1.5,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 2,
+      "on": 1.5,
+      "duration": 0.229167,
+      "voice": "rim",
+      "velocity": 100
+    },
+    {
+      "bar": 2,
+      "on": 2.0,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 2,
+      "on": 2.75,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 2,
+      "on": 3.0,
+      "duration": 0.229167,
+      "voice": "snare",
+      "velocity": 100
+    },
+    {
+      "bar": 2,
+      "on": 3.25,
+      "duration": 0.0625,
+      "voice": "closed_hat",
+      "velocity": 84
+    },
+    {
+      "bar": 2,
+      "on": 3.333333,
+      "duration": 0.0625,
+      "voice": "closed_hat",
+      "velocity": 84
+    },
+    {
+      "bar": 2,
+      "on": 3.416667,
+      "duration": 0.0625,
+      "voice": "closed_hat",
+      "velocity": 84
+    },
+    {
+      "bar": 2,
+      "on": 3.5,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 2,
+      "on": 3.75,
+      "duration": 0.229167,
+      "voice": "snare",
+      "velocity": 45
+    },
+    {
+      "bar": 3,
+      "on": 0.0,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 3,
+      "on": 0.0,
+      "duration": 0.229167,
+      "voice": "kick",
+      "velocity": 100
+    },
+    {
+      "bar": 3,
+      "on": 0.75,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 3,
+      "on": 1.5,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 3,
+      "on": 1.75,
+      "duration": 0.229167,
+      "voice": "snare",
+      "velocity": 45
+    },
+    {
+      "bar": 3,
+      "on": 2.0,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 3,
+      "on": 2.0,
+      "duration": 0.229167,
+      "voice": "snare",
+      "velocity": 100
+    },
+    {
+      "bar": 3,
+      "on": 2.5,
+      "duration": 0.229167,
+      "voice": "kick",
+      "velocity": 100
+    },
+    {
+      "bar": 3,
+      "on": 2.75,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 3,
+      "on": 3.25,
+      "duration": 0.229167,
+      "voice": "rim",
+      "velocity": 100
+    },
+    {
+      "bar": 3,
+      "on": 3.5,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 4,
+      "on": 0.0,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 4,
+      "on": 0.5,
+      "duration": 0.229167,
+      "voice": "kick",
+      "velocity": 100
+    },
+    {
+      "bar": 4,
+      "on": 0.75,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 4,
+      "on": 1.5,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 4,
+      "on": 1.5,
+      "duration": 0.229167,
+      "voice": "rim",
+      "velocity": 100
+    },
+    {
+      "bar": 4,
+      "on": 2.0,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 4,
+      "on": 2.75,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 4,
+      "on": 3.0,
+      "duration": 0.229167,
+      "voice": "snare",
+      "velocity": 100
+    },
+    {
+      "bar": 4,
+      "on": 3.25,
+      "duration": 0.0625,
+      "voice": "closed_hat",
+      "velocity": 84
+    },
+    {
+      "bar": 4,
+      "on": 3.333333,
+      "duration": 0.0625,
+      "voice": "closed_hat",
+      "velocity": 84
+    },
+    {
+      "bar": 4,
+      "on": 3.416667,
+      "duration": 0.0625,
+      "voice": "closed_hat",
+      "velocity": 84
+    },
+    {
+      "bar": 4,
+      "on": 3.5,
+      "duration": 0.229167,
+      "voice": "closed_hat",
+      "velocity": 100
+    },
+    {
+      "bar": 4,
+      "on": 3.75,
+      "duration": 0.229167,
+      "voice": "snare",
+      "velocity": 45
+    }
+  ],
+  "grid": [
+    {
+      "closed_hat": "x..x..x.x..x..x.",
+      "kick": "x.........x.....",
+      "snare": ".......xx.......",
+      "rim": ".............x.."
+    },
+    {
+      "closed_hat": "x..x..x.x..x.xx.",
+      "kick": "..x.............",
+      "rim": "......x.........",
+      "snare": "............x..x"
+    },
+    {
+      "closed_hat": "x..x..x.x..x..x.",
+      "kick": "x.........x.....",
+      "snare": ".......xx.......",
+      "rim": ".............x.."
+    },
+    {
+      "closed_hat": "x..x..x.x..x.xx.",
+      "kick": "..x.............",
+      "rim": "......x.........",
+      "snare": "............x..x"
+    }
+  ],
+  "style": "drill/classic",
+  "note": "the drums that ship with this 808 file; the same half-time pattern as the main drill groove"
+}
