@@ -38,7 +38,7 @@
       "duration": 8.0,
       "semitones": 7,
       "octave": 1,
-      "degree": "b6",
+      "degree": "5",
       "velocity": 64
     },
     {
@@ -65,7 +65,7 @@
       "duration": 8.25,
       "semitones": 7,
       "octave": 2,
-      "degree": "b6",
+      "degree": "5",
       "velocity": 100
     },
     {
@@ -83,7 +83,7 @@
       "duration": 8.0,
       "semitones": 8,
       "octave": 1,
-      "degree": "6",
+      "degree": "b6",
       "velocity": 88
     },
     {
@@ -110,7 +110,7 @@
       "duration": 8.0,
       "semitones": 8,
       "octave": 2,
-      "degree": "6",
+      "degree": "b6",
       "velocity": 90
     },
     {
@@ -164,7 +164,7 @@
       "duration": 8.0,
       "semitones": 8,
       "octave": 2,
-      "degree": "6",
+      "degree": "b6",
       "velocity": 71
     },
     {
@@ -173,7 +173,7 @@
       "duration": 7.916667,
       "semitones": 7,
       "octave": 2,
-      "degree": "b6",
+      "degree": "5",
       "velocity": 90
     },
     {
@@ -200,7 +200,7 @@
       "duration": 8.0,
       "semitones": 11,
       "octave": 1,
-      "degree": "7#",
+      "degree": "7",
       "velocity": 90
     },
     {
@@ -236,7 +236,7 @@
       "duration": 8.0,
       "semitones": 7,
       "octave": 1,
-      "degree": "b6",
+      "degree": "5",
       "velocity": 64
     },
     {
@@ -263,7 +263,7 @@
       "duration": 8.25,
       "semitones": 7,
       "octave": 2,
-      "degree": "b6",
+      "degree": "5",
       "velocity": 100
     },
     {
@@ -272,7 +272,7 @@
       "duration": 8.0,
       "semitones": 8,
       "octave": 0,
-      "degree": "6",
+      "degree": "b6",
       "velocity": 78
     },
     {
@@ -281,7 +281,7 @@
       "duration": 8.0,
       "semitones": 8,
       "octave": 1,
-      "degree": "6",
+      "degree": "b6",
       "velocity": 88
     },
     {
@@ -308,7 +308,7 @@
       "duration": 8.0,
       "semitones": 8,
       "octave": 2,
-      "degree": "6",
+      "degree": "b6",
       "velocity": 90
     },
     {
@@ -362,7 +362,7 @@
       "duration": 8.0,
       "semitones": 8,
       "octave": 2,
-      "degree": "6",
+      "degree": "b6",
       "velocity": 71
     },
     {
@@ -371,7 +371,7 @@
       "duration": 7.916667,
       "semitones": 7,
       "octave": 2,
-      "degree": "b6",
+      "degree": "5",
       "velocity": 90
     },
     {
@@ -398,7 +398,7 @@
       "duration": 8.0,
       "semitones": 11,
       "octave": 1,
-      "degree": "7#",
+      "degree": "7",
       "velocity": 90
     },
     {
@@ -427,7 +427,7 @@
       "duration": 8.25,
       "semitones": 7,
       "octave": 2,
-      "degree": "b6",
+      "degree": "5",
       "velocity": 100
     },
     {
@@ -436,7 +436,7 @@
       "duration": 8.0,
       "semitones": 8,
       "octave": 2,
-      "degree": "6",
+      "degree": "b6",
       "velocity": 90
     },
     {
@@ -445,7 +445,7 @@
       "duration": 8.0,
       "semitones": 8,
       "octave": 2,
-      "degree": "6",
+      "degree": "b6",
       "velocity": 71
     },
     {
@@ -454,7 +454,7 @@
       "duration": 7.916667,
       "semitones": 7,
       "octave": 2,
-      "degree": "b6",
+      "degree": "5",
       "velocity": 90
     },
     {
@@ -472,7 +472,7 @@
       "duration": 8.25,
       "semitones": 7,
       "octave": 2,
-      "degree": "b6",
+      "degree": "5",
       "velocity": 100
     },
     {
@@ -481,7 +481,7 @@
       "duration": 8.0,
       "semitones": 8,
       "octave": 2,
-      "degree": "6",
+      "degree": "b6",
       "velocity": 90
     },
     {
@@ -490,7 +490,7 @@
       "duration": 8.0,
       "semitones": 8,
       "octave": 2,
-      "degree": "6",
+      "degree": "b6",
       "velocity": 71
     },
     {
@@ -499,7 +499,7 @@
       "duration": 7.916667,
       "semitones": 7,
       "octave": 2,
-      "degree": "b6",
+      "degree": "5",
       "velocity": 90
     },
     {

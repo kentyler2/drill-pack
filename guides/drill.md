@@ -184,130 +184,130 @@ snare pushed back. The groove is the same; the edge is off it.
 
 | pattern file | pack | bars | BPM | key | what it is |
 |---|---|---|---|---|---|
-| `clark-audio-drill-808-midi-01-cm` | Drill 808 MIDIs | 4 | 140 | C minor | C minor: 1, b6, 6 — a sliding 808 |
-| `clark-audio-drill-808-midi-02-cm` | Drill 808 MIDIs | 4 | 145 | C minor | C minor: 1, 6, b6 — a held 808 |
+| `clark-audio-drill-808-midi-01-cm` | Drill 808 MIDIs | 4 | 140 | C minor | C minor: 1, 5, b6 — a sliding 808 |
+| `clark-audio-drill-808-midi-02-cm` | Drill 808 MIDIs | 4 | 145 | C minor | C minor: 1, b6, 5 — a held 808 |
 | `clark-audio-drill-808-midi-03-c` | Drill 808 MIDIs | 4 | 140 | C major | C major: 1, b2 — a held 808 |
 | `clark-audio-drill-808-midi-04-e` | Drill 808 MIDIs | 8 | 145 | E major | E major: 1, 4 — a held 808 |
-| `clark-audio-drill-808-midi-05-em` | Drill 808 MIDIs | 4 | 130 | E minor | E minor: 1, b6, 6 — a sliding 808 |
-| `clark-audio-drill-808-midi-06-cm` | Drill 808 MIDIs | 4 | 144 | C minor | C minor: 1, b6, 6, 7#, b3 — a held 808 |
-| `clark-audio-drill-808-midi-07-dm` | Drill 808 MIDIs | 2 | 130 | D minor | D minor: 5, 2, b2, 7#, b7 — a sliding 808 |
-| `clark-audio-drill-808-midi-08-em` | Drill 808 MIDIs | 4 | 130 | E minor | E minor: 7, 1, 3, 5, 4 — a sliding 808 |
-| `clark-audio-drill-808-midi-09-em` | Drill 808 MIDIs | 4 | 130 | E minor | E minor: 7, 5, 4, 1 — a sliding 808 |
-| `clark-audio-drill-808-midi-10-em` | Drill 808 MIDIs | 4 | 130 | E minor | E minor: 5, 7#, 2, b2 — a held 808 |
-| `clark-audio-drill-808-midi-11-am` | Drill 808 MIDIs | 2 | 130 | A minor | A minor: 3, 7#, b2 — a sliding 808 |
-| `clark-audio-drill-808-midi-12-bm` | Drill 808 MIDIs | 8 | 130 | B minor | B minor: b7, 2, b2, b3, 1, 4, 3, 7# — a sliding 808 |
-| `clark-audio-drill-808-midi-13-dm` | Drill 808 MIDIs | 4 | 130 | D minor | D minor: 5, b2, b7, 6 — a sliding 808 |
-| `clark-audio-drill-808-midi-14-dm` | Drill 808 MIDIs | 4 | 130 | D minor | D minor: 5, 2, b2, 7#, b7, 6 — a sliding 808 |
-| `drill-808-am-i-bii-v1-142bpm` | Drill 808 (slides) | 4 | 142 | A minor | A minor: 1, b2, 6 — a sliding 808 (ships with its own drum pattern) |
-| `drill-808-am-i-bvi-v-v1-142bpm` | Drill 808 (slides) | 4 | 142 | A minor | A minor: 1, b6, 6 — a sliding 808 (ships with its own drum pattern) |
-| `drill-808-cm-i-bii-v1-142bpm` | Drill 808 (slides) | 4 | 142 | C minor | C minor: 1, b2, 6 — a sliding 808 (ships with its own drum pattern) |
-| `drill-808-cm-i-bvi-v-v1-142bpm` | Drill 808 (slides) | 4 | 142 | C minor | C minor: 1, b6, 6 — a sliding 808 (ships with its own drum pattern) |
-| `spat-808-midi-01` | 808 MIDI pack | 8 | 144 | C minor | C minor: 1, b6, 6, b3, 2, 4 — a sliding 808 |
-| `spat-808-midi-02` | 808 MIDI pack | 8 | 144 | C minor | C minor: 1, b6, 6, 4, b3 — a sliding 808 |
-| `spat-808-midi-03` | 808 MIDI pack | 8 | 144 | C minor | C minor: 1, b2, b6, 6 — a sliding 808 |
-| `spat-808-midi-04` | 808 MIDI pack | 8 | 144 | C minor | C minor: 1, b2, 7, b6, 6 — a sliding 808 |
-| `spat-808-midi-05` | 808 MIDI pack | 8 | 144 | C minor | C minor: 1, b2, 7, b6, 4, 6 — a sliding 808 |
-| `spat-808-midi-06` | 808 MIDI pack | 8 | 144 | C minor | C minor: 1, 6, 7, b6, b2, b3, 4, 2 — a sliding 808 |
-| `spat-808-midi-07` | 808 MIDI pack | 8 | 144 | C minor | C minor: 1, 2, b6, b3, 6, 4 — a sliding 808 |
-| `spat-808-midi-08` | 808 MIDI pack | 8 | 144 | C minor | C minor: 1, 7, b6, 6 — a sliding 808 |
-| `spat-808-midi-09` | 808 MIDI pack | 8 | 144 | C minor | C minor: 1, 6, b3, 2, b6 — a sliding 808 |
-| `spat-808-midi-10` | 808 MIDI pack | 8 | 144 | C minor | C minor: 1, 6, b6, 4, b3, 2 — a sliding 808 |
-| `spat-808-midi-11` | 808 MIDI pack | 8 | 144 | C minor | C minor: 1, b6, 6, b2, b3, 2 — a sliding 808 |
-| `spat-808-midi-12` | 808 MIDI pack | 8 | 144 | Eb minor | Eb minor: b7, 3, 1, 4, 7#, 7 — a sliding 808 |
-| `spat-808-midi-13` | 808 MIDI pack | 8 | 144 | C minor | C minor: 1, 6, b6, b2, 7, b3, 2 — a sliding 808 |
-| `spat-808-midi-14` | 808 MIDI pack | 8 | 144 | C minor | C minor: 1, b6, 6, b3, 2, b2, 4 — a sliding 808 |
-| `spat-808-midi-15` | 808 MIDI pack | 8 | 144 | C minor | C minor: 1, 6, b6, b2, 7, b3, 2 — a sliding 808 |
-| `spat-808-midi-16` | 808 MIDI pack | 8 | 144 | C minor | C minor: 1, b3, 2, b6, 6 — a sliding 808 |
-| `spat-808-midi-17` | 808 MIDI pack | 8 | 144 | C minor | C minor: 1, b6, 6, b3, 2 — a sliding 808 |
-| `spat-808-midi-18` | 808 MIDI pack | 8 | 144 | C minor | C minor: 1, 2, b6, b3 — a sliding 808 |
-| `spat-808-midi-19` | 808 MIDI pack | 8 | 144 | C minor | C minor: 1, b2, b3, 6, b6, 2 — a sliding 808 |
+| `clark-audio-drill-808-midi-05-em` | Drill 808 MIDIs | 4 | 130 | E minor | E minor: 1, 5, b6 — a sliding 808 |
+| `clark-audio-drill-808-midi-06-cm` | Drill 808 MIDIs | 4 | 144 | C minor | C minor: 1, 5, b6, 7, b3 — a held 808 |
+| `clark-audio-drill-808-midi-07-dm` | Drill 808 MIDIs | 2 | 130 | D minor | D minor: b5, 2, b2, 7, 6 — a sliding 808 |
+| `clark-audio-drill-808-midi-08-em` | Drill 808 MIDIs | 4 | 130 | E minor | E minor: b7, 1, 3, b5, 4 — a sliding 808 |
+| `clark-audio-drill-808-midi-09-em` | Drill 808 MIDIs | 4 | 130 | E minor | E minor: b7, b5, 4, 1 — a sliding 808 |
+| `clark-audio-drill-808-midi-10-em` | Drill 808 MIDIs | 4 | 130 | E minor | E minor: b5, 7, 2, b2 — a held 808 |
+| `clark-audio-drill-808-midi-11-am` | Drill 808 MIDIs | 2 | 130 | A minor | A minor: 3, 7, b2 — a sliding 808 |
+| `clark-audio-drill-808-midi-12-bm` | Drill 808 MIDIs | 8 | 130 | B minor | B minor: 6, 2, b2, b3, 1, 4, 3, 7 — a sliding 808 |
+| `clark-audio-drill-808-midi-13-dm` | Drill 808 MIDIs | 4 | 130 | D minor | D minor: b5, b2, 6, b6 — a sliding 808 |
+| `clark-audio-drill-808-midi-14-dm` | Drill 808 MIDIs | 4 | 130 | D minor | D minor: b5, 2, b2, 7, 6, b6 — a sliding 808 |
+| `drill-808-am-i-bii-v1-142bpm` | Drill 808 (slides) | 4 | 142 | A minor | A minor: 1, b2, b6 — a sliding 808 (ships with its own drum pattern) |
+| `drill-808-am-i-bvi-v-v1-142bpm` | Drill 808 (slides) | 4 | 142 | A minor | A minor: 1, 5, b6 — a sliding 808 (ships with its own drum pattern) |
+| `drill-808-cm-i-bii-v1-142bpm` | Drill 808 (slides) | 4 | 142 | C minor | C minor: 1, b2, b6 — a sliding 808 (ships with its own drum pattern) |
+| `drill-808-cm-i-bvi-v-v1-142bpm` | Drill 808 (slides) | 4 | 142 | C minor | C minor: 1, 5, b6 — a sliding 808 (ships with its own drum pattern) |
+| `spat-808-midi-01` | 808 MIDI pack | 8 | 144 | C minor | C minor: 1, 5, b6, b3, 2, 4 — a sliding 808 |
+| `spat-808-midi-02` | 808 MIDI pack | 8 | 144 | C minor | C minor: 1, 5, b6, 4, b3 — a sliding 808 |
+| `spat-808-midi-03` | 808 MIDI pack | 8 | 144 | C minor | C minor: 1, b2, 5, b6 — a sliding 808 |
+| `spat-808-midi-04` | 808 MIDI pack | 8 | 144 | C minor | C minor: 1, b2, b7, 5, b6 — a sliding 808 |
+| `spat-808-midi-05` | 808 MIDI pack | 8 | 144 | C minor | C minor: 1, b2, b7, 5, 4, b6 — a sliding 808 |
+| `spat-808-midi-06` | 808 MIDI pack | 8 | 144 | C minor | C minor: 1, b6, b7, 5, b2, b3, 4, 2 — a sliding 808 |
+| `spat-808-midi-07` | 808 MIDI pack | 8 | 144 | C minor | C minor: 1, 2, 5, b3, b6, 4 — a sliding 808 |
+| `spat-808-midi-08` | 808 MIDI pack | 8 | 144 | C minor | C minor: 1, b7, 5, b6 — a sliding 808 |
+| `spat-808-midi-09` | 808 MIDI pack | 8 | 144 | C minor | C minor: 1, b6, b3, 2, 5 — a sliding 808 |
+| `spat-808-midi-10` | 808 MIDI pack | 8 | 144 | C minor | C minor: 1, b6, 5, 4, b3, 2 — a sliding 808 |
+| `spat-808-midi-11` | 808 MIDI pack | 8 | 144 | C minor | C minor: 1, 5, b6, b2, b3, 2 — a sliding 808 |
+| `spat-808-midi-12` | 808 MIDI pack | 8 | 144 | Eb minor | Eb minor: 6, 3, 1, 4, 7, b7 — a sliding 808 |
+| `spat-808-midi-13` | 808 MIDI pack | 8 | 144 | C minor | C minor: 1, b6, 5, b2, b7, b3, 2 — a sliding 808 |
+| `spat-808-midi-14` | 808 MIDI pack | 8 | 144 | C minor | C minor: 1, 5, b6, b3, 2, b2, 4 — a sliding 808 |
+| `spat-808-midi-15` | 808 MIDI pack | 8 | 144 | C minor | C minor: 1, b6, 5, b2, b7, b3, 2 — a sliding 808 |
+| `spat-808-midi-16` | 808 MIDI pack | 8 | 144 | C minor | C minor: 1, b3, 2, 5, b6 — a sliding 808 |
+| `spat-808-midi-17` | 808 MIDI pack | 8 | 144 | C minor | C minor: 1, 5, b6, b3, 2 — a sliding 808 |
+| `spat-808-midi-18` | 808 MIDI pack | 8 | 144 | C minor | C minor: 1, 2, 5, b3 — a sliding 808 |
+| `spat-808-midi-19` | 808 MIDI pack | 8 | 144 | C minor | C minor: 1, b2, b3, b6, 5, 2 — a sliding 808 |
 | `spat-808-midi-20` | 808 MIDI pack | 8 | 144 | C minor | C minor: 1, b3, 2, b2 — a held 808 |
-| `spat-808-midi-21` | 808 MIDI pack | 8 | 143 | C minor | C minor: 1, 4, b2, b6, 7, 6 — a sliding 808 |
-| `spat-808-midi-22` | 808 MIDI pack | 8 | 147 | C minor | C minor: 1, 7, b6, 6, 2 — a sliding 808 |
-| `spat-808-midi-23` | 808 MIDI pack | 8 | 145 | C minor | C minor: 1, 6, b6, b3, 2 — a sliding 808 |
-| `spat-808-midi-24` | 808 MIDI pack | 8 | 150 | C minor | C minor: 1, b2, 6, b6, b3, 2 — a sliding 808 |
-| `spat-808-midi-25` | 808 MIDI pack | 8 | 143 | C minor | C minor: 1, b6, 3, 6, b2, b3 — a sliding 808 |
-| `spat-808-midi-26` | 808 MIDI pack | 8 | 155 | C minor | C minor: 1, b6, 6, b2 — a sliding 808 |
+| `spat-808-midi-21` | 808 MIDI pack | 8 | 143 | C minor | C minor: 1, 4, b2, 5, b7, b6 — a sliding 808 |
+| `spat-808-midi-22` | 808 MIDI pack | 8 | 147 | C minor | C minor: 1, b7, 5, b6, 2 — a sliding 808 |
+| `spat-808-midi-23` | 808 MIDI pack | 8 | 145 | C minor | C minor: 1, b6, 5, b3, 2 — a sliding 808 |
+| `spat-808-midi-24` | 808 MIDI pack | 8 | 150 | C minor | C minor: 1, b2, b6, 5, b3, 2 — a sliding 808 |
+| `spat-808-midi-25` | 808 MIDI pack | 8 | 143 | C minor | C minor: 1, 5, 3, b6, b2, b3 — a sliding 808 |
+| `spat-808-midi-26` | 808 MIDI pack | 8 | 155 | C minor | C minor: 1, 5, b6, b2 — a sliding 808 |
 
 ## Melody patterns
 
 | pattern file | pack | bars | BPM | key | what it is |
 |---|---|---|---|---|---|
-| `03-dark-drill-chords-140bpm-c-phrygian` | Drill Essentials (Demo) | 8 | — | C major | 2 voices, chords with a top line: 6, b6, 4 |
-| `03-dark-drill-melody-140bpm-c-phrygian` | Drill Essentials (Demo) | 8 | — | C major | a single line: 4, 1, b2, b3 |
-| `05-dramatic-drill-strings-melody-140bpm-dmin` | Drill Essentials (Demo) | 8 | — | D minor | 3 voices, chords with a top line: 1, b6, b3, 6, 2, 7 |
-| `18-aggressive-drill-strings-melody-140bpm-e-phrygian` | Drill Essentials (Demo) | 8 | — | E major | 2 voices, chords with a top line: 1, b6, 4, 6 |
-| `20-vinyl-drill-pad-chords-140bpm-e-phrygian` | Drill Essentials (Demo) | 9 | — | E major | 3 voices, chords with a top line: 4, b6 |
-| `20-vinyl-drill-piano-melody-140bpm-e-phrygian` | Drill Essentials (Demo) | 7 | — | E major | a single line: 6, 1, 4 |
-| `21-dark-drill-guitar-melody-140bpm-emin` | Drill Essentials (Demo) | 8 | — | E minor | a single line: b6, 1, 4, 6 |
-| `30-chill-drill-piano-melody-140bpm-amin` | Drill Essentials (Demo) | 8 | — | A minor | 4 voices, chords with a top line: 2, 1, b3, b6, 6 |
-| `31-aggressive-drill-melody-140bpm-a` | Drill Essentials (Demo) | 8 | — | Bb major | 2 voices, chords with a top line: 1, b6, 2, 6, b2, b3 |
-| `air-f-minor-midi-spat-kontakt-7-1` | Drill Melodies (MIDI) | 8 | 140 | F# minor | 3 voices, chords with a top line: 3, 2, 4, b7, 1, 7# (Kontakt 7 1) |
-| `ancient-c-minor-spat-fl-keys-1` | MAGMA Vol. II - Free Drill Midi Kit | 8 | 140 | C minor | 2 voices, chords with a top line: b6, 1, 2, b3, 4 (FL Keys 1) |
-| `batman-d-minor-midi-spat-fl-keys-1` | Drill Melodies (MIDI) | 8 | 140 | Eb minor | 2 voices, chords with a top line: b6, 1, b3, 2, 6 (FL Keys 1) |
-| `batman-d-minor-midi-spat-fl-keys-3` | Drill Melodies (MIDI) | 8 | 140 | Eb minor | a single line: b6, 4, 6, 1, b3, 2 (FL Keys 3) |
-| `blues-d-minor-spat-fl-keys-1` | MAGMA Vol. II - Free Drill Midi Kit | 8 | 140 | D minor | 4 voices, chords with a top line: b6, 6, 1, 7, 2, 4 (FL Keys 1) |
-| `bullet-a-minor-spat-fl-keys-1` | MAGMA Vol. II - Free Drill Midi Kit | 8 | 140 | A minor | 4 voices, chords with a top line: 2, b3, b6, 6, 4 (FL Keys 1) |
-| `cali-c-minor-midi-spat-kontakt-7-1` | Drill Melodies (MIDI) | 8 | 140 | C minor | 3 voices, chords with a top line: 1, 2, 6, b3, b6, 4 (Kontakt 7 1) |
-| `chill-e-minor-spat-cymatics-grandmother-keys-one-shot-c-1` | MAGMA Vol. II - Free Drill Midi Kit | 8 | 90 | E minor | 5 voices, chords with a top line: 1, 7, b6, b3, 4 (Cymatics - Grandmother Keys One Shot - C 1) |
-| `crying-c-minor-spat-fl-keys-1` | MAGMA Vol. II - Free Drill Midi Kit | 8 | 140 | C minor | 3 voices, chords with a top line: b6, b3, 2, 1, 6 (FL Keys 1) |
-| `dark-d-minor-spat-srx-studio-vst2-64bit-1` | MAGMA Vol. II - Free Drill Midi Kit | 16 | 141 | Eb minor | 3 voices, chords with a top line: b6, 6, b3, 2, 1 (SRX STUDIO(VST2 64bit) 1) |
-| `dent-g-minor-spat-kontakt-7-2-1` | MAGMA Vol. II - Free Drill Midi Kit | 16 | 143 | G minor | 2 voices, chords with a top line: 1, 2, b3, 4, 6, b6 (Kontakt 7 #2 1) |
-| `eagle-d-minor-midi-spat-fl-keys-1` | Drill Melodies (MIDI) | 8 | 140 | Eb minor | 6 voices, chords with a top line: b6, 6, 1, 2, 4, b3 (FL Keys 1) |
-| `empty-g-minor-midi-spat-xpand-2-1` | Drill Melodies (MIDI) | 8 | 150 | Ab minor | 2 voices, chords with a top line: b6, 1, b3, 4, 2, 6, 7, 7# (Xpand!2 1) |
-| `fault-c-minor-spat-morphine-1` | MAGMA Vol. II - Free Drill Midi Kit | 8 | 143 | C# minor | 3 voices, chords with a top line: 1, b3, 2, 6, b6 (Morphine 1) |
-| `feeling-d-minor-midi-spat-fl-keys-1` | Drill Melodies (MIDI) | 8 | 140 | D minor | 3 voices, chords with a top line: 1, b3, b6, 2, 7 (FL Keys 1) |
-| `gaza-e-minor-midi-spat-xpand-2-4-1` | Drill Melodies (MIDI) | 8 | 150 | E minor | 4 voices, chords with a top line: b6, b3, 4, 2 (Xpand!2 #4 1) |
-| `glory-d-minor-midi-spat-fl-keys-1` | Drill Melodies (MIDI) | 8 | 140 | D minor | 4 voices, chords with a top line: 1, 6, b6, b3, 2, 4 (FL Keys 1) |
-| `glory-d-minor-spat-kontakt-7-1` | MAGMA Vol. II - Free Drill Midi Kit | 16 | 141 | Eb minor | 3 voices, chords with a top line: b6, 6, b3, 2, 1 (Kontakt 7 1) |
-| `goal-f-minor-midi-spat-kontakt-7-1` | Drill Melodies (MIDI) | 8 | 120 | F minor | 4 voices, chords with a top line: 1, b3, b6, 7, 2, 4 (Kontakt 7 1) |
-| `goal-ii-f-minor-midi-spat-kontakt-7-1` | Drill Melodies (MIDI) | 8 | 120 | F minor | 4 voices, chords with a top line: b3, b6, 7, 4 (Kontakt 7 1) |
-| `horus-c-minor-spat-srx-strings-vst3-64bit-1` | MAGMA Vol. II - Free Drill Midi Kit | 8 | 143 | C minor | 3 voices, chords with a top line: 2, 1, b3, 4, b6 (SRX STRINGS(VST3 64bit) 1) |
-| `hunter-e-minor-midi-spat-xpand-2-3-1` | Drill Melodies (MIDI) | 8 | 152 | E minor | 5 voices, chords with a top line: b6, 4, 2, b3, 1 (Xpand!2 #3 1) |
-| `imper-e-minor-midi-spat-xpand-2-1` | Drill Melodies (MIDI) | 8 | 150 | E minor | 5 voices, chords with a top line: b6, 1, 2, b3 (Xpand!2 1) |
-| `keep-c-minor-midi-spat-fl-keys-1` | Drill Melodies (MIDI) | 8 | 140 | C minor | 2 voices, chords with a top line: 1, b6, 2, b3, 6, 4 (FL Keys 1) |
-| `lil-baby-c-minor-spat-srx-piano-2-vst2-64bit-1` | MAGMA Vol. II - Free Drill Midi Kit | 8 | 140 | C# minor | 5 voices, chords with a top line: 1, 2, b3, 4, b6, 6 (SRX PIANO 2(VST2 64bit) 1) |
-| `lo-fi-e-minor-spat-srx-electric-piano-vst2-64bit-1` | MAGMA Vol. II - Free Drill Midi Kit | 8 | 90 | E minor | 5 voices, chords with a top line: 7#, 1, 3, b6, b7, 2, 4 (SRX ELECTRIC PIANO(VST2 64bit) 1) |
-| `mad-d-minor-spat-xpand-2-1` | MAGMA Vol. II - Free Drill Midi Kit | 16 | 141 | Eb minor | 3 voices, chords with a top line: b3, 2, 1, 4, b6, 6 (Xpand!2 1) |
-| `mobile-e-minor-midi-spat-xpand-2-1` | Drill Melodies (MIDI) | 8 | 152 | E minor | 5 voices, chords with a top line: b6, 4, b3, 2 (Xpand!2 1) |
-| `mozart-c-minor-spat-srx-piano-2-vst2-64bit-1` | MAGMA Vol. II - Free Drill Midi Kit | 16 | 142 | C# minor | 3 voices, chords with a top line: b6, 1, 2, b3, 4, 6, 7# (SRX PIANO 2(VST2 64bit) 1) |
+| `03-dark-drill-chords-140bpm-c-phrygian` | Drill Essentials (Demo) | 8 | — | C phrygian | 2 voices, chords with a top line: b6, 5, 4 |
+| `03-dark-drill-melody-140bpm-c-phrygian` | Drill Essentials (Demo) | 8 | — | C phrygian | a single line: 4, 1, b2, b3 |
+| `05-dramatic-drill-strings-melody-140bpm-dmin` | Drill Essentials (Demo) | 8 | — | D minor | 3 voices, chords with a top line: 1, 5, b3, b6, 2, b7 |
+| `18-aggressive-drill-strings-melody-140bpm-e-phrygian` | Drill Essentials (Demo) | 8 | — | E phrygian | 2 voices, chords with a top line: 1, 5, 4, b6 |
+| `20-vinyl-drill-pad-chords-140bpm-e-phrygian` | Drill Essentials (Demo) | 9 | — | E phrygian | 3 voices, chords with a top line: 4, 5 |
+| `20-vinyl-drill-piano-melody-140bpm-e-phrygian` | Drill Essentials (Demo) | 7 | — | E phrygian | a single line: b6, 1, 4 |
+| `21-dark-drill-guitar-melody-140bpm-emin` | Drill Essentials (Demo) | 8 | — | E minor | a single line: 5, 1, 4, b6 |
+| `30-chill-drill-piano-melody-140bpm-amin` | Drill Essentials (Demo) | 8 | — | A minor | 4 voices, chords with a top line: 2, 1, b3, 5, b6 |
+| `31-aggressive-drill-melody-140bpm-a` | Drill Essentials (Demo) | 8 | — | Bb major | 2 voices, chords with a top line: 1, 5, 2, b6, b2, b3 |
+| `air-f-minor-midi-spat-kontakt-7-1` | Drill Melodies (MIDI) | 8 | 140 | F# minor | 3 voices, chords with a top line: 3, 2, 4, 6, 1, 7 (Kontakt 7 1) |
+| `ancient-c-minor-spat-fl-keys-1` | MAGMA Vol. II - Free Drill Midi Kit | 8 | 140 | C minor | 2 voices, chords with a top line: 5, 1, 2, b3, 4 (FL Keys 1) |
+| `batman-d-minor-midi-spat-fl-keys-1` | Drill Melodies (MIDI) | 8 | 140 | Eb minor | 2 voices, chords with a top line: 5, 1, b3, 2, b6 (FL Keys 1) |
+| `batman-d-minor-midi-spat-fl-keys-3` | Drill Melodies (MIDI) | 8 | 140 | Eb minor | a single line: 5, 4, b6, 1, b3, 2 (FL Keys 3) |
+| `blues-d-minor-spat-fl-keys-1` | MAGMA Vol. II - Free Drill Midi Kit | 8 | 140 | D minor | 4 voices, chords with a top line: 5, b6, 1, b7, 2, 4 (FL Keys 1) |
+| `bullet-a-minor-spat-fl-keys-1` | MAGMA Vol. II - Free Drill Midi Kit | 8 | 140 | A minor | 4 voices, chords with a top line: 2, b3, 5, b6, 4 (FL Keys 1) |
+| `cali-c-minor-midi-spat-kontakt-7-1` | Drill Melodies (MIDI) | 8 | 140 | C minor | 3 voices, chords with a top line: 1, 2, b6, b3, 5, 4 (Kontakt 7 1) |
+| `chill-e-minor-spat-cymatics-grandmother-keys-one-shot-c-1` | MAGMA Vol. II - Free Drill Midi Kit | 8 | 90 | E minor | 5 voices, chords with a top line: 1, b7, 5, b3, 4 (Cymatics - Grandmother Keys One Shot - C 1) |
+| `crying-c-minor-spat-fl-keys-1` | MAGMA Vol. II - Free Drill Midi Kit | 8 | 140 | C minor | 3 voices, chords with a top line: 5, b3, 2, 1, b6 (FL Keys 1) |
+| `dark-d-minor-spat-srx-studio-vst2-64bit-1` | MAGMA Vol. II - Free Drill Midi Kit | 16 | 141 | Eb minor | 3 voices, chords with a top line: 5, b6, b3, 2, 1 (SRX STUDIO(VST2 64bit) 1) |
+| `dent-g-minor-spat-kontakt-7-2-1` | MAGMA Vol. II - Free Drill Midi Kit | 16 | 143 | G minor | 2 voices, chords with a top line: 1, 2, b3, 4, b6, 5 (Kontakt 7 #2 1) |
+| `eagle-d-minor-midi-spat-fl-keys-1` | Drill Melodies (MIDI) | 8 | 140 | Eb minor | 6 voices, chords with a top line: 5, b6, 1, 2, 4, b3 (FL Keys 1) |
+| `empty-g-minor-midi-spat-xpand-2-1` | Drill Melodies (MIDI) | 8 | 150 | Ab minor | 2 voices, chords with a top line: 5, 1, b3, 4, 2, b6, b7, 7 (Xpand!2 1) |
+| `fault-c-minor-spat-morphine-1` | MAGMA Vol. II - Free Drill Midi Kit | 8 | 143 | C# minor | 3 voices, chords with a top line: 1, b3, 2, b6, 5 (Morphine 1) |
+| `feeling-d-minor-midi-spat-fl-keys-1` | Drill Melodies (MIDI) | 8 | 140 | D minor | 3 voices, chords with a top line: 1, b3, 5, 2, b7 (FL Keys 1) |
+| `gaza-e-minor-midi-spat-xpand-2-4-1` | Drill Melodies (MIDI) | 8 | 150 | E minor | 4 voices, chords with a top line: 5, b3, 4, 2 (Xpand!2 #4 1) |
+| `glory-d-minor-midi-spat-fl-keys-1` | Drill Melodies (MIDI) | 8 | 140 | D minor | 4 voices, chords with a top line: 1, b6, 5, b3, 2, 4 (FL Keys 1) |
+| `glory-d-minor-spat-kontakt-7-1` | MAGMA Vol. II - Free Drill Midi Kit | 16 | 141 | Eb minor | 3 voices, chords with a top line: 5, b6, b3, 2, 1 (Kontakt 7 1) |
+| `goal-f-minor-midi-spat-kontakt-7-1` | Drill Melodies (MIDI) | 8 | 120 | F minor | 4 voices, chords with a top line: 1, b3, 5, b7, 2, 4 (Kontakt 7 1) |
+| `goal-ii-f-minor-midi-spat-kontakt-7-1` | Drill Melodies (MIDI) | 8 | 120 | F minor | 4 voices, chords with a top line: b3, 5, b7, 4 (Kontakt 7 1) |
+| `horus-c-minor-spat-srx-strings-vst3-64bit-1` | MAGMA Vol. II - Free Drill Midi Kit | 8 | 143 | C minor | 3 voices, chords with a top line: 2, 1, b3, 4, 5 (SRX STRINGS(VST3 64bit) 1) |
+| `hunter-e-minor-midi-spat-xpand-2-3-1` | Drill Melodies (MIDI) | 8 | 152 | E minor | 5 voices, chords with a top line: 5, 4, 2, b3, 1 (Xpand!2 #3 1) |
+| `imper-e-minor-midi-spat-xpand-2-1` | Drill Melodies (MIDI) | 8 | 150 | E minor | 5 voices, chords with a top line: 5, 1, 2, b3 (Xpand!2 1) |
+| `keep-c-minor-midi-spat-fl-keys-1` | Drill Melodies (MIDI) | 8 | 140 | C minor | 2 voices, chords with a top line: 1, 5, 2, b3, b6, 4 (FL Keys 1) |
+| `lil-baby-c-minor-spat-srx-piano-2-vst2-64bit-1` | MAGMA Vol. II - Free Drill Midi Kit | 8 | 140 | C# minor | 5 voices, chords with a top line: 1, 2, b3, 4, 5, b6 (SRX PIANO 2(VST2 64bit) 1) |
+| `lo-fi-e-minor-spat-srx-electric-piano-vst2-64bit-1` | MAGMA Vol. II - Free Drill Midi Kit | 8 | 90 | E minor | 5 voices, chords with a top line: 7, 1, 3, 5, 6, 2, 4 (SRX ELECTRIC PIANO(VST2 64bit) 1) |
+| `mad-d-minor-spat-xpand-2-1` | MAGMA Vol. II - Free Drill Midi Kit | 16 | 141 | Eb minor | 3 voices, chords with a top line: b3, 2, 1, 4, 5, b6 (Xpand!2 1) |
+| `mobile-e-minor-midi-spat-xpand-2-1` | Drill Melodies (MIDI) | 8 | 152 | E minor | 5 voices, chords with a top line: 5, 4, b3, 2 (Xpand!2 1) |
+| `mozart-c-minor-spat-srx-piano-2-vst2-64bit-1` | MAGMA Vol. II - Free Drill Midi Kit | 16 | 142 | C# minor | 3 voices, chords with a top line: 5, 1, 2, b3, 4, b6, 7 (SRX PIANO 2(VST2 64bit) 1) |
 | `need-you-c-minor-midi-spat-kontakt-7-1` | Drill Melodies (MIDI) | 8 | 140 | C minor | 5 voices, chords with a top line: 2, 1, b3 (Kontakt 7 1) |
-| `old-f-minor-midi-spat-fl-keys-1` | Drill Melodies (MIDI) | 4 | 140 | F minor | 5 voices, chords with a top line: b6, 2, b3, 6 (FL Keys 1) |
-| `organ-c-minor-spat-morphine-1` | MAGMA Vol. II - Free Drill Midi Kit | 8 | 143 | C minor | 2 voices, chords with a top line: 6, b2, 3, b3, 5, b7, 1 (Morphine 1) |
-| `rush-d-minor-spat-xpand-2-1` | MAGMA Vol. II - Free Drill Midi Kit | 16 | 142 | Eb minor | 6 voices, chords with a top line: b6, 6, 4 (Xpand!2 1) |
-| `sad-d-minor-spat-srx-piano-2-vst2-64bit-1` | MAGMA Vol. II - Free Drill Midi Kit | 8 | 152 | D minor | a single line: b6, 2, b3, 4, 6 (SRX PIANO 2(VST2 64bit) 1) |
-| `silent-e-minor-midi-spat-xpand-2-1` | Drill Melodies (MIDI) | 8 | 150 | E minor | 5 voices, chords with a top line: b6, 1, 2, b3 (Xpand!2 1) |
-| `simple-e-minor-midi-spat-xpand-2-1` | Drill Melodies (MIDI) | 4 | 140 | E minor | 4 voices, chords with a top line: b6, b3, 2, 4 (Xpand!2 1) |
-| `soul-c-minor-spat-kontakt-7-1` | MAGMA Vol. II - Free Drill Midi Kit | 16 | 143 | C minor | 3 voices, chords with a top line: b6, 6, b3, 2, 1, 4, 7# (Kontakt 7 1) |
-| `spat-melo-midi-01-fl-keys-1` | Melos - melo midi | 8 | 140 | C minor | 3 voices, chords with a top line: 6, b6, 1, 7 (FL Keys 1) — root read from the pitches, not the file name |
-| `spat-melo-midi-02-fl-keys-1` | Melos - melo midi | 8 | 140 | C minor | a single line: b3, b6, 7, 2, 1, 4, 6, 3, 7# (FL Keys 1) — root read from the pitches, not the file name |
-| `spat-melo-midi-03-fl-keys-1` | Melos - melo midi | 8 | 140 | G minor | 5 voices, chords with a top line: 1, b3, b2, 4, b6, 6 (FL Keys 1) — root read from the pitches, not the file name |
-| `spat-melo-midi-04-fl-keys-1` | Melos - melo midi | 8 | 140 | C minor | 4 voices, chords with a top line: b6, 1 (FL Keys 1) — root read from the pitches, not the file name |
-| `spat-melo-midi-05-fl-keys-1` | Melos - melo midi | 8 | 140 | C minor | 4 voices, chords with a top line: 6, b6, 7, 4 (FL Keys 1) — root read from the pitches, not the file name |
-| `spat-melo-midi-06-xpand-2-1` | Melos - melo midi | 8 | 135 | C minor | 3 voices, chords with a top line: 7#, 1, b3, b6, 5, 3, b7 (Xpand!2 1) — root read from the pitches, not the file name |
-| `spat-melo-midi-07-xpand-2-1` | Melos - melo midi | 8 | 140 | C minor | 3 voices, chords with a top line: 1, 2, b3, 4, b6 (Xpand!2 1) — root read from the pitches, not the file name |
-| `spat-melo-midi-08-kontakt-7-1` | Melos - melo midi | 8 | 122 | C minor | 2 voices, chords with a top line: b6, 6 (Kontakt 7 1) — root read from the pitches, not the file name |
-| `spat-melo-midi-09-kontakt-7-1` | Melos - melo midi | 8 | 122 | C minor | 3 voices, chords with a top line: 1, 6, b6, 4, 7 (Kontakt 7 1) — root read from the pitches, not the file name |
-| `spat-melo-midi-10-xpand-2-1` | Melos - melo midi | 8 | 122 | C minor | a single line: 7, 6, b6, 1, 2, b3 (Xpand!2 1) — root read from the pitches, not the file name |
-| `spat-melo-midi-11-xpand-2-1` | Melos - melo midi | 16 | 130 | G minor | 2 voices, chords with a top line: 1, 6, b6, b2, 4 (Xpand!2 1) — root read from the pitches, not the file name |
+| `old-f-minor-midi-spat-fl-keys-1` | Drill Melodies (MIDI) | 4 | 140 | F minor | 5 voices, chords with a top line: 5, 2, b3, b6 (FL Keys 1) |
+| `organ-c-minor-spat-morphine-1` | MAGMA Vol. II - Free Drill Midi Kit | 8 | 143 | C minor | 2 voices, chords with a top line: b6, b2, 3, b3, b5, 6, 1 (Morphine 1) |
+| `rush-d-minor-spat-xpand-2-1` | MAGMA Vol. II - Free Drill Midi Kit | 16 | 142 | Eb minor | 6 voices, chords with a top line: 5, b6, 4 (Xpand!2 1) |
+| `sad-d-minor-spat-srx-piano-2-vst2-64bit-1` | MAGMA Vol. II - Free Drill Midi Kit | 8 | 152 | D minor | a single line: 5, 2, b3, 4, b6 (SRX PIANO 2(VST2 64bit) 1) |
+| `silent-e-minor-midi-spat-xpand-2-1` | Drill Melodies (MIDI) | 8 | 150 | E minor | 5 voices, chords with a top line: 5, 1, 2, b3 (Xpand!2 1) |
+| `simple-e-minor-midi-spat-xpand-2-1` | Drill Melodies (MIDI) | 4 | 140 | E minor | 4 voices, chords with a top line: 5, b3, 2, 4 (Xpand!2 1) |
+| `soul-c-minor-spat-kontakt-7-1` | MAGMA Vol. II - Free Drill Midi Kit | 16 | 143 | C minor | 3 voices, chords with a top line: 5, b6, b3, 2, 1, 4, 7 (Kontakt 7 1) |
+| `spat-melo-midi-01-fl-keys-1` | Melos - melo midi | 8 | 140 | C minor | 3 voices, chords with a top line: b6, 5, 1, b7 (FL Keys 1) — root read from the pitches, not the file name |
+| `spat-melo-midi-02-fl-keys-1` | Melos - melo midi | 8 | 140 | C minor | a single line: b3, 5, b7, 2, 1, 4, b6, 3, 7 (FL Keys 1) — root read from the pitches, not the file name |
+| `spat-melo-midi-03-fl-keys-1` | Melos - melo midi | 8 | 140 | G minor | 5 voices, chords with a top line: 1, b3, b2, 4, 5, b6 (FL Keys 1) — root read from the pitches, not the file name |
+| `spat-melo-midi-04-fl-keys-1` | Melos - melo midi | 8 | 140 | C minor | 4 voices, chords with a top line: 5, 1 (FL Keys 1) — root read from the pitches, not the file name |
+| `spat-melo-midi-05-fl-keys-1` | Melos - melo midi | 8 | 140 | C minor | 4 voices, chords with a top line: b6, 5, b7, 4 (FL Keys 1) — root read from the pitches, not the file name |
+| `spat-melo-midi-06-xpand-2-1` | Melos - melo midi | 8 | 135 | C minor | 3 voices, chords with a top line: 7, 1, b3, 5, b5, 3, 6 (Xpand!2 1) — root read from the pitches, not the file name |
+| `spat-melo-midi-07-xpand-2-1` | Melos - melo midi | 8 | 140 | C minor | 3 voices, chords with a top line: 1, 2, b3, 4, 5 (Xpand!2 1) — root read from the pitches, not the file name |
+| `spat-melo-midi-08-kontakt-7-1` | Melos - melo midi | 8 | 122 | C minor | 2 voices, chords with a top line: 5, b6 (Kontakt 7 1) — root read from the pitches, not the file name |
+| `spat-melo-midi-09-kontakt-7-1` | Melos - melo midi | 8 | 122 | C minor | 3 voices, chords with a top line: 1, b6, 5, 4, b7 (Kontakt 7 1) — root read from the pitches, not the file name |
+| `spat-melo-midi-10-xpand-2-1` | Melos - melo midi | 8 | 122 | C minor | a single line: b7, b6, 5, 1, 2, b3 (Xpand!2 1) — root read from the pitches, not the file name |
+| `spat-melo-midi-11-xpand-2-1` | Melos - melo midi | 16 | 130 | G minor | 2 voices, chords with a top line: 1, b6, 5, b2, 4 (Xpand!2 1) — root read from the pitches, not the file name |
 | `spat-melo-midi-12-kontakt-7-2-1` | Melos - melo midi | 16 | 130 | G minor | 3 voices, chords with a top line: 4, b2, 1 (Kontakt 7 #2 1) — root read from the pitches, not the file name |
-| `spat-melo-midi-13-xpand-2-1` | Melos - melo midi | 8 | 153 | C minor | 4 voices, chords with a top line: b6, 4, b3, 2, 6 (Xpand!2 1) — root read from the pitches, not the file name |
+| `spat-melo-midi-13-xpand-2-1` | Melos - melo midi | 8 | 153 | C minor | 4 voices, chords with a top line: 5, 4, b3, 2, b6 (Xpand!2 1) — root read from the pitches, not the file name |
 | `spat-melo-midi-14-kontakt-7-1` | Melos - melo midi | 8 | 153 | C minor | 3 voices, chords with a top line: b2, 1 (Kontakt 7 1) — root read from the pitches, not the file name |
-| `spat-melo-midi-15-xpand-2-1` | Melos - melo midi | 8 | 155 | Eb minor | 2 voices, chords with a top line: 3, b7, 2, 1, 7#, 6 (Xpand!2 1) — root read from the pitches, not the file name |
-| `spat-melo-midi-16-kontakt-7-1` | Melos - melo midi | 8 | 155 | D minor | 2 voices, chords with a top line: 4, 7, b3, b2, 1, b7 (Kontakt 7 1) — root read from the pitches, not the file name |
-| `speed-a-minor-midi-spat-fl-keys-1` | Drill Melodies (MIDI) | 8 | 140 | A minor | 4 voices, chords with a top line: 1, b3, 4, 2, 6, 7, b6 (FL Keys 1) |
-| `step-on-me-f-minor-midi-spat-fl-keys-1` | Drill Melodies (MIDI) | 8 | 140 | F minor | 7 voices, chords with a top line: b3, 2, 4, b6, 7, 6, 1 (FL Keys 1) |
-| `tall-f-minor-spat-srx-piano-2-vst2-64bit-1` | MAGMA Vol. II - Free Drill Midi Kit | 8 | 140 | F minor | 5 voices, chords with a top line: b6, 4, 6, 1, 2, b3 (SRX PIANO 2(VST2 64bit) 1) |
-| `time-g-minor-midi-spat-fl-keys-1` | Drill Melodies (MIDI) | 8 | 140 | G minor | 3 voices, chords with a top line: b3, 2, 4, 6, b6 (FL Keys 1) |
-| `tourus-b-minor-spat-m400-string-section-1` | MAGMA Vol. II - Free Drill Midi Kit | 15 | 143 | B minor | 3 voices, chords with a top line: b6, 2, b3, 1, 4 (M400 String Section 1) |
-| `villan-c-minor-spat-kontakt-7-2-1` | MAGMA Vol. II - Free Drill Midi Kit | 16 | 143 | C# minor | 3 voices, chords with a top line: b3, 2, 1, b6, 4, 6, 7 (Kontakt 7 #2 1) |
-| `violin-e-minor-spat-srx-orchestra-vst2-64bit-1` | MAGMA Vol. II - Free Drill Midi Kit | 8 | 140 | E minor | 3 voices, chords with a top line: 7, 5, 1 (SRX ORCHESTRA(VST2 64bit) 1) |
-| `wait-e-minor-midi-spat-xpand-2-1` | Drill Melodies (MIDI) | 8 | 143 | E minor | 4 voices, chords with a top line: 4, 2, 1, 6 (Xpand!2 1) |
-| `walk-c-minor-midi-spat-fl-keys-1` | Drill Melodies (MIDI) | 8 | 140 | C minor | 5 voices, chords with a top line: b3, 7, b6, 4, 1, 6 (FL Keys 1) |
-| `work-d-minor-spat-srx-strings-vst2-64bit-2-1` | MAGMA Vol. II - Free Drill Midi Kit | 8 | 152 | D minor | 4 voices, chords with a top line: b3, 2, 4, b6, 1 (SRX STRINGS(VST2 64bit) #2 1) |
-| `york-f-minor-spat-srx-world-vst2-64bit-1` | MAGMA Vol. II - Free Drill Midi Kit | 4 | 95 | F minor | 2 voices, chords with a top line: b6, 2, 6, b3 (SRX WORLD(VST2 64bit) 1) |
-| `you-f-minor-midi-spat-xpand-2-1` | Drill Melodies (MIDI) | 8 | 145 | F# minor | 4 voices, chords with a top line: b6, 6, 7#, 4, b3 (Xpand!2 1) |
-| `zen-e-minor-midi-spat-xpand-2-2-1` | Drill Melodies (MIDI) | 8 | 143 | E minor | 5 voices, chords with a top line: b6, 6, 4 (Xpand!2 #2 1) |
+| `spat-melo-midi-15-xpand-2-1` | Melos - melo midi | 8 | 155 | Eb minor | 2 voices, chords with a top line: 3, 6, 2, 1, 7, b6 (Xpand!2 1) — root read from the pitches, not the file name |
+| `spat-melo-midi-16-kontakt-7-1` | Melos - melo midi | 8 | 155 | D minor | 2 voices, chords with a top line: 4, b7, b3, b2, 1, 6 (Kontakt 7 1) — root read from the pitches, not the file name |
+| `speed-a-minor-midi-spat-fl-keys-1` | Drill Melodies (MIDI) | 8 | 140 | A minor | 4 voices, chords with a top line: 1, b3, 4, 2, b6, b7, 5 (FL Keys 1) |
+| `step-on-me-f-minor-midi-spat-fl-keys-1` | Drill Melodies (MIDI) | 8 | 140 | F minor | 7 voices, chords with a top line: b3, 2, 4, 5, b7, b6, 1 (FL Keys 1) |
+| `tall-f-minor-spat-srx-piano-2-vst2-64bit-1` | MAGMA Vol. II - Free Drill Midi Kit | 8 | 140 | F minor | 5 voices, chords with a top line: 5, 4, b6, 1, 2, b3 (SRX PIANO 2(VST2 64bit) 1) |
+| `time-g-minor-midi-spat-fl-keys-1` | Drill Melodies (MIDI) | 8 | 140 | G minor | 3 voices, chords with a top line: b3, 2, 4, b6, 5 (FL Keys 1) |
+| `tourus-b-minor-spat-m400-string-section-1` | MAGMA Vol. II - Free Drill Midi Kit | 15 | 143 | B minor | 3 voices, chords with a top line: 5, 2, b3, 1, 4 (M400 String Section 1) |
+| `villan-c-minor-spat-kontakt-7-2-1` | MAGMA Vol. II - Free Drill Midi Kit | 16 | 143 | C# minor | 3 voices, chords with a top line: b3, 2, 1, 5, 4, b6, b7 (Kontakt 7 #2 1) |
+| `violin-e-minor-spat-srx-orchestra-vst2-64bit-1` | MAGMA Vol. II - Free Drill Midi Kit | 8 | 140 | E minor | 3 voices, chords with a top line: b7, b5, 1 (SRX ORCHESTRA(VST2 64bit) 1) |
+| `wait-e-minor-midi-spat-xpand-2-1` | Drill Melodies (MIDI) | 8 | 143 | E minor | 4 voices, chords with a top line: 4, 2, 1, b6 (Xpand!2 1) |
+| `walk-c-minor-midi-spat-fl-keys-1` | Drill Melodies (MIDI) | 8 | 140 | C minor | 5 voices, chords with a top line: b3, b7, 5, 4, 1, b6 (FL Keys 1) |
+| `work-d-minor-spat-srx-strings-vst2-64bit-2-1` | MAGMA Vol. II - Free Drill Midi Kit | 8 | 152 | D minor | 4 voices, chords with a top line: b3, 2, 4, 5, 1 (SRX STRINGS(VST2 64bit) #2 1) |
+| `york-f-minor-spat-srx-world-vst2-64bit-1` | MAGMA Vol. II - Free Drill Midi Kit | 4 | 95 | F minor | 2 voices, chords with a top line: 5, 2, b6, b3 (SRX WORLD(VST2 64bit) 1) |
+| `you-f-minor-midi-spat-xpand-2-1` | Drill Melodies (MIDI) | 8 | 145 | F# minor | 4 voices, chords with a top line: 5, b6, 7, 4, b3 (Xpand!2 1) |
+| `zen-e-minor-midi-spat-xpand-2-2-1` | Drill Melodies (MIDI) | 8 | 143 | E minor | 5 voices, chords with a top line: 5, b6, 4 (Xpand!2 #2 1) |
 
 ## One-shots
 

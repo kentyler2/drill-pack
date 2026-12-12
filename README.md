@@ -44,7 +44,7 @@ song = Song(TITLE, bars=32, tempo=142.0, meter=(4, 4),
 and pin the plugin the piece was written against:
 
 ```python
-song.pin('drill-pack', '0.1.0', '<manifest sha256>',
+song.pin('drill-pack', '0.1.1', '<manifest sha256>',
          source='https://github.com/kentyler2/drill-pack', commit='<40-hex commit id>')
 ```
 

@@ -29,7 +29,7 @@
       "duration": 4.166667,
       "semitones": 10,
       "octave": 1,
-      "degree": "7",
+      "degree": "b7",
       "velocity": 71
     },
     {
@@ -56,7 +56,7 @@
       "duration": 5.583333,
       "semitones": 10,
       "octave": 2,
-      "degree": "7",
+      "degree": "b7",
       "velocity": 70
     },
     {
@@ -110,7 +110,7 @@
       "duration": 6.25,
       "semitones": 9,
       "octave": 1,
-      "degree": "b7",
+      "degree": "6",
       "velocity": 65
     },
     {
@@ -137,7 +137,7 @@
       "duration": 4.0,
       "semitones": 9,
       "octave": 2,
-      "degree": "b7",
+      "degree": "6",
       "velocity": 107
     },
     {
@@ -146,7 +146,7 @@
       "duration": 4.083333,
       "semitones": 10,
       "octave": 2,
-      "degree": "7",
+      "degree": "b7",
       "velocity": 90
     },
     {
@@ -155,7 +155,7 @@
       "duration": 4.25,
       "semitones": 10,
       "octave": 1,
-      "degree": "7",
+      "degree": "b7",
       "velocity": 70
     },
     {
@@ -218,7 +218,7 @@
       "duration": 4.416667,
       "semitones": 9,
       "octave": 2,
-      "degree": "b7",
+      "degree": "6",
       "velocity": 90
     },
     {
@@ -227,7 +227,7 @@
       "duration": 5.333333,
       "semitones": 9,
       "octave": 1,
-      "degree": "b7",
+      "degree": "6",
       "velocity": 73
     },
     {
@@ -301,7 +301,7 @@
       "duration": 5.583333,
       "semitones": 10,
       "octave": 2,
-      "degree": "7",
+      "degree": "b7",
       "velocity": 70
     },
     {
@@ -346,7 +346,7 @@
       "duration": 4.0,
       "semitones": 9,
       "octave": 2,
-      "degree": "b7",
+      "degree": "6",
       "velocity": 107
     },
     {
@@ -355,7 +355,7 @@
       "duration": 4.083333,
       "semitones": 10,
       "octave": 2,
-      "degree": "7",
+      "degree": "b7",
       "velocity": 90
     },
     {
@@ -400,7 +400,7 @@
       "duration": 4.416667,
       "semitones": 9,
       "octave": 2,
-      "degree": "b7",
+      "degree": "6",
       "velocity": 90
     },
     {

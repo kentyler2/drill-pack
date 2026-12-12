@@ -18,7 +18,7 @@
   "bars": 9,
   "root_pc": 4,
   "root_name": "E",
-  "quality": "major",
+  "quality": "phrygian",
   "root_inferred": false,
   "instrument": "",
   "voices": 3,
@@ -119,7 +119,7 @@
       "duration": 0.90625,
       "semitones": 7,
       "octave": 2,
-      "degree": "b6",
+      "degree": "5",
       "velocity": 100
     },
     {
@@ -218,7 +218,7 @@
       "duration": 0.90625,
       "semitones": 7,
       "octave": 2,
-      "degree": "b6",
+      "degree": "5",
       "velocity": 100
     },
     {
@@ -317,7 +317,7 @@
       "duration": 0.90625,
       "semitones": 7,
       "octave": 2,
-      "degree": "b6",
+      "degree": "5",
       "velocity": 100
     },
     {
@@ -416,7 +416,7 @@
       "duration": 0.90625,
       "semitones": 7,
       "octave": 2,
-      "degree": "b6",
+      "degree": "5",
       "velocity": 100
     },
     {
@@ -481,7 +481,7 @@
       "duration": 0.90625,
       "semitones": 7,
       "octave": 2,
-      "degree": "b6",
+      "degree": "5",
       "velocity": 100
     },
     {
@@ -526,7 +526,7 @@
       "duration": 0.90625,
       "semitones": 7,
       "octave": 2,
-      "degree": "b6",
+      "degree": "5",
       "velocity": 100
     },
     {
@@ -571,7 +571,7 @@
       "duration": 0.90625,
       "semitones": 7,
       "octave": 2,
-      "degree": "b6",
+      "degree": "5",
       "velocity": 100
     },
     {
@@ -616,7 +616,7 @@
       "duration": 0.90625,
       "semitones": 7,
       "octave": 2,
-      "degree": "b6",
+      "degree": "5",
       "velocity": 100
     },
     {

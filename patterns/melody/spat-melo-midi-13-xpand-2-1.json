@@ -29,7 +29,7 @@
       "duration": 0.833333,
       "semitones": 7,
       "octave": 2,
-      "degree": "b6",
+      "degree": "5",
       "velocity": 85
     },
     {
@@ -56,7 +56,7 @@
       "duration": 2.75,
       "semitones": 7,
       "octave": 3,
-      "degree": "b6",
+      "degree": "5",
       "velocity": 92
     },
     {
@@ -164,7 +164,7 @@
       "duration": 2.0,
       "semitones": 7,
       "octave": 3,
-      "degree": "b6",
+      "degree": "5",
       "velocity": 89
     },
     {
@@ -200,7 +200,7 @@
       "duration": 0.583333,
       "semitones": 7,
       "octave": 2,
-      "degree": "b6",
+      "degree": "5",
       "velocity": 85
     },
     {
@@ -218,7 +218,7 @@
       "duration": 1.666667,
       "semitones": 7,
       "octave": 3,
-      "degree": "b6",
+      "degree": "5",
       "velocity": 95
     },
     {
@@ -326,7 +326,7 @@
       "duration": 1.5,
       "semitones": 8,
       "octave": 3,
-      "degree": "6",
+      "degree": "b6",
       "velocity": 108
     },
     {
@@ -344,7 +344,7 @@
       "duration": 1.0,
       "semitones": 7,
       "octave": 3,
-      "degree": "b6",
+      "degree": "5",
       "velocity": 100
     },
     {
@@ -362,7 +362,7 @@
       "duration": 1.75,
       "semitones": 7,
       "octave": 3,
-      "degree": "b6",
+      "degree": "5",
       "velocity": 92
     },
     {
@@ -371,7 +371,7 @@
       "duration": 1.833333,
       "semitones": 7,
       "octave": 2,
-      "degree": "b6",
+      "degree": "5",
       "velocity": 85
     },
     {
@@ -488,7 +488,7 @@
       "duration": 2.0,
       "semitones": 7,
       "octave": 3,
-      "degree": "b6",
+      "degree": "5",
       "velocity": 89
     },
     {
@@ -524,7 +524,7 @@
       "duration": 0.583333,
       "semitones": 7,
       "octave": 3,
-      "degree": "b6",
+      "degree": "5",
       "velocity": 95
     },
     {
@@ -542,7 +542,7 @@
       "duration": 1.666667,
       "semitones": 7,
       "octave": 2,
-      "degree": "b6",
+      "degree": "5",
       "velocity": 85
     },
     {
@@ -650,7 +650,7 @@
       "duration": 1.5,
       "semitones": 8,
       "octave": 3,
-      "degree": "6",
+      "degree": "b6",
       "velocity": 105
     },
     {
@@ -668,7 +668,7 @@
       "duration": 1.0,
       "semitones": 7,
       "octave": 3,
-      "degree": "b6",
+      "degree": "5",
       "velocity": 100
     }
   ],
@@ -679,7 +679,7 @@
       "duration": 2.75,
       "semitones": 7,
       "octave": 3,
-      "degree": "b6",
+      "degree": "5",
       "velocity": 92
     },
     {
@@ -733,7 +733,7 @@
       "duration": 2.0,
       "semitones": 7,
       "octave": 3,
-      "degree": "b6",
+      "degree": "5",
       "velocity": 89
     },
     {
@@ -751,7 +751,7 @@
       "duration": 1.666667,
       "semitones": 7,
       "octave": 3,
-      "degree": "b6",
+      "degree": "5",
       "velocity": 95
     },
     {
@@ -805,7 +805,7 @@
       "duration": 1.5,
       "semitones": 8,
       "octave": 3,
-      "degree": "6",
+      "degree": "b6",
       "velocity": 108
     },
     {
@@ -814,7 +814,7 @@
       "duration": 1.0,
       "semitones": 7,
       "octave": 3,
-      "degree": "b6",
+      "degree": "5",
       "velocity": 100
     },
     {
@@ -823,7 +823,7 @@
       "duration": 1.75,
       "semitones": 7,
       "octave": 3,
-      "degree": "b6",
+      "degree": "5",
       "velocity": 92
     },
     {
@@ -877,7 +877,7 @@
       "duration": 2.0,
       "semitones": 7,
       "octave": 3,
-      "degree": "b6",
+      "degree": "5",
       "velocity": 89
     },
     {
@@ -895,7 +895,7 @@
       "duration": 0.583333,
       "semitones": 7,
       "octave": 3,
-      "degree": "b6",
+      "degree": "5",
       "velocity": 95
     },
     {
@@ -949,7 +949,7 @@
       "duration": 1.5,
       "semitones": 8,
       "octave": 3,
-      "degree": "6",
+      "degree": "b6",
       "velocity": 105
     },
     {
@@ -958,7 +958,7 @@
       "duration": 1.0,
       "semitones": 7,
       "octave": 3,
-      "degree": "b6",
+      "degree": "5",
       "velocity": 100
     }
   ],

@@ -36,7 +36,7 @@
       "duration": 0.5,
       "semitones": 11,
       "octave": 0,
-      "degree": "7#",
+      "degree": "7",
       "velocity": 118
     },
     {
@@ -54,7 +54,7 @@
       "duration": 0.75,
       "semitones": 11,
       "octave": 2,
-      "degree": "7#",
+      "degree": "7",
       "velocity": 118
     },
     {

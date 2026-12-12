@@ -54,7 +54,7 @@
       "duration": 1.5,
       "semitones": 7,
       "octave": 2,
-      "degree": "b6",
+      "degree": "5",
       "velocity": 100
     },
     {
@@ -63,7 +63,7 @@
       "duration": 0.166667,
       "semitones": 7,
       "octave": 2,
-      "degree": "b6",
+      "degree": "5",
       "velocity": 100
     },
     {
@@ -198,7 +198,7 @@
       "duration": 1.5,
       "semitones": 7,
       "octave": 2,
-      "degree": "b6",
+      "degree": "5",
       "velocity": 100
     }
   ],
