@@ -1,11 +1,11 @@
 {
   "interface": 1,
   "name": "drill-pack",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "author": "njagi",
   "license": "MIT",
   "homepage": "https://github.com/kentyler2/drill-pack",
-  "description": "Drill: half-time grooves, sliding 808s and dark melodies, with 220 patterns converted from five free drill MIDI packs.",
+  "description": "Drill: half-time grooves, sliding 808s and dark melodies, with 220 patterns converted from eleven free drill MIDI packs by five publishers.",
   "needs": {
     "skill": ">=0.14"
   },
@@ -19,14 +19,14 @@
   },
   "files": {
     "LICENSE": "685a61ca5433bf53fae77040d1d36b47a18c4ad05a819399b125aa8de2494019",
-    "NOTICE.md": "6bd8d030500aed079ccc8d704569a0b4263ad3863bbf77809c5e1489f19a2c5e",
-    "README.md": "42367f8d4646a3873f889495b54531f589cbe7237198e7ae49f7c68ec0cd351f",
+    "NOTICE.md": "02870c07dc2cb043c10901fe0c48193578a5f08cdc0e05362e3a229df7e41ae0",
+    "README.md": "30fe38d61feb28d848f2c7a2105a1e1f33eddfb1d823c433f6d4ccbe59393775",
     "styles.json": "24141572ce648484613e90c21c5133550719cccac874b530765618dc7b7b5baa",
     "vocabulary.json": "19cb0ec825066a706b77e4a17fd59b13b88afcef4d0e1ed06b65774e64e89a54",
-    "guides/drill.md": "aa5fdcbf1130b96e45aaba5af896fb73deff962db8305fd5f4a3fdd5f5abdd59",
+    "guides/drill.md": "3316dfa7d4cda4f7ee91572735df3e0b9bb3544061148a682c9c526502c24db8",
     "patterns/manifest.json": "7248033c6682b22d5dec2af35bcf84cca11bae83a5160ce6fa839b0caff5cfd1",
     "patterns/oneshots.json": "4af68ec52f5bc1e0e0de8dc9d8a1a8dc3fd736f89373ad4bfa6e13bf204c4108",
-    "patterns/sources.json": "8c2b88fd789f36bc052bf6eb2730925e2436c4acecfb53a32eef64271a5409c6",
+    "patterns/sources.json": "64a24edf5f5df79015fec1acc5abdb4ff9bbf0a36829406a9507fce2aadf9172",
     "patterns/drums/clap-01-142.json": "1111e50065ebd1cfd86cb776ddac09d4efc926f487fc4dc68cbd9ba253820ef5",
     "patterns/drums/clap-02-142.json": "6f6cccf44d1528b3fd7fe59b021828a0d8e1dfa77aa995f5e19ee06f7573619c",
     "patterns/drums/clark-audio-drill-hihat-midi-01.json": "71afe3e1184786a015ad449b4136306b48476c84929d5f65a9115446e099ba41",

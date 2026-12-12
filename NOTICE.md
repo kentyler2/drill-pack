@@ -6,19 +6,20 @@ in eleven packs. The packs are listed here with the terms as they were read on 1
 | publisher | pack | where | terms as read | files converted |
 |---|---|---|---|---|
 | The Sonic Secrets | Drill Drum MIDI | https://thesonicsecrets.com/production/drum-pattern-midi-pack/ | Free for your own music, including beats you sell; the publisher asks that the files themselves are not resold or shared. | 10 |
-| The Sonic Secrets | Drill 808 (slides) | https://thesonicsecrets.com/production/drum-pattern-midi-pack/ | Free for your own music, including beats you sell; the publisher asks that the files themselves are not resold or shared. | 8 |
+| The Sonic Secrets | Drill 808 (slides) | https://thesonicsecrets.com/production/drum-pattern-midi-pack/ | Free for your own music, including beats you sell; the publisher asks that the files themselves are not resold or shared. | 4 |
 | Clark Audio | Drill 808 MIDIs | https://clarkaudio.com/ | Free download; no licence text ships with the files. | 14 |
 | Clark Audio | Drill HiHat MIDI | https://clarkaudio.com/ | Free download; no licence text ships with the files. | 5 |
 | Digit Sounds | Free Drill Drums MIDI Pack 01 | https://digitalsounds.com/ | Free download; no licence text ships with the files. | 27 |
 | @spat | PHYSIS Drill Midi Kit 2023 | https://spat.audio/ | Free download; no licence text ships with the files. | 55 |
 | @spat | MAGMA Vol. II - Free Drill Midi Kit | https://spat.audio/ | Free download; no licence text ships with the files. | 24 |
 | @spat | 808 MIDI pack | https://spat.audio/ | Free download; no licence text ships with the files. | 26 |
-| @spat | Drill Melodies (MIDI) | https://spat.audio/ | Free download; no licence text ships with the files. | 26 |
+| @spat | Drill Melodies (MIDI) | https://spat.audio/ | Free download; no licence text ships with the files. | 25 |
 | @spat | Melos - melo midi | https://spat.audio/ | Free download; no licence text ships with the files. | 16 |
 | BVKER | Drill Essentials (Demo) | https://bvker.com/ | Demo pack; no licence text ships with the files. | 9 |
 
-215 source files, 220 patterns: five of the files became more than one pattern (a file carrying both
-a chord set and a melody became two), and the counts above are the source files, not the patterns.
+215 source files, 220 patterns: five of the files became more than one pattern — four Sonic
+Secrets 808 files became a bass and a drum pattern each, and one @spat file carrying both a chord
+set and a melody became two — and the counts above are the source files, not the patterns.
 
 ## What is in this repository, and what is not
 

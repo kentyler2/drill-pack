@@ -24,8 +24,9 @@ slides between notes instead of landing cleanly, and the melody is dark and sits
 
 ## Tempo and form
 
-138–151 BPM, and 140–142 in every pack in this plugin. The feel is half-time even though the
-tempo is not: two bars of 4/4 read as one long bar.
+138–151 BPM is the style's range. The drum grooves here are 140 or 142; the 808s and melodies
+run 90–155, and each file names its tempo. The feel is half-time even though the tempo is not:
+two bars of 4/4 read as one long bar.
 
 The form is a groove, not a song form. Two- and four-bar cycles, and changes made by adding and
 removing layers: drums alone, then the 808, then the melody, then the crash. For a two- to
@@ -120,7 +121,7 @@ snare pushed back. The groove is the same; the edge is off it.
   piece's root pitch class: `midi = 36 + piece_root_pc + 12 * octave + semitones`. The pattern's
   own `octave` is kept, so a pattern's register survives the transposition.
 - `degree` reads the interval against the natural minor scale (`1`, `b2`, `2`, `b3`, `3`, `4`,
-  `5`, `b6`, `6`, `b7`, `7`).
+  `b5`, `5`, `b6`, `6`, `b7`, `7`).
 - A pattern whose `root_inferred` is `true` was read from a pitch histogram rather than a file
   name: check its root before building on it.
 - A Sonic Secrets bass pattern's `companion_drums` names the drum pattern that ships in the same
@@ -380,11 +381,11 @@ snare pushed back. The groove is the same; the edge is off it.
   tresillo hi-hats.
 - The eleven packs the patterns were converted from (the publisher, title and link for each, with
   the terms as they were read, are in `NOTICE.md`):
-  - The Sonic Secrets, "Drill Drum MIDI" (10 files) and "Drill 808 (slides)" (8 files)
+  - The Sonic Secrets, "Drill Drum MIDI" (10 files) and "Drill 808 (slides)" (4 files)
   - Clark Audio, "Drill 808 MIDIs" (14 files) and "Drill HiHat MIDI" (5 files)
   - Digit Sounds, "Free Drill Drums MIDI Pack 01" (27 files)
   - @spat, "PHYSIS Drill Midi Kit 2023" (55 one-shots), "MAGMA Vol. II - Free Drill Midi Kit"
-    (24), "808 MIDI pack" (26), "Drill Melodies (MIDI)" (26) and "Melos - melo midi" (16)
+    (24), "808 MIDI pack" (26), "Drill Melodies (MIDI)" (25) and "Melos - melo midi" (16)
   - BVKER, "Drill Essentials (Demo)" (9 files)
 
 Each converted pattern carries the source file it was read from and that file's SHA-256, in

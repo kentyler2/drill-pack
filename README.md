@@ -13,11 +13,11 @@ The plugin is published at <https://github.com/kentyler2/drill-pack>. Install it
 commit, so the piece that uses it can pin the exact source it came from:
 
 ```
-python "C:\Users\njagi\ecc\skills\music-production\scripts\studio.py" plugin add \
-  https://github.com/kentyler2/drill-pack@<40-hex commit id> --yes \
-  --config "C:\Users\njagi\.music-skill\config.json" \
-  --output "C:\Users\njagi\.music-skill\config.drill.json"
+python "C:\Users\njagi\ecc\skills\music-production\scripts\studio.py" plugin add https://github.com/kentyler2/drill-pack@<40-hex commit id> --yes --config "C:\Users\njagi\.music-skill\config.json" --output "C:\Users\njagi\.music-skill\config.drill.json"
 ```
+
+One line: paste it as a single command. (PowerShell and cmd have no backslash line
+continuation.)
 
 `plugin add` writes a new config file; copy it over the old one to enable the plugin:
 
@@ -44,7 +44,7 @@ song = Song(TITLE, bars=32, tempo=142.0, meter=(4, 4),
 and pin the plugin the piece was written against:
 
 ```python
-song.pin('drill-pack', '0.1.1', '<manifest sha256>',
+song.pin('drill-pack', '0.1.2', '<manifest sha256>',
          source='https://github.com/kentyler2/drill-pack', commit='<40-hex commit id>')
 ```
 
